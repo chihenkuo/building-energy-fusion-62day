@@ -1,0 +1,10 @@
+{
+  "file": "PROTOCOL.md",
+  "sha256": "d9e9b1a570b748dbc8f27b2b9fd62aecf9fd2942ccf0207051027fd55c20fc13",
+  "sealed_at": "2026-12-20T01:53:52.319897+08:00",
+  "runner_sha256": {
+    "portfolio_runner.py": "735e36d13e1bbc375971170a6af85f992041030ec64c3dabf6732bf441a14b0e"
+  },
+  "ha_rule_file_sha256": "0699cde4ecce6daf72c450961ad77842a8b2874227326f1cc2a079d6d72904ee",
+  "note": "Sealed before any forecast-window target of C22, OSL or BNC was decoded."
+}
