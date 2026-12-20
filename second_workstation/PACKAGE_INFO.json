@@ -1,0 +1,32 @@
+{
+ "built_at": "2026-12-20T16:31:30.100502+08:00",
+ "files": 2857,
+ "bytes": 8975458574,
+ "manifest_sha256": "46144b9b25dc93920bccd2332765fc1fe690701977f46543296c63b7d518443c",
+ "archives": {
+  "payload_0_common.zip": {
+   "bytes": 1800859316,
+   "sha256": "5d7ad97e9aec3af0376ebe4e32e83edd879bfd4a390bf4ca32e4dbecddb084de"
+  },
+  "payload_A_prospective_foundation.zip": {
+   "bytes": 309662387,
+   "sha256": "af5c1eccd101f9d8e7ecfd2807090ef8927f065a7041dcf691ff1aa3b4c04101"
+  },
+  "payload_B_exante_foundation.zip": {
+   "bytes": 820838835,
+   "sha256": "56903fb5dc5a600b908314cd2894a689b7b4665e8e44da7f0b52fb4a5969f664"
+  },
+  "payload_C_deep_models.zip": {
+   "bytes": 4371188345,
+   "sha256": "459be8dbd10e2650a6931ae107ec9c426f82e0bd04202cf91864f854658db2b1"
+  }
+ },
+ "distributions_taken_from_the_base_installation": [
+  "backports.tarfile",
+  "jaraco.context",
+  "jaraco.functools",
+  "jaraco.text",
+  "more-itertools"
+ ],
+ "note": "No raw data set, no sealed evaluation file and no score of the prospective validation is in this package."
+}

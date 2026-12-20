@@ -111,3 +111,23 @@ labelled post hoc.
   foundation models receive the scenario-X covariates, and the assemble stages write all three settings. Expected
   forecast files per origin: 51 (C22, OSL) and 60 (BNC). The contrast families are evaluated under each setting; the
   primary end point stays the observed-weather setting, and scenario X is the declared answer to the look-ahead concern.
+- 2026-12-20 16:34 (UTC+8), before any foundation forecast existed and before any target was read: by decision of the author the
+  foundation stage (Chronos-2 and TimesFM 3.0, zero-shot) of C22, OSL and BNC is executed on a second workstation
+  with one GPU of at least 24 GB, because the GPU of this workstation is occupied. The local GPU queue was stopped
+  while it was still waiting; it had produced no file. The second workstation receives a package that contains, for
+  every data set, origin and weather setting, the six panel files that the frozen call reads (history before the
+  origin, mask, calendar and weather covariates, row mapping, catalogue, manifest), the LightGBM forecasts that serve
+  as fallback for ineligible streams (C22, OSL), the frozen code and the pinned model weights. It contains no raw
+  data file, no target file of a forecast window and no scoring code; as declared in section 3, the history of a
+  later origin contains the readings of earlier windows. The worker commands are those of the runners, issued in the
+  same order (`../school_task_build/tools/school_runner.py`; the 126 job labels and indices were compared with the
+  job lists of the runners and are identical). Software versions are pinned (torch 2.11.0+cu128, chronos-forecasting
+  2.3.2, timesfm 3.0.2, Python 3.12); the GPU model may differ from the RTX 3090 named in the cost statements.
+  SHA-256 of the package manifest (2,857 files): `46144b9b25dc93920bccd2332765fc1fe690701977f46543296c63b7d518443c`. On return the forecast files are checked against the
+  manifest written on the second workstation and their hashes are logged at arrival
+  (`../school_task_build/arrival_log.csv`); the assemble stages then run here, the hash manifest of all forecasts is
+  sealed and committed, and only then are the targets decoded, once. The same package carries the scenario-X
+  foundation forecasts of the retrospective sets (T1-B) and the deep-baseline chain (T2-4), which do not belong to
+  this protocol.
+  The copy of this file inside the package is the text as it stood before this amendment
+  (sha256 eefedc71b2b368050c78004e8188d905d41c370fa3ce683667d1a31d6ec5af57, logged on 2026-12-20 03:10).
