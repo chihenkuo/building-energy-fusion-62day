@@ -28,3 +28,8 @@ the registration commit; the files changed or added by this commit are:
 - `score_t1a.py seal` listed 495 forecast files (C22 51, OSL 204, BNC 240):
   `prospective_validation/forecast_hash_manifest.csv` (sha256 29ef9ba7...), `prospective_validation/manifest_seal.json`.
 - Scoring (`score_t1a.py score`) runs once, after this commit has been pushed.
+
+## 2026-12-21 20:45 (GMT+8) - the one scoring run
+- `score_t1a.py score` ran once, 20:41:29-20:45:47, after commit 9c3724e had been pushed. Receipt and summary tables:
+  `prospective_validation/results/` (scoring_receipt.json, T1A_rmsle.csv, T1A_contrasts.csv, T1A_bnc_strata.csv,
+  T1A_energy.csv). Nothing was changed after scoring.

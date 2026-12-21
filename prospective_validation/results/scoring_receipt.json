@@ -1,0 +1,78 @@
+{
+  "scored_at": "2026-12-21T20:45:47.233232+08:00",
+  "manifest_sha256": "29ef9ba755492a5e4ac90a4190fcac991b6fc61891c6a11438a9fa3c3ec33e25",
+  "windows": [
+    {
+      "code": "C22",
+      "origin": "2022-01-01",
+      "target_rows": 46157,
+      "grid_rows": 66960,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 51
+    },
+    {
+      "code": "OSL",
+      "origin": "2022-01-01",
+      "target_rows": 56544,
+      "grid_rows": 56544,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 51
+    },
+    {
+      "code": "OSL",
+      "origin": "2022-04-01",
+      "target_rows": 56544,
+      "grid_rows": 56544,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 51
+    },
+    {
+      "code": "OSL",
+      "origin": "2022-07-01",
+      "target_rows": 56544,
+      "grid_rows": 56544,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 51
+    },
+    {
+      "code": "OSL",
+      "origin": "2022-10-01",
+      "target_rows": 56544,
+      "grid_rows": 56544,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 51
+    },
+    {
+      "code": "BNC",
+      "origin": "2017-01-01",
+      "target_rows": 237756,
+      "grid_rows": 296112,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 60
+    },
+    {
+      "code": "BNC",
+      "origin": "2017-04-01",
+      "target_rows": 232683,
+      "grid_rows": 296112,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 60
+    },
+    {
+      "code": "BNC",
+      "origin": "2017-07-01",
+      "target_rows": 232233,
+      "grid_rows": 296112,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 60
+    },
+    {
+      "code": "BNC",
+      "origin": "2017-10-01",
+      "target_rows": 227544,
+      "grid_rows": 296112,
+      "negative_or_nonfinite_targets_set_missing": 0,
+      "forecasts_scored": 60
+    }
+  ]
+}
