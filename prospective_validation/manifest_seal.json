@@ -1,0 +1,13 @@
+{
+  "sealed_at": "2026-12-21T20:40:53.732772+08:00",
+  "forecasts": 495,
+  "manifest_sha256": "29ef9ba755492a5e4ac90a4190fcac991b6fc61891c6a11438a9fa3c3ec33e25",
+  "code_sha256": {
+    "score_t1a.py": "66628aa2b780866605becd10fffb55591713a5a041d3a964ef5a221c228e4632",
+    "summarize_t1a.py": "1f87d758611c8df6eaef81efdf72821bf785852e185fb3366c6a16273ebd067e",
+    "portfolio_runner.py": "2c41fdb9030b8298ffbfaa32a13537bf108f6a8eb14fb362a9372bdaddc9554b",
+    "bnc_runner.py": "a1364b0eaa8f4cde3fad5bc47baa98503b94bed9382d5264960c997d368cb5bd",
+    "PROTOCOL.md": "cf469b6ff1b6bdfc08a80ce65b1730d7d11e192746cff6bfd523aef14fba6e0b"
+  },
+  "targets_decoded_before_seal": false
+}
