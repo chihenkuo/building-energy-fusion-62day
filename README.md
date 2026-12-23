@@ -44,6 +44,15 @@ and are not a packaged library. Results per stream that exceed 3 MB are not stor
 
 No data are stored here. The data sets are public and are cited in the manuscript.
 
+## Licence
+
+The code, protocols and result files of this repository are released under the MIT License (`LICENSE`). Two reference files
+in `development/stage3/category_storage_diagnostic_v1/` are unmodified copies from other projects under the same licence:
+`lightgbm_2_3_1_basic.py` from LightGBM 2.3.1, Copyright (c) Microsoft Corporation, and `source_04_predict_lgb_meter.py`
+from the published solutions of the GEPIII competition, Copyright (c) 2020 Building and Urban Data Science (BUDS) Group.
+The scripts in `development/stage3/rank1_*` follow the first-ranked of these solutions. The data sets keep the terms of
+their providers.
+
 ## SHA-256 of the registered files
 
 The hashes are those of the first registration (commit 64ee888, 20 December 2026, 08:11 +0800). `PROTOCOL.md` and
