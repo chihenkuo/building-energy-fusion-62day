@@ -26,18 +26,18 @@ or after its own origin.
 
 | folder | content | in the manuscript |
 |---|---|---|
-| `development/` | scripts of the development stage: tree, hurdle, neural and pretrained models, learned weighting rules | Sections 4.1 to 4.4 |
+| `development/` | scripts of the development stage: tree, hurdle, neural and pretrained models, learned weighting rules | Sections 4.1 to 4.3, 5.2 |
 | `deep_models/` | three seeds of all trainable models, equal tuning budget for four deep models and LightGBM, scores; `tables/tab_deep.tex` and `tables/tab_grid.tex` list every model and every tuning configuration | Section 3.5, Fig. 2, Table 4 |
-| `temporal_validation/` | frozen release of 10 October 2026, dated timeline, hash manifest of the 96 forecasts, scorer, scores, energy diagnostics | Section 3.7, Tables 6, 7, Figs. 5, 6 |
-| `prospective_validation/` | `PROTOCOL.md` with dated amendments, seals and hash manifests, runners, scoring script, `results/` | Sections 3.7, 4.6, Table 9, Fig. 7 |
-| `scores_by_origin/` | RMSLE of every method at each of the 17 validation origins under the three weather settings | Section 4.7, Fig. 7 |
+| `temporal_validation/` | frozen release of 10 October 2026, dated timeline, hash manifest of the 96 forecasts, scorer, scores, energy diagnostics | Sections 3.7, 4.4, 4.7, Tables 6, 7, Figs. 5, 7, 8 |
+| `prospective_validation/` | `PROTOCOL.md` with dated amendments, seals and hash manifests, runners, scoring script, `results/` | Sections 3.7, 4.5, Table 9, Fig. 9 |
+| `scores_by_origin/` | RMSLE of every method at each of the 17 validation origins under the three weather settings | Section 5.3, Fig. 9 |
 | `horizon_rule/` | selection of the horizon-aware rule HA14 on development data | Section 3.3 |
-| `exante_weather/` | ex-ante weather setting (archived GEFS forecast, then ERA5 climatology), scores of both validation years in all settings | Sections 3.4, 4.9, Fig. 8 |
-| `towt/` | time-of-week-and-temperature baseline, native-unit and guarded fusions | Section 3.2, Table 11 |
-| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, sign-flip test, seeds of the tree experts, comparison of the two weightings by origin | Tables 7, 8, 10, Section 4.7 |
-| `hyperparameters_and_costs/` | settings and run times read from the run records | Tables 3, 12 |
+| `exante_weather/` | ex-ante weather setting (archived GEFS forecast, then ERA5 climatology), scores of both validation years in all settings | Sections 3.4, 4.6, Fig. 6 |
+| `towt/` | time-of-week-and-temperature baseline, native-unit and guarded fusions | Sections 3.2, 5.5, Table 11 |
+| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, sign-flip test, seeds of the tree experts, comparison of the two weightings by origin | Tables 7, 8, 10, Sections 5.2 to 5.4 |
+| `hyperparameters_and_costs/` | settings and run times read from the run records | Tables 3, 12, Section 5.6 |
 | `figures/`, `tables/` | figure scripts, plotted data, table scripts and the tables as printed; `data_development/` holds the scores of the development stage | all |
-| `second_workstation/` | runner used for the foundation-model forecasts and the deep models | Sections 3.5, 4.6 |
+| `second_workstation/` | runner used for the foundation-model forecasts and the deep models | Sections 3.5, 4.5 |
 
 The scripts keep the paths of the workstation on which they ran and document the computations; they need the original data
 and are not a packaged library. Results per stream that exceed 3 MB are not stored here.

@@ -10,6 +10,6 @@ Question: when is E4 better than L4, and can the choice be made before the origi
   Observed weather, (b): the previous ratio points to the better rule in 8 of 12 cases (3 of 6 for E4, 5 of 6 for L4).
 - Gain over L under observed weather: L4 positive at 17 of 17 origins (smallest 2.7%), E4 at 13 of 17 (smallest -12.0%).
   Ex-ante weather: 17 of 17 and 14 of 17. Proxy weather: L4 14 of 17 (smallest -1.8%), E4 12 of 17.
-- Reading used in the manuscript (Section 4.7): L4 is the default because the previous window is a weak guide; the text
+- Reading used in the manuscript (Section 5.3): L4 is the default because the previous window is a weak guide; the text
   states that the comparison across origins was made after scoring.
 - Files: `choose_rule.py`, `outputs/by_window.csv`, `outputs/summary.txt`, `outputs/g14_bdg2017.csv`.
