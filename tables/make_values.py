@@ -96,8 +96,9 @@ def seed_variation():
     s = pd.read_csv(p); src = 'F_multiseed/outputs/seed_summary.csv'; o = s[s.scenario == 'observed']
     put('seed_max_sd', f'{o["sd"].max():.3f}', src)
     for end, e in [('January', 'jan'), ('four_origin', 'four')]:
-        r = o[(o.model == 'E4') & (o.endpoint == end)].iloc[0]
-        put(f'seed_e4_gain_{e}', f'{r.gain_vs_L_mean:.2f}', src); put(f'seed_e4_gain_sd_{e}', f'{r.gain_vs_L_sd:.2f}', src)
+        for m in ('E4', 'L4'):
+            r = o[(o.model == m) & (o.endpoint == end)].iloc[0]; k = f'seed_{m.lower()}_gain'
+            put(f'{k}_{e}', f'{r.gain_vs_L_mean:.2f}', src); put(f'{k}_sd_{e}', f'{r.gain_vs_L_sd:.2f}', src)
 
 
 def cost():
@@ -183,11 +184,24 @@ def retro_all():
         for row in e.itertuples():
             k = f'en_{w[row.scenario]}_{g2[row.group]}_{row.model.replace("+", "p")}'
             if pd.notna(row.bias) and abs(row.bias) < 1e4:
-                put(k + '_bias', num(row.bias), src)
+                put(k + '_bias', num(row.bias), src); put(k + '_abs', num(row.abs_bias), src)
             for col, tag in [('within10', 'w10'), ('g14', 'g14'), ('nmbe_median', 'nmbe'), ('cv_median', 'cv')]:
                 v = getattr(row, col)
                 if pd.notna(v):
                     put(f'{k}_{tag}', num(v), src)
+
+
+def towt_windows():
+    """Largest absolute bias of the TOWT totals over the four BDG2 2017 windows (observed weather)."""
+    import pandas as pd
+    p = REV / 'T1B_scenario/outputs/retro_all_stream_bdg2017.csv'
+    if not p.exists():
+        return
+    d = pd.read_csv(p, usecols=['meter', 'scenario', 'origin', 'model', 'y', 'yhat'])
+    d = d[(d.scenario == 'observed') & (d.model == 'W')].groupby(['meter', 'origin'])[['y', 'yhat']].sum()
+    m = (100 * (d.yhat / d.y - 1)).abs().groupby('meter').max(); src = 'T1B_scenario/outputs/retro_all_stream_bdg2017.csv'
+    for k, t in {0: 'el', 1: 'cw', 2: 'st', 3: 'hw'}.items():
+        put(f'en_obs_{t}_W_max', num(m[k]), src)
 
 
 def guard():
@@ -261,7 +275,7 @@ def prospective():
     en = pd.read_csv(S / 'T1A_energy.csv'); src = 'T1A_unseen/scores/T1A_energy.csv'
     for r in en.itertuples():
         k = f'p_{r.code.lower()}_{w[r.weather]}_{short(r.method)}'
-        put(k + '_bias', num(r.bias_pct), src); put(k + '_g14', num(r.g14, 0), src)
+        put(k + '_bias', num(r.bias_pct), src); put(k + '_abs', num(r.abs_bias_pct), src); put(k + '_g14', num(r.g14, 0), src)
     st = pd.read_csv(S / 'T1A_bnc_strata.csv'); src = 'T1A_unseen/scores/T1A_bnc_strata.csv'
     tag = {'electricity, documented sites': 'docel', 'electricity, other sites': 'othel', 'new sites (Mouse, Shrew, Swan)': 'newsite',
            'sites in competition data': 'oldsite', 'eligible at origin': 'elig', 'fallback at origin': 'fallback'}
@@ -399,6 +413,7 @@ def main():
     prospective()
     t1a_times()
     retro_all()
+    towt_windows()
     guard()
     ratio_calibration()
     data_facts()

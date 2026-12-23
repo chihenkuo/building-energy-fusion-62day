@@ -50,8 +50,8 @@ for name, col in experts:
     box(x, 63, 19, 14, name, col, "#888888", fs=8)
     x += 20.6
 arrow(129.5, 73, 137, 76.5); arrow(129.5, 67, 137, 62.5)
-box(138, 70.5, 46, 12, "Fixed weights\n(E3, E4, H4, L4, HA14)", "#D5EDE2", C["green"], fs=8, bold=True)
-box(138, 56.5, 46, 12, "Learned weights\n(34 rules)", "#E8E8E8", C["grey"], fs=8)
+box(138, 69.2, 46, 14.6, "Fixed weights\n(E3, E4, H4, L4, HA14,\nE4n, E5n, E3w, E4g, E5g)", "#D5EDE2", C["green"], fs=8, bold=True)
+box(138, 55.2, 46, 12, "Learned weights\n(34 rules)", "#E8E8E8", C["grey"], fs=8)
 
 # (c) study stages
 label(47, "(c) Study design")

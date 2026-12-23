@@ -34,7 +34,7 @@ or after its own origin.
 | `horizon_rule/` | selection of the horizon-aware rule HA14 on development data | Section 3.3 |
 | `exante_weather/` | ex-ante weather setting (archived GEFS forecast, then ERA5 climatology), scores of both validation years in all settings | Sections 3.4, 4.9, Fig. 8 |
 | `towt/` | time-of-week-and-temperature baseline, native-unit and guarded fusions | Table 10, Appendix A.8 |
-| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, exact test, seeds of the tree experts, comparison of the two weightings by origin | Tables 6, 7, 9, Section 4.7 |
+| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, sign-flip test, seeds of the tree experts, comparison of the two weightings by origin | Tables 6, 7, 9, Section 4.7 |
 | `hyperparameters_and_costs/` | settings and run times read from the run records | Tables 11, A.3 |
 | `figures/`, `tables/` | figure scripts, plotted data, table scripts and the tables as printed; `data_development/` holds the scores of the development stage | all |
 | `second_workstation/` | runner used for the foundation-model forecasts and the deep models | Appendix A.9 |
@@ -45,6 +45,10 @@ and are not a packaged library. Results per stream that exceed 3 MB are not stor
 No data are stored here. The data sets are public and are cited in the manuscript.
 
 ## SHA-256 of the registered files
+
+The hashes are those of the first registration (commit 64ee888, 20 December 2026, 08:11 +0800). `PROTOCOL.md` and
+`runner_hash_log.csv` were extended by the amendment of the same day (commit c1a68b8, 16:35), and `AMENDMENTS.md` gives
+their hashes after it. All other files in the table are unchanged since the registration.
 
 | file | sha256 |
 |---|---|

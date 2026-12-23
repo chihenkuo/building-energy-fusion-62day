@@ -44,7 +44,7 @@ def contrasts():
     order = ['E3 vs L', 'E4 vs L', 'H4 vs L', 'L4 vs L', 'H4 vs L4']
     lines = ['\\begin{tabular}{@{}ll' + 'c' * len(settings) + '@{}}', '\\toprule',
              'Endpoint & Contrast & ' + ' & '.join(head[s] for s in settings) + '\\\\']
-    for ds, title in [('bdg2017', 'BDG2 2017 (16 sites)'), ('cofactor2021', 'COFACTOR 2021 (45 buildings)')]:
+    for ds, title in [('bdg2017', 'BDG2 2017 (16 sites)'), ('cofactor2021', 'COFACTOR 2021 (44 buildings with readings)')]:
         lines += ['\\midrule', '\\multicolumn{' + str(2 + len(settings)) + '}{@{}l}{\\textit{' + title + '}}\\\\']
         for end, label in [('January', 'January'), ('four-origin', 'Four origins')]:
             for k, c in enumerate(order):
@@ -125,22 +125,23 @@ def energy():
     if not (p.exists() and q.exists()):
         return pending('tab_energy.tex', 'energy totals')
     e = pd.read_csv(p).set_index(['scenario', 'group', 'model']); r = pd.read_csv(q).set_index(['dataset', 'scenario', 'model'])
-    models = [('L', 'L'), ('E4', 'E4'), ('E5g', 'E5g'), ('E3w', 'E3w'), ('W', 'W')]
+    models = ['L', 'L4', 'E4', 'E5g', 'E3w', 'W']
     groups = [('BDG2 electricity', 'BDG2 electricity'), ('BDG2 steam', 'BDG2 steam'), ('BDG2 chilled water', 'BDG2 chilled water'),
               ('BDG2 hot water', 'BDG2 hot water'), ('COFACTOR', 'COFACTOR 2021')]
     n = len(models)
-    lines = ['\\begin{tabular}{@{}l' + 'c' * (2 * n) + '@{}}', '\\toprule',
-             ' & \\multicolumn{' + str(n) + '}{c}{Bias of the total (\\%)} & \\multicolumn{' + str(n) + '}{c}{Streams with $|$NMBE$|\\le 10\\%$ (\\%)}\\\\',
-             f'\\cmidrule(lr){{2-{n + 1}}}\\cmidrule(l){{{n + 2}-{2 * n + 1}}}',
-             'Group & ' + ' & '.join(lab for _, lab in models) + ' & ' + ' & '.join(lab for _, lab in models) + '\\\\', '\\midrule']
+    head = lambda s: ['\\midrule', '\\multicolumn{' + str(n + 1) + '}{@{}l}{\\textit{' + s + '}}\\\\']
+    lines = ['\\begin{tabular}{@{}l' + 'c' * n + '@{}}', '\\toprule', 'Group & ' + ' & '.join(models) + '\\\\']
+    for scen, title in [('observed', 'Observed weather: bias of the total, \\%'), ('exante', 'Ex-ante weather: bias of the total, \\%')]:
+        lines += head(title)
+        for g, label in groups:
+            cells = [f"{num(e.loc[(scen, g, m), 'bias'])} ({num(e.loc[(scen, g, m), 'abs_bias'])})" for m in models]
+            lines.append(label + ' & ' + ' & '.join(cells) + '\\\\')
+    lines += head('Observed weather: share of streams with $|$NMBE$|\\le 10\\%$, \\%')
     for g, label in groups:
-        bias = [num(e.loc[('observed', g, m), 'bias']) for m, _ in models]
-        share = [f'{e.loc[("observed", g, m), "within10"]:.1f}' for m, _ in models]
-        lines.append(label + ' & ' + ' & '.join(bias) + ' & ' + ' & '.join(share) + '\\\\')
-    lines += ['\\midrule', ' & \\multicolumn{' + str(n) + '}{c}{RMSLE, BDG2 2017} & \\multicolumn{' + str(n) + '}{c}{RMSLE, COFACTOR 2021}\\\\',
-              f'\\cmidrule(lr){{2-{n + 1}}}\\cmidrule(l){{{n + 2}-{2 * n + 1}}}']
-    row = [f'{r.loc[("bdg2017", "observed", m), "four_origin"]:.3f}' for m, _ in models] + [f'{r.loc[("cofactor2021", "observed", m), "four_origin"]:.3f}' for m, _ in models]
-    lines.append('Four-origin mean & ' + ' & '.join(row) + '\\\\')
+        lines.append(label + ' & ' + ' & '.join(f'{e.loc[("observed", g, m), "within10"]:.1f}' for m in models) + '\\\\')
+    lines += head('Observed weather: RMSLE, four-origin mean')
+    for ds, label in [('bdg2017', 'BDG2 2017'), ('cofactor2021', 'COFACTOR 2021')]:
+        lines.append(label + ' & ' + ' & '.join(f'{r.loc[(ds, "observed", m), "four_origin"]:.3f}' for m in models) + '\\\\')
     lines += ['\\bottomrule', '\\end{tabular}']
     write('tab_energy.tex', '\n'.join(lines))
 
