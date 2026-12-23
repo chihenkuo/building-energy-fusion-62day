@@ -231,7 +231,7 @@ def budget():
 
 
 def grid():
-    """Appendix: every configuration of the equal-budget grid at the selection seed, with the number of selections."""
+    """Every configuration of the equal-budget grid at the selection seed, with the number of selections."""
     c = pd.read_csv(DEEP / 'all_configs.csv').set_index(['dataset', 'family']); n = pd.read_csv(DEEP / 'selection_counts.csv').set_index(['dataset', 'family'])
     L = REV / 'T2_4_deep_models/lgb_grid/scores/20261221_102751'
     lc = pd.read_csv(L / 'scores_all_configs_seed20261009.csv').set_index(['dataset', 'config']).equal_origin_rmsle; ln = pd.read_csv(L / 'selection_counts.csv').set_index(['dataset', 'config']).jobs_selected

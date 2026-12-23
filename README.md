@@ -27,20 +27,43 @@ or after its own origin.
 | folder | content | in the manuscript |
 |---|---|---|
 | `development/` | scripts of the development stage: tree, hurdle, neural and pretrained models, learned weighting rules | Sections 4.1 to 4.4 |
-| `deep_models/` | three seeds of all trainable models, equal tuning budget for four deep models and LightGBM, scores | Fig. 2, Tables 3, A.1, A.4 |
-| `temporal_validation/` | frozen release of 10 October 2026, dated timeline, hash manifest of the 96 forecasts, scorer, scores, energy diagnostics | Tables 5, 6, A.2, Figs. 5, 6 |
-| `prospective_validation/` | `PROTOCOL.md` with dated amendments, seals and hash manifests, runners, scoring script, `results/` | Table 8, Fig. 7 |
+| `deep_models/` | three seeds of all trainable models, equal tuning budget for four deep models and LightGBM, scores; `tables/tab_deep.tex` and `tables/tab_grid.tex` list every model and every tuning configuration | Section 3.5, Fig. 2, Table 4 |
+| `temporal_validation/` | frozen release of 10 October 2026, dated timeline, hash manifest of the 96 forecasts, scorer, scores, energy diagnostics | Section 3.7, Tables 6, 7, Figs. 5, 6 |
+| `prospective_validation/` | `PROTOCOL.md` with dated amendments, seals and hash manifests, runners, scoring script, `results/` | Sections 3.7, 4.6, Table 9, Fig. 7 |
 | `scores_by_origin/` | RMSLE of every method at each of the 17 validation origins under the three weather settings | Section 4.7, Fig. 7 |
 | `horizon_rule/` | selection of the horizon-aware rule HA14 on development data | Section 3.3 |
 | `exante_weather/` | ex-ante weather setting (archived GEFS forecast, then ERA5 climatology), scores of both validation years in all settings | Sections 3.4, 4.9, Fig. 8 |
-| `towt/` | time-of-week-and-temperature baseline, native-unit and guarded fusions | Table 10, Appendix A.8 |
-| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, sign-flip test, seeds of the tree experts, comparison of the two weightings by origin | Tables 6, 7, 9, Section 4.7 |
-| `hyperparameters_and_costs/` | settings and run times read from the run records | Tables 11, A.3 |
+| `towt/` | time-of-week-and-temperature baseline, native-unit and guarded fusions | Section 3.2, Table 11 |
+| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, sign-flip test, seeds of the tree experts, comparison of the two weightings by origin | Tables 7, 8, 10, Section 4.7 |
+| `hyperparameters_and_costs/` | settings and run times read from the run records | Tables 3, 12 |
 | `figures/`, `tables/` | figure scripts, plotted data, table scripts and the tables as printed; `data_development/` holds the scores of the development stage | all |
-| `second_workstation/` | runner used for the foundation-model forecasts and the deep models | Appendix A.9 |
+| `second_workstation/` | runner used for the foundation-model forecasts and the deep models | Sections 3.5, 4.6 |
 
 The scripts keep the paths of the workstation on which they ran and document the computations; they need the original data
 and are not a packaged library. Results per stream that exceed 3 MB are not stored here.
+
+## Dated steps
+
+Times are local (UTC+8) and are taken from machine-stamped records.
+
+| date and time | step |
+|---|---|
+| 10 Oct 2026, 16:31 | temporal validation: release frozen (six methods, fusion weights, eight origins, scorer, 20 contrasts) |
+| 11 Oct 2026, 01:26-01:27 | all 96 forecasts (48 observed weather, 48 proxy weather) written and hashed |
+| 11 Oct 2026, 01:40 | 48 observed-weather forecasts scored, 20 pre-specified contrasts computed |
+| 12 Oct 2026 | post hoc analyses (contrasts among E4, E3 and L, proxy scores, strata, Guideline 14) |
+| 20-23 Dec 2026 | further post hoc analyses (ablation, additional seeds, ex-ante weather, native-unit rules) |
+| 20 Dec 2026, 01:50-03:14 | prospective validation: forecasts of the tree, hurdle and TOWT experts written for the three weather settings and hashed at 02:54 and 03:14 |
+| 20 Dec 2026, 01:53 | protocol sealed with its hash; no reading of a forecast window decoded |
+| 20 Dec 2026, 01:54-16:34 | dated amendments, all before scoring: fallback of the hurdle model, native-unit and guarded rules, ex-ante weather setting, second workstation |
+| 20 Dec 2026, 22:52-23:23 | foundation-model forecasts written on a second workstation; their hashes logged on arrival |
+| 21 Dec 2026, 20:38-20:41 | fused forecasts assembled; hash manifest of all 495 forecasts sealed and committed |
+| 21 Dec 2026, 20:41-20:45 | targets read and all forecasts scored, once |
+
+## Model versions
+
+`amazon/chronos-2` at revision `29ec3766d36d6f73f0696f85560a422f50e8498c`, `google/timesfm-3.0-pytorch` at revision
+`43046b85ec22d584a13f8098c2ed39c889e129c2`, LightGBM 4.7, NeuralForecast 3.3, Time-Series-Library commit `4e938a17`.
 
 No data are stored here. The data sets are public and are cited in the manuscript.
 
