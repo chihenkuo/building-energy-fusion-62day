@@ -1,0 +1,33 @@
+﻿dataset,origin,model,rmsle,observed_rows,target_scale
+ASHRAE development,2016-06-01,AutoTimes_GPT2,1.1652272196114077,3484119,original mixed meter units
+ASHRAE development,2016-06-01,AutoTimes_RandomFrozen,1.1754225931326008,3484119,original mixed meter units
+ASHRAE development,2016-06-01,AutoTimes_NoLM,1.1657960218002328,3484119,original mixed meter units
+ASHRAE development,2016-07-01,AutoTimes_GPT2,1.1003514853219796,3460272,original mixed meter units
+ASHRAE development,2016-07-01,AutoTimes_RandomFrozen,1.0751139585021032,3460272,original mixed meter units
+ASHRAE development,2016-07-01,AutoTimes_NoLM,1.139381709716118,3460272,original mixed meter units
+ASHRAE development,2016-08-01,AutoTimes_GPT2,1.1573303619473436,3472265,original mixed meter units
+ASHRAE development,2016-08-01,AutoTimes_RandomFrozen,1.1306515873968268,3472265,original mixed meter units
+ASHRAE development,2016-08-01,AutoTimes_NoLM,1.0649490910797406,3472265,original mixed meter units
+ASHRAE development,2016-06-01,reference,1.213628199755628,3484119,original mixed meter units
+ASHRAE development,2016-07-01,reference,0.9998343119792453,3460272,original mixed meter units
+ASHRAE development,2016-08-01,reference,1.0459559394724058,3472265,original mixed meter units
+CU-BEMS development,2019-01-01,reference,0.3586146260004894,154617,kW
+CU-BEMS development,2019-04-01,reference,0.4298968275548586,168089,kW
+CU-BEMS development,2019-07-01,reference,0.37598085562770706,176041,kW
+CU-BEMS development,2019-10-01,reference,0.2923996037934104,160817,kW
+CU-BEMS development,2019-01-01,seasonal,0.34483201110612827,154617,kW
+CU-BEMS development,2019-04-01,seasonal,0.44423389997837337,168089,kW
+CU-BEMS development,2019-07-01,seasonal,0.3831526899782263,176041,kW
+CU-BEMS development,2019-10-01,seasonal,0.3026175055436305,160817,kW
+CU-BEMS development,2019-01-01,AutoTimes_GPT2,0.4587340825574533,154617,kW
+CU-BEMS development,2019-04-01,AutoTimes_GPT2,0.555612448746271,168089,kW
+CU-BEMS development,2019-07-01,AutoTimes_GPT2,0.5231195527208039,176041,kW
+CU-BEMS development,2019-10-01,AutoTimes_GPT2,0.45605827418623235,160817,kW
+CU-BEMS development,2019-01-01,AutoTimes_RandomFrozen,0.46986044431445123,154617,kW
+CU-BEMS development,2019-04-01,AutoTimes_RandomFrozen,0.5710006738192899,168089,kW
+CU-BEMS development,2019-07-01,AutoTimes_RandomFrozen,0.5210785783815542,176041,kW
+CU-BEMS development,2019-10-01,AutoTimes_RandomFrozen,0.5008732862960273,160817,kW
+CU-BEMS development,2019-01-01,AutoTimes_NoLM,0.5421329009621282,154617,kW
+CU-BEMS development,2019-04-01,AutoTimes_NoLM,0.5697223963590377,168089,kW
+CU-BEMS development,2019-07-01,AutoTimes_NoLM,0.5002764933884803,176041,kW
+CU-BEMS development,2019-10-01,AutoTimes_NoLM,0.6372107816898376,160817,kW

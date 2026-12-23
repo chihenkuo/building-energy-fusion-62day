@@ -1,0 +1,152 @@
+=== BDG2 2017: RMSLE with each seed of the tree experts (S, C, T sealed) ===
+scenario    endpoint model  seed20261009  seed20261010  seed20261011   mean     sd  three_seed_mean_model
+observed     January     L        1.2048        1.2071        1.2136 1.2085 0.0046                 1.2046
+observed     January     H        1.2004        1.1980        1.1992 1.1992 0.0012                 1.1974
+observed     January   L+S        0.9933        0.9939        0.9971 0.9948 0.0020                 0.9936
+observed     January    E3        0.9734        0.9736        0.9755 0.9742 0.0012                 0.9736
+observed     January    E4        0.9580        0.9581        0.9595 0.9585 0.0008                 0.9582
+observed     January    H4        1.0174        1.0172        1.0174 1.0173 0.0001                 1.0167
+observed     January    L4        1.0228        1.0238        1.0278 1.0248 0.0026                 1.0230
+observed     January  HA14        1.0083        1.0092        1.0132 1.0102 0.0026                 1.0085
+observed four_origin     L        1.1188        1.1177        1.1192 1.1186 0.0008                 1.1162
+observed four_origin     H        1.1286        1.1302        1.1351 1.1313 0.0034                 1.1280
+observed four_origin   L+S        0.9899        0.9893        0.9902 0.9898 0.0005                 0.9891
+observed four_origin    E3        0.9762        0.9758        0.9764 0.9761 0.0003                 0.9758
+observed four_origin    E4        0.9666        0.9664        0.9668 0.9666 0.0002                 0.9664
+observed four_origin    H4        0.9698        0.9704        0.9716 0.9706 0.0009                 0.9696
+observed four_origin    L4        0.9710        0.9703        0.9714 0.9709 0.0005                 0.9698
+observed four_origin  HA14        0.9563        0.9557        0.9568 0.9563 0.0006                 0.9553
+   proxy     January     L        1.2461        1.2501        1.2593 1.2518 0.0068                 1.2488
+   proxy     January     H        1.2479        1.2460        1.2499 1.2479 0.0019                 1.2465
+   proxy     January   L+S        1.0314        1.0328        1.0366 1.0336 0.0027                 1.0327
+   proxy     January    E3        1.0161        1.0170        1.0190 1.0174 0.0015                 1.0170
+   proxy     January    E4        1.0084        1.0090        1.0104 1.0093 0.0010                 1.0090
+   proxy     January    H4        1.0728        1.0729        1.0742 1.0733 0.0008                 1.0728
+   proxy     January    L4        1.0735        1.0757        1.0806 1.0766 0.0036                 1.0752
+   proxy     January  HA14        1.0605        1.0625        1.0671 1.0634 0.0034                 1.0621
+   proxy four_origin     L        1.2531        1.2528        1.2577 1.2545 0.0028                 1.2525
+   proxy four_origin     H        1.2571        1.2597        1.2605 1.2591 0.0018                 1.2564
+   proxy four_origin   L+S        1.1110        1.1105        1.1130 1.1115 0.0013                 1.1109
+   proxy four_origin    E3        1.1033        1.1029        1.1044 1.1036 0.0008                 1.1033
+   proxy four_origin    E4        1.1013        1.1009        1.1020 1.1014 0.0006                 1.1013
+   proxy four_origin    H4        1.1267        1.1275        1.1282 1.1274 0.0007                 1.1267
+   proxy four_origin    L4        1.1291        1.1285        1.1316 1.1297 0.0016                 1.1289
+   proxy four_origin  HA14        1.1173        1.1168        1.1198 1.1179 0.0016                 1.1172
+
+=== gain over LightGBM of the same seed variant (%) ===
+scenario    endpoint model  gain_vs_L_seed20261009  gain_vs_L_seed20261010  gain_vs_L_seed20261011  gain_vs_L_mean  gain_vs_L_sd  gain_vs_L_three_seed_mean_model
+observed     January     L                  0.0000                  0.0000                  0.0000          0.0000        0.0000                           0.0000
+observed     January     H                  0.3681                  0.7543                  1.1824          0.7683        0.4074                           0.5990
+observed     January   L+S                 17.5504                 17.6604                 17.8340         17.6816        0.1430                          17.5125
+observed     January    E3                 19.2079                 19.3452                 19.6169         19.3900        0.2081                          19.1725
+observed     January    E4                 20.4860                 20.6321                 20.9380         20.6854        0.2307                          20.4529
+observed     January    H4                 15.5558                 15.7325                 16.1656         15.8179        0.3138                          15.5953
+observed     January    L4                 15.1066                 15.1906                 15.3098         15.2023        0.1021                          15.0762
+observed     January  HA14                 16.3096                 16.3973                 16.5113         16.4061        0.1011                          16.2735
+observed four_origin     L                  0.0000                  0.0000                  0.0000          0.0000        0.0000                           0.0000
+observed four_origin     H                 -0.8734                 -1.1223                 -1.4176         -1.1377        0.2724                          -1.0566
+observed four_origin   L+S                 11.5236                 11.4845                 11.5251         11.5110        0.0230                          11.3830
+observed four_origin    E3                 12.7485                 12.6917                 12.7598         12.7333        0.0365                          12.5745
+observed four_origin    E4                 13.6048                 13.5386                 13.6198         13.5877        0.0432                          13.4189
+observed four_origin    H4                 13.3197                 13.1725                 13.1881         13.2268        0.0808                          13.1317
+observed four_origin    L4                 13.2127                 13.1849                 13.2098         13.2025        0.0153                          13.1132
+observed four_origin  HA14                 14.5269                 14.4930                 14.5087         14.5095        0.0169                          14.4119
+   proxy     January     L                  0.0000                  0.0000                  0.0000          0.0000        0.0000                           0.0000
+   proxy     January     H                 -0.1429                  0.3250                  0.7447          0.3089        0.4440                           0.1852
+   proxy     January   L+S                 17.2264                 17.3788                 17.6808         17.4286        0.2313                          17.3020
+   proxy     January    E3                 18.4531                 18.6449                 19.0798         18.7259        0.3211                          18.5623
+   proxy     January    E4                 19.0729                 19.2839                 19.7667         19.3745        0.3557                          19.1982
+   proxy     January    H4                 13.9046                 14.1771                 14.6960         14.2592        0.4020                          14.0902
+   proxy     January    L4                 13.8489                 13.9513                 14.1903         13.9968        0.1752                          13.8986
+   proxy     January  HA14                 14.8936                 15.0089                 15.2564         15.0530        0.1854                          14.9504
+   proxy four_origin     L                  0.0000                  0.0000                  0.0000          0.0000        0.0000                           0.0000
+   proxy four_origin     H                 -0.3241                 -0.5533                 -0.2213         -0.3662        0.1700                          -0.3102
+   proxy four_origin   L+S                 11.3367                 11.3599                 11.5084         11.4017        0.0931                          11.3064
+   proxy four_origin    E3                 11.9486                 11.9649                 12.1902         12.0345        0.1350                          11.9153
+   proxy four_origin    E4                 12.1116                 12.1222                 12.3787         12.2042        0.1512                          12.0764
+   proxy four_origin    H4                 10.0846                 10.0027                 10.3013         10.1295        0.1543                          10.0497
+   proxy four_origin    L4                  9.8963                  9.9183                 10.0284          9.9477        0.0708                           9.8742
+   proxy four_origin  HA14                 10.8380                 10.8572                 10.9685         10.8879        0.0705                          10.8083
+
+=== paired cluster bootstrap (16 sites, 10,000 draws, Bonferroni over 5), by seed variant ===
+scenario    endpoint  variant contrast  control_rmsle  candidate_rmsle  gain_pct      lo      hi  signflip_p
+observed     January 20261009  E4 vs L         1.2048           0.9580   20.4860  9.8136 33.9891      0.0008
+observed     January 20261009  E3 vs L         1.2048           0.9734   19.2079  9.4635 31.8189      0.0001
+observed     January 20261009  H4 vs L         1.2048           1.0174   15.5558  8.7561 23.2779      0.0000
+observed     January 20261009  L4 vs L         1.2048           1.0228   15.1066  8.3980 22.6513      0.0000
+observed     January 20261009 H4 vs L4         1.0228           1.0174    0.5291 -1.1147  2.4689      0.4144
+observed four_origin 20261009  E4 vs L         1.1188           0.9666   13.6048  6.1957 19.7103      0.0016
+observed four_origin 20261009  E3 vs L         1.1188           0.9762   12.7485  5.8958 18.5248      0.0021
+observed four_origin 20261009  H4 vs L         1.1188           0.9698   13.3197 10.6797 16.3820      0.0001
+observed four_origin 20261009  L4 vs L         1.1188           0.9710   13.2127 10.1274 16.1616      0.0001
+observed four_origin 20261009 H4 vs L4         0.9710           0.9698    0.1232 -0.7692  1.2495      0.7575
+observed     January 20261010  E4 vs L         1.2071           0.9581   20.6321  9.8163 34.1470      0.0008
+observed     January 20261010  E3 vs L         1.2071           0.9736   19.3452  9.4947 31.9785      0.0002
+observed     January 20261010  H4 vs L         1.2071           1.0172   15.7325  8.7593 23.5092      0.0000
+observed     January 20261010  L4 vs L         1.2071           1.0238   15.1906  8.4247 22.7262      0.0000
+observed     January 20261010 H4 vs L4         1.0238           1.0172    0.6389 -1.1105  2.6144      0.2986
+observed four_origin 20261010  E4 vs L         1.1177           0.9664   13.5386  6.2330 19.5363      0.0016
+observed four_origin 20261010  E3 vs L         1.1177           0.9758   12.6917  5.9191 18.3634      0.0021
+observed four_origin 20261010  H4 vs L         1.1177           0.9704   13.1725 10.6285 16.1603      0.0001
+observed four_origin 20261010  L4 vs L         1.1177           0.9703   13.1849 10.1227 16.1045      0.0001
+observed four_origin 20261010 H4 vs L4         0.9703           0.9704   -0.0142 -0.7886  1.0985      0.9744
+observed     January 20261011  E4 vs L         1.2136           0.9595   20.9380 10.8289 34.1771      0.0007
+observed     January 20261011  E3 vs L         1.2136           0.9755   19.6169 10.4719 31.9045      0.0002
+observed     January 20261011  H4 vs L         1.2136           1.0174   16.1656  9.5403 23.6794      0.0000
+observed     January 20261011  L4 vs L         1.2136           1.0278   15.3098  8.9583 22.7040      0.0000
+observed     January 20261011 H4 vs L4         1.0278           1.0174    1.0104 -0.9029  4.0583      0.4315
+observed four_origin 20261011  E4 vs L         1.1192           0.9668   13.6198  6.3212 19.7190      0.0016
+observed four_origin 20261011  E3 vs L         1.1192           0.9764   12.7598  5.9608 18.6165      0.0021
+observed four_origin 20261011  H4 vs L         1.1192           0.9716   13.1881 10.6373 16.2389      0.0001
+observed four_origin 20261011  L4 vs L         1.1192           0.9714   13.2098 10.1643 16.1785      0.0001
+observed four_origin 20261011 H4 vs L4         0.9714           0.9716   -0.0250 -0.8508  1.0514      0.9520
+observed     January    mean3  E4 vs L         1.2046           0.9582   20.4529  9.7720 33.9624      0.0008
+observed     January    mean3  E3 vs L         1.2046           0.9736   19.1725  9.4386 31.7625      0.0002
+observed     January    mean3  H4 vs L         1.2046           1.0167   15.5953  8.7595 23.2630      0.0000
+observed     January    mean3  L4 vs L         1.2046           1.0230   15.0762  8.3605 22.6146      0.0000
+observed     January    mean3 H4 vs L4         1.0230           1.0167    0.6113 -1.0566  2.6669      0.4081
+observed four_origin    mean3  E4 vs L         1.1162           0.9664   13.4189  6.0670 19.4735      0.0018
+observed four_origin    mean3  E3 vs L         1.1162           0.9758   12.5745  5.8023 18.3414      0.0022
+observed four_origin    mean3  H4 vs L         1.1162           0.9696   13.1317 10.5732 16.1397      0.0001
+observed four_origin    mean3  L4 vs L         1.1162           0.9698   13.1132 10.0320 16.0518      0.0001
+observed four_origin    mean3 H4 vs L4         0.9698           0.9696    0.0214 -0.7859  1.1246      0.9565
+   proxy     January 20261009  E4 vs L         1.2461           1.0084   19.0729  9.2230 30.9210      0.0009
+   proxy     January 20261009  E3 vs L         1.2461           1.0161   18.4531  9.3628 29.3773      0.0003
+   proxy     January 20261009  H4 vs L         1.2461           1.0728   13.9046  8.1391 20.0165      0.0001
+   proxy     January 20261009  L4 vs L         1.2461           1.0735   13.8489  7.9964 20.1751      0.0001
+   proxy     January 20261009 H4 vs L4         1.0735           1.0728    0.0646 -1.2898  1.4650      0.8618
+   proxy four_origin 20261009  E4 vs L         1.2531           1.1013   12.1116  8.2656 16.6217      0.0003
+   proxy four_origin 20261009  E3 vs L         1.2531           1.1033   11.9486  8.3002 16.2686      0.0003
+   proxy four_origin 20261009  H4 vs L         1.2531           1.1267   10.0846  7.7532 13.7374      0.0001
+   proxy four_origin 20261009  L4 vs L         1.2531           1.1291    9.8963  7.3253 13.4924      0.0001
+   proxy four_origin 20261009 H4 vs L4         1.1291           1.1267    0.2090 -0.4302  1.0599      0.5138
+   proxy     January 20261010  E4 vs L         1.2501           1.0090   19.2839  9.4868 31.0688      0.0009
+   proxy     January 20261010  E3 vs L         1.2501           1.0170   18.6449  9.6016 29.5201      0.0004
+   proxy     January 20261010  H4 vs L         1.2501           1.0729   14.1771  8.4752 20.3211      0.0001
+   proxy     January 20261010  L4 vs L         1.2501           1.0757   13.9513  8.1463 20.2825      0.0001
+   proxy     January 20261010 H4 vs L4         1.0757           1.0729    0.2624 -1.1210  1.6851      0.6035
+   proxy four_origin 20261010  E4 vs L         1.2528           1.1009   12.1222  8.2871 16.5969      0.0003
+   proxy four_origin 20261010  E3 vs L         1.2528           1.1029   11.9649  8.3297 16.2839      0.0003
+   proxy four_origin 20261010  H4 vs L         1.2528           1.1275   10.0027  7.6797 13.6720      0.0001
+   proxy four_origin 20261010  L4 vs L         1.2528           1.1285    9.9183  7.3265 13.5195      0.0001
+   proxy four_origin 20261010 H4 vs L4         1.1285           1.1275    0.0937 -0.4452  0.9429      0.7269
+   proxy     January 20261011  E4 vs L         1.2593           1.0104   19.7667 10.4920 31.2551      0.0009
+   proxy     January 20261011  E3 vs L         1.2593           1.0190   19.0798 10.6711 29.7721      0.0005
+   proxy     January 20261011  H4 vs L         1.2593           1.0742   14.6960  9.1300 20.6201      0.0001
+   proxy     January 20261011  L4 vs L         1.2593           1.0806   14.1903  8.5797 20.3666      0.0001
+   proxy     January 20261011 H4 vs L4         1.0806           1.0742    0.5893 -1.1390  3.6325      0.8492
+   proxy four_origin 20261011  E4 vs L         1.2577           1.1020   12.3787  8.6697 16.8048      0.0003
+   proxy four_origin 20261011  E3 vs L         1.2577           1.1044   12.1902  8.6446 16.4709      0.0004
+   proxy four_origin 20261011  H4 vs L         1.2577           1.1282   10.3013  7.9315 13.9845      0.0001
+   proxy four_origin 20261011  L4 vs L         1.2577           1.1316   10.0284  7.4655 13.6869      0.0001
+   proxy four_origin 20261011 H4 vs L4         1.1316           1.1282    0.3033 -0.3902  1.4102      0.3852
+   proxy     January    mean3  E4 vs L         1.2488           1.0090   19.1982  9.4040 30.9690      0.0009
+   proxy     January    mean3  E3 vs L         1.2488           1.0170   18.5623  9.4985 29.4431      0.0004
+   proxy     January    mean3  H4 vs L         1.2488           1.0728   14.0902  8.3962 20.1794      0.0001
+   proxy     January    mean3  L4 vs L         1.2488           1.0752   13.8986  8.0691 20.2307      0.0001
+   proxy     January    mean3 H4 vs L4         1.0752           1.0728    0.2225 -1.1980  1.9490      0.7745
+   proxy four_origin    mean3  E4 vs L         1.2525           1.1013   12.0764  8.2572 16.5287      0.0003
+   proxy four_origin    mean3  E3 vs L         1.2525           1.1033   11.9153  8.2939 16.1883      0.0004
+   proxy four_origin    mean3  H4 vs L         1.2525           1.1267   10.0497  7.7115 13.6684      0.0001
+   proxy four_origin    mean3  L4 vs L         1.2525           1.1289    9.8742  7.3119 13.4559      0.0001
+   proxy four_origin    mean3 H4 vs L4         1.1289           1.1267    0.1948 -0.3930  1.0795      0.5122

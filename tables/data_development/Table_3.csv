@@ -1,0 +1,6 @@
+﻿Rule,ASHRAE RMSLE,CU-BEMS RMSLE
+Equal weights,0.985581,0.347292
+Global simplex weights,0.988322,0.346837
+Generic softmax gate,0.986691,0.343867
+Gate with historical load descriptors,0.982605,0.344100
+Conditioned gate plus hurdle heads,0.983021,0.345216

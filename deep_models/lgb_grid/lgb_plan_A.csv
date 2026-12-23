@@ -1,0 +1,25 @@
+batch_id,phase,stage,dataset,origin,meter,group,n_jobs,root,jobs
+A001,A,selector,external,2019-01-01,0,AC,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A002,A,selector,external,2019-01-01,1,Light,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A003,A,selector,external,2019-01-01,2,Plug,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A004,A,selector,external,2019-04-01,0,AC,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A005,A,selector,external,2019-04-01,1,Light,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A006,A,selector,external,2019-04-01,2,Plug,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A007,A,selector,external,2019-07-01,0,AC,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A008,A,selector,external,2019-07-01,1,Light,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A009,A,selector,external,2019-07-01,2,Plug,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A010,A,selector,external,2019-10-01,0,AC,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A011,A,selector,external,2019-10-01,1,Light,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A012,A,selector,external,2019-10-01,2,Plug,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A013,A,selector,main,2016-06-01,0,meter0,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A014,A,selector,main,2016-06-01,1,meter1,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A015,A,selector,main,2016-06-01,2,meter2,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A016,A,selector,main,2016-06-01,3,meter3,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A017,A,selector,main,2016-07-01,0,meter0,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A018,A,selector,main,2016-07-01,1,meter1,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A019,A,selector,main,2016-07-01,2,meter2,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A020,A,selector,main,2016-07-01,3,meter3,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A021,A,selector,main,2016-08-01,0,meter0,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A022,A,selector,main,2016-08-01,1,meter1,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A023,A,selector,main,2016-08-01,2,meter2,8,runs,L0 L1 L2 L3 L4 L5 L6 L7
+A024,A,selector,main,2016-08-01,3,meter3,8,runs,L0 L1 L2 L3 L4 L5 L6 L7

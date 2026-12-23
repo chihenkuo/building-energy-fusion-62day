@@ -1,0 +1,7 @@
+﻿Dataset,Configuration,Jobs,Min steps,Median steps,Max steps
+ASHRAE,Pretrained GPT2,12,25,75,200
+ASHRAE,Random frozen GPT2,12,25,25,125
+ASHRAE,No LM,12,25,25,150
+CU-BEMS,Pretrained GPT2,12,25,100,175
+CU-BEMS,Random frozen GPT2,12,25,50,150
+CU-BEMS,No LM,12,25,75,175

@@ -1,0 +1,9 @@
+﻿Group,Definition
+Level,Observed mean of log1p load and log1p of its observed standard deviation.
+History support,Valid observation count divided by 672.
+Weekly phase support,"Number of valid observations at the forecast hour’s weekly phase across four weeks, divided by four."
+Phase variation,"log1p of within-phase variance divided by the overall observed variance, floored at 0.0001."
+Week change,"log1p of mean squared differences between available adjacent-week phase pairs, divided by the same variance floor."
+Intermittency,Fraction of available historical observations equal to zero. Missing values do not count as zeros.
+Forecast distance,log1p of the zero-based forecast-hour index divided by 24.
+Expert evidence,The selected experts’ transformed point predictions for the current forecast row.

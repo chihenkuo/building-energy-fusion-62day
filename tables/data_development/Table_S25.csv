@@ -1,0 +1,10 @@
+﻿Family,"ASHRAE
+jobs","ASHRAE
+cap choices","CU-BEMS
+jobs","CU-BEMS
+cap choices"
+TimeXer,12,3,12,3
+iTransformer,12,2,12,6
+TimeMixer,12,0,12,0
+TSMixer,12,3,12,7
+TiDE,12,0,12,6

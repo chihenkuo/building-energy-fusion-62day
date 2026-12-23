@@ -1,0 +1,121 @@
+dataset,origin,family,meter,selected_steps,cap_hit,implementation,checkpoint_reload_max_abs_difference,parameter_count,future_covariates
+main,2016-07-01,TimeXer,0,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-07-01,TimeXer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-07-01,TimeXer,2,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-07-01,TimeXer,3,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-07-01,iTransformer,0,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-07-01,iTransformer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-07-01,iTransformer,2,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-07-01,iTransformer,3,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-07-01,TimeMixer,0,75,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-07-01,TimeMixer,1,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-07-01,TimeMixer,2,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-07-01,TimeMixer,3,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-07-01,TSMixer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-07-01,TSMixer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-07-01,TSMixer,2,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-07-01,TSMixer,3,75,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-07-01,TiDE,0,50,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-07-01,TiDE,1,175,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-07-01,TiDE,2,75,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-07-01,TiDE,3,25,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-06-01,TimeXer,0,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-06-01,TimeXer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-06-01,TimeXer,2,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-06-01,TimeXer,3,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-06-01,iTransformer,0,75,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-06-01,iTransformer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-06-01,iTransformer,2,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-06-01,iTransformer,3,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-06-01,TimeMixer,0,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-06-01,TimeMixer,1,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-06-01,TimeMixer,2,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-06-01,TimeMixer,3,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-06-01,TSMixer,0,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-06-01,TSMixer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-06-01,TSMixer,2,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-06-01,TSMixer,3,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-06-01,TiDE,0,75,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-06-01,TiDE,1,75,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-06-01,TiDE,2,175,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-06-01,TiDE,3,50,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-08-01,TimeXer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-08-01,TimeXer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-08-01,TimeXer,2,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-08-01,TimeXer,3,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+main,2016-08-01,iTransformer,0,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-08-01,iTransformer,1,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-08-01,iTransformer,2,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-08-01,iTransformer,3,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+main,2016-08-01,TimeMixer,0,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-08-01,TimeMixer,1,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-08-01,TimeMixer,2,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-08-01,TimeMixer,3,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+main,2016-08-01,TSMixer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-08-01,TSMixer,1,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-08-01,TSMixer,2,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-08-01,TSMixer,3,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+main,2016-08-01,TiDE,0,175,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-08-01,TiDE,1,125,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-08-01,TiDE,2,25,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+main,2016-08-01,TiDE,3,25,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-01-01,TimeXer,0,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-01-01,TimeXer,1,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-01-01,TimeXer,2,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-01-01,iTransformer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-01-01,iTransformer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-01-01,iTransformer,2,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-01-01,TimeMixer,0,25,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-01-01,TimeMixer,1,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-01-01,TimeMixer,2,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-01-01,TSMixer,0,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-01-01,TSMixer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-01-01,TSMixer,2,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-01-01,TiDE,0,125,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-01-01,TiDE,1,50,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-01-01,TiDE,2,100,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-04-01,TimeXer,0,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-04-01,TimeXer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-04-01,TimeXer,2,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-04-01,iTransformer,0,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-04-01,iTransformer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-04-01,iTransformer,2,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-04-01,TimeMixer,0,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-04-01,TimeMixer,1,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-04-01,TimeMixer,2,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-04-01,TSMixer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-04-01,TSMixer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-04-01,TSMixer,2,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-04-01,TiDE,0,175,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-04-01,TiDE,1,200,True,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-04-01,TiDE,2,200,True,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-07-01,TimeXer,0,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-07-01,TimeXer,1,75,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-07-01,TimeXer,2,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-07-01,iTransformer,0,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-07-01,iTransformer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-07-01,iTransformer,2,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-07-01,TimeMixer,0,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-07-01,TimeMixer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-07-01,TimeMixer,2,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-07-01,TSMixer,0,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-07-01,TSMixer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-07-01,TSMixer,2,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-07-01,TiDE,0,200,True,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-07-01,TiDE,1,200,True,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-07-01,TiDE,2,200,True,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-10-01,TimeXer,0,150,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-10-01,TimeXer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-10-01,TimeXer,2,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,2908496,
+external,2019-10-01,iTransformer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-10-01,iTransformer,1,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-10-01,iTransformer,2,125,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,206864,
+external,2019-10-01,TimeMixer,0,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-10-01,TimeMixer,1,50,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-10-01,TimeMixer,2,100,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,6718501,
+external,2019-10-01,TSMixer,0,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-10-01,TSMixer,1,175,False,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-10-01,TSMixer,2,200,True,Pinned TSLib author network with NeuralForecast training wrapper,0.0,1177894,
+external,2019-10-01,TiDE,0,200,True,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-10-01,TiDE,1,100,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing
+external,2019-10-01,TiDE,2,50,False,NeuralForecast3.3 TiDE,0.0,9664158,hour_sin;hour_cos;week_sin;week_cos;year_sin;year_cos;air_temperature;dew_temperature;air_temperature_missing;dew_temperature_missing

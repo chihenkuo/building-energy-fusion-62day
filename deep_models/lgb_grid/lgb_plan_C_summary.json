@@ -1,0 +1,19 @@
+{
+ "plan": "lgb_plan_C.csv",
+ "phase": "C",
+ "root": "runs",
+ "batches": 24,
+ "jobs": 280,
+ "jobs_by_dataset": {
+  "main": 140,
+  "external": 140
+ },
+ "real_plan": true,
+ "grid_sha256": "77e1c7867de21684c5cd331c81ee509590e37058188c6348a2c9e44d3c35beaa",
+ "selection_file": {
+  "path": "lgb_tuning_selection.csv",
+  "sha256": "9dbafc8dd4207b4f44c90af7597ef26ff0b61cb624b67ec3f43e4d8295dac503"
+ },
+ "plan_sha256": "2fba7fae58ce2033054784d2c115da044407af20228b56967bc1a8c261dad272",
+ "created_at": "2026-12-20T22:12:46.289940+08:00"
+}

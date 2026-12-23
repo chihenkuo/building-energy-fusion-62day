@@ -1,0 +1,97 @@
+dataset,origin,model,field,metric,value,unit,observations,complete_observed_days,excluded_incomplete_days
+cofactor2021,2021-01-01,half_hurdle_equal4,hourly_native,rmse,34.96560163001732,kWh per hour interval,64416,2684,106
+cofactor2021,2021-04-01,half_hurdle_equal4,hourly_native,rmse,13.63912274895598,kWh per hour interval,65424,2726,64
+cofactor2021,2021-07-01,half_hurdle_equal4,hourly_native,rmse,6.615106096501719,kWh per hour interval,65448,2727,63
+cofactor2021,2021-10-01,half_hurdle_equal4,hourly_native,rmse,16.3396465573006,kWh per hour interval,65472,2728,62
+cofactor2021,2021-01-01,equal4,hourly_native,rmse,34.9340246693908,kWh per hour interval,64416,2684,106
+cofactor2021,2021-04-01,equal4,hourly_native,rmse,13.36712582930293,kWh per hour interval,65424,2726,64
+cofactor2021,2021-07-01,equal4,hourly_native,rmse,6.808226918747419,kWh per hour interval,65448,2727,63
+cofactor2021,2021-10-01,equal4,hourly_native,rmse,20.89792965940081,kWh per hour interval,65472,2728,62
+cofactor2021,2021-01-01,equal3_chronos,hourly_native,rmse,32.83665766140523,kWh per hour interval,64416,2684,106
+cofactor2021,2021-04-01,equal3_chronos,hourly_native,rmse,13.05705948405673,kWh per hour interval,65424,2726,64
+cofactor2021,2021-07-01,equal3_chronos,hourly_native,rmse,6.657279797553599,kWh per hour interval,65448,2727,63
+cofactor2021,2021-10-01,equal3_chronos,hourly_native,rmse,20.19912535161981,kWh per hour interval,65472,2728,62
+cofactor2021,2021-01-01,direct_lgb127,hourly_native,rmse,34.11175072669413,kWh per hour interval,64416,2684,106
+cofactor2021,2021-04-01,direct_lgb127,hourly_native,rmse,16.52682379162538,kWh per hour interval,65424,2726,64
+cofactor2021,2021-07-01,direct_lgb127,hourly_native,rmse,7.659072724357428,kWh per hour interval,65448,2727,63
+cofactor2021,2021-10-01,direct_lgb127,hourly_native,rmse,13.84955920672655,kWh per hour interval,65472,2728,62
+cofactor2021,2021-01-01,ordinary_hurdle,hourly_native,rmse,35.6558116488597,kWh per hour interval,64416,2684,106
+cofactor2021,2021-04-01,ordinary_hurdle,hourly_native,rmse,16.50546504607373,kWh per hour interval,65424,2726,64
+cofactor2021,2021-07-01,ordinary_hurdle,hourly_native,rmse,7.736742629499139,kWh per hour interval,65448,2727,63
+cofactor2021,2021-10-01,ordinary_hurdle,hourly_native,rmse,13.60127420769122,kWh per hour interval,65472,2728,62
+cofactor2021,2021-01-01,half_lgb_weekly,hourly_native,rmse,37.5365715122706,kWh per hour interval,64416,2684,106
+cofactor2021,2021-04-01,half_lgb_weekly,hourly_native,rmse,13.96746617583168,kWh per hour interval,65424,2726,64
+cofactor2021,2021-07-01,half_lgb_weekly,hourly_native,rmse,6.594100474907322,kWh per hour interval,65448,2727,63
+cofactor2021,2021-10-01,half_lgb_weekly,hourly_native,rmse,23.3332894237195,kWh per hour interval,65472,2728,62
+cofactor2021,2021-01-01,half_hurdle_equal4,daily_total,rmse,741.723997049328,kWh per complete day,2684,2684,106
+cofactor2021,2021-04-01,half_hurdle_equal4,daily_total,rmse,220.0937769737764,kWh per complete day,2726,2726,64
+cofactor2021,2021-07-01,half_hurdle_equal4,daily_total,rmse,114.1641095210929,kWh per complete day,2727,2727,63
+cofactor2021,2021-10-01,half_hurdle_equal4,daily_total,rmse,323.2470990864195,kWh per complete day,2728,2728,62
+cofactor2021,2021-01-01,equal4,daily_total,rmse,731.379224548584,kWh per complete day,2684,2684,106
+cofactor2021,2021-04-01,equal4,daily_total,rmse,209.5794686985169,kWh per complete day,2726,2726,64
+cofactor2021,2021-07-01,equal4,daily_total,rmse,113.3013229279629,kWh per complete day,2727,2727,63
+cofactor2021,2021-10-01,equal4,daily_total,rmse,442.2198776098233,kWh per complete day,2728,2728,62
+cofactor2021,2021-01-01,equal3_chronos,daily_total,rmse,691.6869470289921,kWh per complete day,2684,2684,106
+cofactor2021,2021-04-01,equal3_chronos,daily_total,rmse,199.8360833294792,kWh per complete day,2726,2726,64
+cofactor2021,2021-07-01,equal3_chronos,daily_total,rmse,110.7902516354773,kWh per complete day,2727,2727,63
+cofactor2021,2021-10-01,equal3_chronos,daily_total,rmse,424.028527990756,kWh per complete day,2728,2728,62
+cofactor2021,2021-01-01,direct_lgb127,daily_total,rmse,726.1030863604947,kWh per complete day,2684,2684,106
+cofactor2021,2021-04-01,direct_lgb127,daily_total,rmse,304.9937174894823,kWh per complete day,2726,2726,64
+cofactor2021,2021-07-01,direct_lgb127,daily_total,rmse,139.4990341140795,kWh per complete day,2727,2727,63
+cofactor2021,2021-10-01,direct_lgb127,daily_total,rmse,229.0829468699284,kWh per complete day,2728,2728,62
+cofactor2021,2021-01-01,ordinary_hurdle,daily_total,rmse,761.5876184695541,kWh per complete day,2684,2684,106
+cofactor2021,2021-04-01,ordinary_hurdle,daily_total,rmse,304.5860068035018,kWh per complete day,2726,2726,64
+cofactor2021,2021-07-01,ordinary_hurdle,daily_total,rmse,140.1584542300259,kWh per complete day,2727,2727,63
+cofactor2021,2021-10-01,ordinary_hurdle,daily_total,rmse,228.7298352827261,kWh per complete day,2728,2728,62
+cofactor2021,2021-01-01,half_lgb_weekly,daily_total,rmse,819.3417553101257,kWh per complete day,2684,2684,106
+cofactor2021,2021-04-01,half_lgb_weekly,daily_total,rmse,228.5849033517298,kWh per complete day,2726,2726,64
+cofactor2021,2021-07-01,half_lgb_weekly,daily_total,rmse,110.6587222398009,kWh per complete day,2727,2727,63
+cofactor2021,2021-10-01,half_lgb_weekly,daily_total,rmse,502.5174986386048,kWh per complete day,2728,2728,62
+cofactor2021,2021-01-01,half_hurdle_equal4,daily_max_hour_interval,rmse,54.24770844931388,kW mean over one hour,2684,2684,106
+cofactor2021,2021-04-01,half_hurdle_equal4,daily_max_hour_interval,rmse,22.70456185627454,kW mean over one hour,2726,2726,64
+cofactor2021,2021-07-01,half_hurdle_equal4,daily_max_hour_interval,rmse,10.36836972400136,kW mean over one hour,2727,2727,63
+cofactor2021,2021-10-01,half_hurdle_equal4,daily_max_hour_interval,rmse,25.18691069058511,kW mean over one hour,2728,2728,62
+cofactor2021,2021-01-01,equal4,daily_max_hour_interval,rmse,55.5683852847819,kW mean over one hour,2684,2684,106
+cofactor2021,2021-04-01,equal4,daily_max_hour_interval,rmse,20.14722512408459,kW mean over one hour,2726,2726,64
+cofactor2021,2021-07-01,equal4,daily_max_hour_interval,rmse,10.95930077205675,kW mean over one hour,2727,2727,63
+cofactor2021,2021-10-01,equal4,daily_max_hour_interval,rmse,30.38459689856086,kW mean over one hour,2728,2728,62
+cofactor2021,2021-01-01,equal3_chronos,daily_max_hour_interval,rmse,50.91522902639205,kW mean over one hour,2684,2684,106
+cofactor2021,2021-04-01,equal3_chronos,daily_max_hour_interval,rmse,19.48134146757883,kW mean over one hour,2726,2726,64
+cofactor2021,2021-07-01,equal3_chronos,daily_max_hour_interval,rmse,10.61450524910008,kW mean over one hour,2727,2727,63
+cofactor2021,2021-10-01,equal3_chronos,daily_max_hour_interval,rmse,29.21731389321048,kW mean over one hour,2728,2728,62
+cofactor2021,2021-01-01,direct_lgb127,daily_max_hour_interval,rmse,50.03581368218314,kW mean over one hour,2684,2684,106
+cofactor2021,2021-04-01,direct_lgb127,daily_max_hour_interval,rmse,26.62230996541888,kW mean over one hour,2726,2726,64
+cofactor2021,2021-07-01,direct_lgb127,daily_max_hour_interval,rmse,11.23978195416234,kW mean over one hour,2727,2727,63
+cofactor2021,2021-10-01,direct_lgb127,daily_max_hour_interval,rmse,21.82034329938892,kW mean over one hour,2728,2728,62
+cofactor2021,2021-01-01,ordinary_hurdle,daily_max_hour_interval,rmse,53.12764150572217,kW mean over one hour,2684,2684,106
+cofactor2021,2021-04-01,ordinary_hurdle,daily_max_hour_interval,rmse,26.58401270097905,kW mean over one hour,2726,2726,64
+cofactor2021,2021-07-01,ordinary_hurdle,daily_max_hour_interval,rmse,11.66974173207024,kW mean over one hour,2727,2727,63
+cofactor2021,2021-10-01,ordinary_hurdle,daily_max_hour_interval,rmse,21.28103731113601,kW mean over one hour,2728,2728,62
+cofactor2021,2021-01-01,half_lgb_weekly,daily_max_hour_interval,rmse,55.74141452834198,kW mean over one hour,2684,2684,106
+cofactor2021,2021-04-01,half_lgb_weekly,daily_max_hour_interval,rmse,19.81897864607256,kW mean over one hour,2726,2726,64
+cofactor2021,2021-07-01,half_lgb_weekly,daily_max_hour_interval,rmse,9.939108860257479,kW mean over one hour,2727,2727,63
+cofactor2021,2021-10-01,half_lgb_weekly,daily_max_hour_interval,rmse,33.89884971340798,kW mean over one hour,2728,2728,62
+cofactor2021,2021-01-01,half_hurdle_equal4,hourly_native,aggregate_bias_pct,-20.83855343089742,Signed bias (%),64416,2684,106
+cofactor2021,2021-04-01,half_hurdle_equal4,hourly_native,aggregate_bias_pct,-5.938087954124828,Signed bias (%),65424,2726,64
+cofactor2021,2021-07-01,half_hurdle_equal4,hourly_native,aggregate_bias_pct,-4.570680652536767,Signed bias (%),65448,2727,63
+cofactor2021,2021-10-01,half_hurdle_equal4,hourly_native,aggregate_bias_pct,-13.31695647371291,Signed bias (%),65472,2728,62
+cofactor2021,2021-01-01,equal4,hourly_native,aggregate_bias_pct,-20.98836588134834,Signed bias (%),64416,2684,106
+cofactor2021,2021-04-01,equal4,hourly_native,aggregate_bias_pct,4.10798822385808,Signed bias (%),65424,2726,64
+cofactor2021,2021-07-01,equal4,hourly_native,aggregate_bias_pct,0.6445493422142585,Signed bias (%),65448,2727,63
+cofactor2021,2021-10-01,equal4,hourly_native,aggregate_bias_pct,-20.05307674974168,Signed bias (%),65472,2728,62
+cofactor2021,2021-01-01,equal3_chronos,hourly_native,aggregate_bias_pct,-19.14374028611647,Signed bias (%),64416,2684,106
+cofactor2021,2021-04-01,equal3_chronos,hourly_native,aggregate_bias_pct,3.477553787638261,Signed bias (%),65424,2726,64
+cofactor2021,2021-07-01,equal3_chronos,hourly_native,aggregate_bias_pct,-0.1667484572373903,Signed bias (%),65448,2727,63
+cofactor2021,2021-10-01,equal3_chronos,hourly_native,aggregate_bias_pct,-19.10451139621847,Signed bias (%),65472,2728,62
+cofactor2021,2021-01-01,direct_lgb127,hourly_native,aggregate_bias_pct,-18.3180228359289,Signed bias (%),64416,2684,106
+cofactor2021,2021-04-01,direct_lgb127,hourly_native,aggregate_bias_pct,-13.8863968229813,Signed bias (%),65424,2726,64
+cofactor2021,2021-07-01,direct_lgb127,hourly_native,aggregate_bias_pct,-7.918306775605998,Signed bias (%),65448,2727,63
+cofactor2021,2021-10-01,direct_lgb127,hourly_native,aggregate_bias_pct,-4.318978317473452,Signed bias (%),65472,2728,62
+cofactor2021,2021-01-01,ordinary_hurdle,hourly_native,aggregate_bias_pct,-20.0106749621879,Signed bias (%),64416,2684,106
+cofactor2021,2021-04-01,ordinary_hurdle,hourly_native,aggregate_bias_pct,-13.87866288876056,Signed bias (%),65424,2726,64
+cofactor2021,2021-07-01,ordinary_hurdle,hourly_native,aggregate_bias_pct,-7.843489105193676,Signed bias (%),65448,2727,63
+cofactor2021,2021-10-01,ordinary_hurdle,hourly_native,aggregate_bias_pct,-4.771006560461398,Signed bias (%),65472,2728,62
+cofactor2021,2021-01-01,half_lgb_weekly,hourly_native,aggregate_bias_pct,-23.89783670690366,Signed bias (%),64416,2684,106
+cofactor2021,2021-04-01,half_lgb_weekly,hourly_native,aggregate_bias_pct,5.246255363617454,Signed bias (%),65424,2726,64
+cofactor2021,2021-07-01,half_lgb_weekly,hourly_native,aggregate_bias_pct,-0.1855319268901014,Signed bias (%),65448,2727,63
+cofactor2021,2021-10-01,half_lgb_weekly,hourly_native,aggregate_bias_pct,-25.78474432669391,Signed bias (%),65472,2728,62

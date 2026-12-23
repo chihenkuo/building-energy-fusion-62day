@@ -1,0 +1,11 @@
+﻿Rule,ASHRAE RMSLE,CU-BEMS RMSLE
+Equal five,0.968547,0.341376
+Global five,0.968011,0.342461
+Generic five,0.965184,0.341755
+Conditioned five,0.962837,0.343286
+Generic with heads,0.964421,0.342203
+Conditioned with heads,0.962495,0.343652
+Without support,0.964359,0.342923
+Without stability,0.963518,0.342102
+Without horizon,0.964490,0.342754
+Without zero fraction,0.961883,0.343317

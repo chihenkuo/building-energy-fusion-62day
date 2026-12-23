@@ -1,0 +1,5088 @@
+{
+  "status": "COMPLETE_BOUND_SCORING_AND_FROZEN_INTERVALS_NO_MODEL_SELECTION",
+  "release_sha256": "5985c58da202192e3bc2a6cefe4046793000505c1d12d0135fb2eab85a0f8e97",
+  "year_entry_primary": [
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 1.0173768429333578,
+      "macro_stream_rmsle": 0.6074136862216281,
+      "sse": 3595498.654924551,
+      "float64_target_sensitivity_rmsle": 1.0173768425357248,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1636390.7910608584,
+          "rmsle": 2.4855952308422125
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1959107.863863693,
+          "rmsle": 0.7813648255253131
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 286219.5645507169,
+          "rmsle": 0.8519977986629331
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1334629.3235945895,
+          "rmsle": 1.065666010188183
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1974649.766779245,
+          "rmsle": 1.0183275756336538
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 0.9579781484335397,
+      "macro_stream_rmsle": 0.5891854623780053,
+      "sse": 3187914.3160252143,
+      "float64_target_sensitivity_rmsle": 0.9579781478024249,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1517113.8525465778,
+          "rmsle": 2.3932936057024583
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1670800.463478636,
+          "rmsle": 0.7215841355339012
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 204417.63654695652,
+          "rmsle": 0.7200256960904992
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1149621.023821908,
+          "rmsle": 0.9890497360714264
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1833875.6556563494,
+          "rmsle": 0.9813578660159104
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 0.9733758219207217,
+      "macro_stream_rmsle": 0.6019179310752607,
+      "sse": 3291217.1930563035,
+      "float64_target_sensitivity_rmsle": 0.9733758213281976,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1555122.1369510323,
+          "rmsle": 2.4230877684691308
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1736095.0561052717,
+          "rmsle": 0.7355487013476664
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 219971.17407740685,
+          "rmsle": 0.746915893384284
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1180300.613141757,
+          "rmsle": 1.0021600799336083
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1890945.40583714,
+          "rmsle": 0.9965106864416831
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 1.2047912707335686,
+      "macro_stream_rmsle": 0.7225722637493257,
+      "sse": 5042188.2804167345,
+      "float64_target_sensitivity_rmsle": 1.2047912703347439,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1898702.4148752424,
+          "rmsle": 2.6774128593781086
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 3143485.865541492,
+          "rmsle": 0.9897612318328787
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 477020.65379152755,
+          "rmsle": 1.0999106470121724
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1869701.816254896,
+          "rmsle": 1.26132486619419
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 2695465.8103703107,
+          "rmsle": 1.1897600416919982
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 1.200356802221733,
+      "macro_stream_rmsle": 0.6817230462973157,
+      "sse": 5005139.080946831,
+      "float64_target_sensitivity_rmsle": 1.2003568020513744,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1969006.990817772,
+          "rmsle": 2.7265315193211057
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 3036132.0901290597,
+          "rmsle": 0.9727136580233998
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 481127.3877292366,
+          "rmsle": 1.104635138522177
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1862646.5216581146,
+          "rmsle": 1.2589428207273083
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 2661365.17155948,
+          "rmsle": 1.1822101936566412
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 0.9933452124850752,
+      "macro_stream_rmsle": 0.6203293267870578,
+      "sse": 3427645.0345486538,
+      "float64_target_sensitivity_rmsle": 0.9933452120207155,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1567542.5700843574,
+          "rmsle": 2.432744870463718
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1860102.4644642966,
+          "rmsle": 0.7613653656368753
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 268158.02068896126,
+          "rmsle": 0.8246776221506139
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1270279.0325969746,
+          "rmsle": 1.039657635551307
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1889207.9812627179,
+          "rmsle": 0.9960527779182194
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.2976940724861984,
+      "macro_stream_rmsle": 0.2687734062806581,
+      "sse": 5708.65934326881,
+      "float64_target_sensitivity_rmsle": 0.2976940647080968,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 5708.65934326881,
+          "rmsle": 0.2976940724861984
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 644.6569538986665,
+          "rmsle": 0.2962770431794841
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 1974.0222721122982,
+          "rmsle": 0.3004769863476493
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3089.9801172578454,
+          "rmsle": 0.29624918529901034
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3031321352463677,
+      "macro_stream_rmsle": 0.28077644470503466,
+      "sse": 5919.1277128477295,
+      "float64_target_sensitivity_rmsle": 0.30313212710769744,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 5919.1277128477295,
+          "rmsle": 0.3031321352463677
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 670.0620726901486,
+          "rmsle": 0.3020585853487091
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2128.2555132943726,
+          "rmsle": 0.311994597771091
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3120.8101268632076,
+          "rmsle": 0.29772341749309467
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.2845690047964705,
+      "macro_stream_rmsle": 0.26147016921117233,
+      "sse": 5216.376663106828,
+      "float64_target_sensitivity_rmsle": 0.28456899719527057,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 5216.376663106828,
+          "rmsle": 0.2845690047964705
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 625.2898442780042,
+          "rmsle": 0.29179265352683864
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 1847.4735552039879,
+          "rmsle": 0.29068612727226395
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 2743.6132636248367,
+          "rmsle": 0.27915201630233455
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3251820288819104,
+      "macro_stream_rmsle": 0.27445986161204533,
+      "sse": 6811.563756489984,
+      "float64_target_sensitivity_rmsle": 0.32518202272474167,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 6811.563756489984,
+          "rmsle": 0.3251820288819104
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 755.4499027448225,
+          "rmsle": 0.32072772278093253
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2256.66401637982,
+          "rmsle": 0.3212688676869436
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3799.4498373653423,
+          "rmsle": 0.3285032569649083
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.33001299600038314,
+      "macro_stream_rmsle": 0.2817393344750859,
+      "sse": 7015.454930117656,
+      "float64_target_sensitivity_rmsle": 0.3300129894433777,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 7015.454930117656,
+          "rmsle": 0.33001299600038314
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 784.1836120751566,
+          "rmsle": 0.32677027753513055
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2340.542993054046,
+          "rmsle": 0.3271850883054177
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3890.7283249884526,
+          "rmsle": 0.33242584056245567
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.32598421572596953,
+      "macro_stream_rmsle": 0.2998603233102208,
+      "sse": 6845.211904661859,
+      "float64_target_sensitivity_rmsle": 0.32598420678137213,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 6845.211904661859,
+          "rmsle": 0.32598421572596953
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 745.6906869679606,
+          "rmsle": 0.31864934161171693
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2377.8395421613504,
+          "rmsle": 0.329781632154912
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3721.681675532547,
+          "rmsle": 0.32512392877475704
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    }
+  ],
+  "four_origin_prequential_secondary": [
+    {
+      "dataset": "bdg2017",
+      "model": "half_hurdle_equal4",
+      "four_origin_mean_rmsle": 0.969762881074048
+    },
+    {
+      "dataset": "bdg2017",
+      "model": "equal4",
+      "four_origin_mean_rmsle": 0.9665730201361614
+    },
+    {
+      "dataset": "bdg2017",
+      "model": "equal3_chronos",
+      "four_origin_mean_rmsle": 0.9761530256907257
+    },
+    {
+      "dataset": "bdg2017",
+      "model": "direct_lgb127",
+      "four_origin_mean_rmsle": 1.1187809520258876
+    },
+    {
+      "dataset": "bdg2017",
+      "model": "ordinary_hurdle",
+      "four_origin_mean_rmsle": 1.1285518275061752
+    },
+    {
+      "dataset": "bdg2017",
+      "model": "half_lgb_weekly",
+      "four_origin_mean_rmsle": 0.9898575104756522
+    },
+    {
+      "dataset": "cofactor2021",
+      "model": "half_hurdle_equal4",
+      "four_origin_mean_rmsle": 0.3009837550750773
+    },
+    {
+      "dataset": "cofactor2021",
+      "model": "equal4",
+      "four_origin_mean_rmsle": 0.32727317838513464
+    },
+    {
+      "dataset": "cofactor2021",
+      "model": "equal3_chronos",
+      "four_origin_mean_rmsle": 0.3197726233698075
+    },
+    {
+      "dataset": "cofactor2021",
+      "model": "direct_lgb127",
+      "four_origin_mean_rmsle": 0.34517580112791396
+    },
+    {
+      "dataset": "cofactor2021",
+      "model": "ordinary_hurdle",
+      "four_origin_mean_rmsle": 0.3397491288598402
+    },
+    {
+      "dataset": "cofactor2021",
+      "model": "half_lgb_weekly",
+      "four_origin_mean_rmsle": 0.35542352943677674
+    }
+  ],
+  "per_origin_metrics": [
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 1.0173768429333578,
+      "macro_stream_rmsle": 0.6074136862216281,
+      "sse": 3595498.654924551,
+      "float64_target_sensitivity_rmsle": 1.0173768425357248,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1636390.7910608584,
+          "rmsle": 2.4855952308422125
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1959107.863863693,
+          "rmsle": 0.7813648255253131
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 286219.5645507169,
+          "rmsle": 0.8519977986629331
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1334629.3235945895,
+          "rmsle": 1.065666010188183
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1974649.766779245,
+          "rmsle": 1.0183275756336538
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 0.9579781484335397,
+      "macro_stream_rmsle": 0.5891854623780053,
+      "sse": 3187914.3160252143,
+      "float64_target_sensitivity_rmsle": 0.9579781478024249,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1517113.8525465778,
+          "rmsle": 2.3932936057024583
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1670800.463478636,
+          "rmsle": 0.7215841355339012
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 204417.63654695652,
+          "rmsle": 0.7200256960904992
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1149621.023821908,
+          "rmsle": 0.9890497360714264
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1833875.6556563494,
+          "rmsle": 0.9813578660159104
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 0.9733758219207217,
+      "macro_stream_rmsle": 0.6019179310752607,
+      "sse": 3291217.1930563035,
+      "float64_target_sensitivity_rmsle": 0.9733758213281976,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1555122.1369510323,
+          "rmsle": 2.4230877684691308
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1736095.0561052717,
+          "rmsle": 0.7355487013476664
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 219971.17407740685,
+          "rmsle": 0.746915893384284
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1180300.613141757,
+          "rmsle": 1.0021600799336083
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1890945.40583714,
+          "rmsle": 0.9965106864416831
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 1.2047912707335686,
+      "macro_stream_rmsle": 0.7225722637493257,
+      "sse": 5042188.2804167345,
+      "float64_target_sensitivity_rmsle": 1.2047912703347439,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1898702.4148752424,
+          "rmsle": 2.6774128593781086
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 3143485.865541492,
+          "rmsle": 0.9897612318328787
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 477020.65379152755,
+          "rmsle": 1.0999106470121724
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1869701.816254896,
+          "rmsle": 1.26132486619419
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 2695465.8103703107,
+          "rmsle": 1.1897600416919982
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 1.200356802221733,
+      "macro_stream_rmsle": 0.6817230462973157,
+      "sse": 5005139.080946831,
+      "float64_target_sensitivity_rmsle": 1.2003568020513744,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1969006.990817772,
+          "rmsle": 2.7265315193211057
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 3036132.0901290597,
+          "rmsle": 0.9727136580233998
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 481127.3877292366,
+          "rmsle": 1.104635138522177
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1862646.5216581146,
+          "rmsle": 1.2589428207273083
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 2661365.17155948,
+          "rmsle": 1.1822101936566412
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3473725,
+      "missing_target_rows": 67715,
+      "scored_streams": 2375,
+      "metadata_streams": 2380,
+      "rmsle": 0.9933452124850752,
+      "macro_stream_rmsle": 0.6203293267870578,
+      "sse": 3427645.0345486538,
+      "float64_target_sensitivity_rmsle": 0.9933452120207155,
+      "strata": {
+        "zero": {
+          "n": 264866,
+          "sse": 1567542.5700843574,
+          "rmsle": 2.432744870463718
+        },
+        "positive": {
+          "n": 3208859,
+          "sse": 1860102.4644642966,
+          "rmsle": 0.7613653656368753
+        },
+        "horizon_days1_7": {
+          "n": 394296,
+          "sse": 268158.02068896126,
+          "rmsle": 0.8246776221506139
+        },
+        "horizon_days8_28": {
+          "n": 1175218,
+          "sse": 1270279.0325969746,
+          "rmsle": 1.039657635551307
+        },
+        "horizon_days29_62": {
+          "n": 1904211,
+          "sse": 1889207.9812627179,
+          "rmsle": 0.9960527779182194
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3510950,
+      "missing_target_rows": 30490,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 0.9943320551520274,
+      "macro_stream_rmsle": 0.6888878606266368,
+      "sse": 3471263.0494431267,
+      "float64_target_sensitivity_rmsle": 0.994332055089111,
+      "strata": {
+        "zero": {
+          "n": 254571,
+          "sse": 1475945.1812804479,
+          "rmsle": 2.407856769257729
+        },
+        "positive": {
+          "n": 3256379,
+          "sse": 1995317.8681626788,
+          "rmsle": 0.7827779312709672
+        },
+        "horizon_days1_7": {
+          "n": 395191,
+          "sse": 340733.7648925974,
+          "rmsle": 0.9285473678321486
+        },
+        "horizon_days8_28": {
+          "n": 1186583,
+          "sse": 1017753.3143133998,
+          "rmsle": 0.9261305314390411
+        },
+        "horizon_days29_62": {
+          "n": 1929176,
+          "sse": 2112775.9702371294,
+          "rmsle": 1.0465037747125583
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3510950,
+      "missing_target_rows": 30490,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.0332170871441524,
+      "macro_stream_rmsle": 0.6894625940912116,
+      "sse": 3748070.958246639,
+      "float64_target_sensitivity_rmsle": 1.0332170871500514,
+      "strata": {
+        "zero": {
+          "n": 254571,
+          "sse": 1478046.2538487553,
+          "rmsle": 2.4095700045102033
+        },
+        "positive": {
+          "n": 3256379,
+          "sse": 2270024.704397884,
+          "rmsle": 0.8349256803056742
+        },
+        "horizon_days1_7": {
+          "n": 395191,
+          "sse": 303362.01106522814,
+          "rmsle": 0.8761471944265878
+        },
+        "horizon_days8_28": {
+          "n": 1186583,
+          "sse": 1056857.183281473,
+          "rmsle": 0.9437546203046421
+        },
+        "horizon_days29_62": {
+          "n": 1929176,
+          "sse": 2387851.763899938,
+          "rmsle": 1.1125454350510748
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3510950,
+      "missing_target_rows": 30490,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.0449650268189536,
+      "macro_stream_rmsle": 0.7044344881515271,
+      "sse": 3833788.548846236,
+      "float64_target_sensitivity_rmsle": 1.044965026796013,
+      "strata": {
+        "zero": {
+          "n": 254571,
+          "sse": 1558242.999207296,
+          "rmsle": 2.4740765214323712
+        },
+        "positive": {
+          "n": 3256379,
+          "sse": 2275545.54963894,
+          "rmsle": 0.8359403600613233
+        },
+        "horizon_days1_7": {
+          "n": 395191,
+          "sse": 321489.51368688885,
+          "rmsle": 0.9019446422662952
+        },
+        "horizon_days8_28": {
+          "n": 1186583,
+          "sse": 1083249.6232320024,
+          "rmsle": 0.9554659448367214
+        },
+        "horizon_days29_62": {
+          "n": 1929176,
+          "sse": 2429049.4119273443,
+          "rmsle": 1.122101775269161
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3510950,
+      "missing_target_rows": 30490,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.1478000748700805,
+      "macro_stream_rmsle": 0.7645702562050948,
+      "sse": 4625483.564431165,
+      "float64_target_sensitivity_rmsle": 1.1478000748102943,
+      "strata": {
+        "zero": {
+          "n": 254571,
+          "sse": 1861654.4609735578,
+          "rmsle": 2.7042390098950055
+        },
+        "positive": {
+          "n": 3256379,
+          "sse": 2763829.103457608,
+          "rmsle": 0.9212725265257163
+        },
+        "horizon_days1_7": {
+          "n": 395191,
+          "sse": 496018.7697906302,
+          "rmsle": 1.1203288832907745
+        },
+        "horizon_days8_28": {
+          "n": 1186583,
+          "sse": 1415393.396637439,
+          "rmsle": 1.0921681856145424
+        },
+        "horizon_days29_62": {
+          "n": 1929176,
+          "sse": 2714071.3980030958,
+          "rmsle": 1.1861092940263716
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3510950,
+      "missing_target_rows": 30490,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.1406597900067499,
+      "macro_stream_rmsle": 0.7651880674949629,
+      "sse": 4568113.744967943,
+      "float64_target_sensitivity_rmsle": 1.1406597898917161,
+      "strata": {
+        "zero": {
+          "n": 254571,
+          "sse": 1774659.9730973835,
+          "rmsle": 2.640299009231184
+        },
+        "positive": {
+          "n": 3256379,
+          "sse": 2793453.771870559,
+          "rmsle": 0.9261967904128052
+        },
+        "horizon_days1_7": {
+          "n": 395191,
+          "sse": 469146.75132640003,
+          "rmsle": 1.0895592044814242
+        },
+        "horizon_days8_28": {
+          "n": 1186583,
+          "sse": 1361384.9242922002,
+          "rmsle": 1.0711280870852458
+        },
+        "horizon_days29_62": {
+          "n": 1929176,
+          "sse": 2737582.069349343,
+          "rmsle": 1.191235558353047
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3510950,
+      "missing_target_rows": 30490,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.0475677400679522,
+      "macro_stream_rmsle": 0.7217014620600709,
+      "sse": 3852910.105070608,
+      "float64_target_sensitivity_rmsle": 1.0475677400428092,
+      "strata": {
+        "zero": {
+          "n": 254571,
+          "sse": 1653913.277730144,
+          "rmsle": 2.5488947489986105
+        },
+        "positive": {
+          "n": 3256379,
+          "sse": 2198996.827340464,
+          "rmsle": 0.821759680196308
+        },
+        "horizon_days1_7": {
+          "n": 395191,
+          "sse": 363184.0842829936,
+          "rmsle": 0.9586495691160027
+        },
+        "horizon_days8_28": {
+          "n": 1186583,
+          "sse": 1119413.0470695137,
+          "rmsle": 0.9712837463415109
+        },
+        "horizon_days29_62": {
+          "n": 1929176,
+          "sse": 2370312.973718101,
+          "rmsle": 1.1084520772307893
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3474109,
+      "missing_target_rows": 67331,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 0.8673587228891588,
+      "macro_stream_rmsle": 0.5956355725172101,
+      "sse": 2613610.951509029,
+      "float64_target_sensitivity_rmsle": 0.867358723073577,
+      "strata": {
+        "zero": {
+          "n": 232878,
+          "sse": 1072463.742278878,
+          "rmsle": 2.1459869564309
+        },
+        "positive": {
+          "n": 3241231,
+          "sse": 1541147.209230151,
+          "rmsle": 0.6895520756724725
+        },
+        "horizon_days1_7": {
+          "n": 396436,
+          "sse": 347313.51633077,
+          "rmsle": 0.9359966615880181
+        },
+        "horizon_days8_28": {
+          "n": 1164118,
+          "sse": 848202.6167135679,
+          "rmsle": 0.8535938977722766
+        },
+        "horizon_days29_62": {
+          "n": 1913555,
+          "sse": 1418094.8184646913,
+          "rmsle": 0.860859269910372
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3474109,
+      "missing_target_rows": 67331,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 0.8075232385206941,
+      "macro_stream_rmsle": 0.5156263865688674,
+      "sse": 2265444.872550901,
+      "float64_target_sensitivity_rmsle": 0.8075232388484614,
+      "strata": {
+        "zero": {
+          "n": 232878,
+          "sse": 906527.7173431908,
+          "rmsle": 1.9729964886351
+        },
+        "positive": {
+          "n": 3241231,
+          "sse": 1358917.1552077099,
+          "rmsle": 0.6475025732018784
+        },
+        "horizon_days1_7": {
+          "n": 396436,
+          "sse": 177223.06191642067,
+          "rmsle": 0.6686110889104657
+        },
+        "horizon_days8_28": {
+          "n": 1164118,
+          "sse": 674177.1240877302,
+          "rmsle": 0.761006741077123
+        },
+        "horizon_days29_62": {
+          "n": 1913555,
+          "sse": 1414044.68654675,
+          "rmsle": 0.8596290677467624
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3474109,
+      "missing_target_rows": 67331,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 0.8207429449200218,
+      "macro_stream_rmsle": 0.5366023591779603,
+      "sse": 2340225.7666724273,
+      "float64_target_sensitivity_rmsle": 0.8207429452348179,
+      "strata": {
+        "zero": {
+          "n": 232878,
+          "sse": 936106.6893094832,
+          "rmsle": 2.0049264393865323
+        },
+        "positive": {
+          "n": 3241231,
+          "sse": 1404119.077362944,
+          "rmsle": 0.6581834806944856
+        },
+        "horizon_days1_7": {
+          "n": 396436,
+          "sse": 200768.51972572086,
+          "rmsle": 0.711641498856194
+        },
+        "horizon_days8_28": {
+          "n": 1164118,
+          "sse": 706115.3579556972,
+          "rmsle": 0.7788240006212599
+        },
+        "horizon_days29_62": {
+          "n": 1913555,
+          "sse": 1433341.888991009,
+          "rmsle": 0.8654747897358648
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3474109,
+      "missing_target_rows": 67331,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.0551980250558683,
+      "macro_stream_rmsle": 0.7239797988033194,
+      "sse": 3868221.9028852475,
+      "float64_target_sensitivity_rmsle": 1.0551980252122244,
+      "strata": {
+        "zero": {
+          "n": 232878,
+          "sse": 1386335.8862547148,
+          "rmsle": 2.4398886197973844
+        },
+        "positive": {
+          "n": 3241231,
+          "sse": 2481886.016630533,
+          "rmsle": 0.8750561553900875
+        },
+        "horizon_days1_7": {
+          "n": 396436,
+          "sse": 587077.4442372425,
+          "rmsle": 1.2169175508529615
+        },
+        "horizon_days8_28": {
+          "n": 1164118,
+          "sse": 1364623.1280662534,
+          "rmsle": 1.0826993138116978
+        },
+        "horizon_days29_62": {
+          "n": 1913555,
+          "sse": 1916521.330581752,
+          "rmsle": 1.0007747835559118
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3474109,
+      "missing_target_rows": 67331,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 1.0657348282603822,
+      "macro_stream_rmsle": 0.7327071772464256,
+      "sse": 3945860.776945739,
+      "float64_target_sensitivity_rmsle": 1.065734828312209,
+      "strata": {
+        "zero": {
+          "n": 232878,
+          "sse": 1419121.2698914865,
+          "rmsle": 2.4685704350913324
+        },
+        "positive": {
+          "n": 3241231,
+          "sse": 2526739.5070542526,
+          "rmsle": 0.8829279060192594
+        },
+        "horizon_days1_7": {
+          "n": 396436,
+          "sse": 725554.0116441087,
+          "rmsle": 1.3528459040808565
+        },
+        "horizon_days8_28": {
+          "n": 1164118,
+          "sse": 1311361.128086397,
+          "rmsle": 1.0613598401989255
+        },
+        "horizon_days29_62": {
+          "n": 1913555,
+          "sse": 1908945.6372152334,
+          "rmsle": 0.99879487605894
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3474109,
+      "missing_target_rows": 67331,
+      "scored_streams": 2372,
+      "metadata_streams": 2380,
+      "rmsle": 0.8519871509678184,
+      "macro_stream_rmsle": 0.579700341057325,
+      "sse": 2521793.5553586297,
+      "float64_target_sensitivity_rmsle": 0.8519871512683665,
+      "strata": {
+        "zero": {
+          "n": 232878,
+          "sse": 1023013.0060653167,
+          "rmsle": 2.095927935852257
+        },
+        "positive": {
+          "n": 3241231,
+          "sse": 1498780.5492933132,
+          "rmsle": 0.680008015900769
+        },
+        "horizon_days1_7": {
+          "n": 396436,
+          "sse": 280271.6393389,
+          "rmsle": 0.8408200014126089
+        },
+        "horizon_days8_28": {
+          "n": 1164118,
+          "sse": 825517.264979952,
+          "rmsle": 0.8421017658362927
+        },
+        "horizon_days29_62": {
+          "n": 1913555,
+          "sse": 1416004.651039778,
+          "rmsle": 0.8602246143525303
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3499626,
+      "missing_target_rows": 41814,
+      "scored_streams": 2374,
+      "metadata_streams": 2380,
+      "rmsle": 0.9999839033216479,
+      "macro_stream_rmsle": 0.6991934809487419,
+      "sse": 3499513.3361986144,
+      "float64_target_sensitivity_rmsle": 0.9999839035741708,
+      "strata": {
+        "zero": {
+          "n": 255169,
+          "sse": 1534857.6979849236,
+          "rmsle": 2.4525626072079834
+        },
+        "positive": {
+          "n": 3244457,
+          "sse": 1964655.6382136913,
+          "rmsle": 0.7781659223195234
+        },
+        "horizon_days1_7": {
+          "n": 396119,
+          "sse": 287335.4342344842,
+          "rmsle": 0.851690408292764
+        },
+        "horizon_days8_28": {
+          "n": 1183381,
+          "sse": 984272.180184399,
+          "rmsle": 0.9120009885254338
+        },
+        "horizon_days29_62": {
+          "n": 1920126,
+          "sse": 2227905.7217797316,
+          "rmsle": 1.0771682409459313
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3499626,
+      "missing_target_rows": 41814,
+      "scored_streams": 2374,
+      "metadata_streams": 2380,
+      "rmsle": 1.0675736064462593,
+      "macro_stream_rmsle": 0.7140187918938091,
+      "sse": 3988570.6653188174,
+      "float64_target_sensitivity_rmsle": 1.067573606741899,
+      "strata": {
+        "zero": {
+          "n": 255169,
+          "sse": 1629172.5037458953,
+          "rmsle": 2.526792505090599
+        },
+        "positive": {
+          "n": 3244457,
+          "sse": 2359398.161572922,
+          "rmsle": 0.8527654706480731
+        },
+        "horizon_days1_7": {
+          "n": 396119,
+          "sse": 195022.2302202863,
+          "rmsle": 0.7016640442278097
+        },
+        "horizon_days8_28": {
+          "n": 1183381,
+          "sse": 905928.4218606508,
+          "rmsle": 0.8749528426741597
+        },
+        "horizon_days29_62": {
+          "n": 1920126,
+          "sse": 2887620.01323788,
+          "rmsle": 1.2263238012130753
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3499626,
+      "missing_target_rows": 41814,
+      "scored_streams": 2374,
+      "metadata_streams": 2380,
+      "rmsle": 1.0655283091032057,
+      "macro_stream_rmsle": 0.7240082029212234,
+      "sse": 3973302.400135194,
+      "float64_target_sensitivity_rmsle": 1.0655283093762045,
+      "strata": {
+        "zero": {
+          "n": 255169,
+          "sse": 1684838.2064029886,
+          "rmsle": 2.569597761826499
+        },
+        "positive": {
+          "n": 3244457,
+          "sse": 2288464.193732206,
+          "rmsle": 0.839848690700267
+        },
+        "horizon_days1_7": {
+          "n": 396119,
+          "sse": 215179.72567094304,
+          "rmsle": 0.737034534678406
+        },
+        "horizon_days8_28": {
+          "n": 1183381,
+          "sse": 940660.8872226656,
+          "rmsle": 0.8915675374346147
+        },
+        "horizon_days29_62": {
+          "n": 1920126,
+          "sse": 2817461.7872415856,
+          "rmsle": 1.211334685602689
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3499626,
+      "missing_target_rows": 41814,
+      "scored_streams": 2374,
+      "metadata_streams": 2380,
+      "rmsle": 1.0673344374440326,
+      "macro_stream_rmsle": 0.7538397253269972,
+      "sse": 3986783.742891187,
+      "float64_target_sensitivity_rmsle": 1.067334437523289,
+      "strata": {
+        "zero": {
+          "n": 255169,
+          "sse": 1687952.9374203123,
+          "rmsle": 2.5719718503900113
+        },
+        "positive": {
+          "n": 3244457,
+          "sse": 2298830.8054708745,
+          "rmsle": 0.8417487745495377
+        },
+        "horizon_days1_7": {
+          "n": 396119,
+          "sse": 414119.47460492793,
+          "rmsle": 1.0224686246407644
+        },
+        "horizon_days8_28": {
+          "n": 1183381,
+          "sse": 1267984.3440810218,
+          "rmsle": 1.035129414071226
+        },
+        "horizon_days29_62": {
+          "n": 1920126,
+          "sse": 2304679.924205237,
+          "rmsle": 1.095570791468897
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3499626,
+      "missing_target_rows": 41814,
+      "scored_streams": 2374,
+      "metadata_streams": 2380,
+      "rmsle": 1.1074558895358362,
+      "macro_stream_rmsle": 0.7598620482850771,
+      "sse": 4292146.219939958,
+      "float64_target_sensitivity_rmsle": 1.1074558897068774,
+      "strata": {
+        "zero": {
+          "n": 255169,
+          "sse": 1722327.2098395622,
+          "rmsle": 2.598028288516461
+        },
+        "positive": {
+          "n": 3244457,
+          "sse": 2569819.0101003964,
+          "rmsle": 0.8899800210860146
+        },
+        "horizon_days1_7": {
+          "n": 396119,
+          "sse": 500211.53439056384,
+          "rmsle": 1.1237352750187872
+        },
+        "horizon_days8_28": {
+          "n": 1183381,
+          "sse": 1425170.5375100651,
+          "rmsle": 1.0974155804592787
+        },
+        "horizon_days29_62": {
+          "n": 1920126,
+          "sse": 2366764.14803933,
+          "rmsle": 1.1102291522413685
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "target_unit": "competition_native_mixed_meter_units",
+      "metadata_rows": 3541440,
+      "observed_rows": 3499626,
+      "missing_target_rows": 41814,
+      "scored_streams": 2374,
+      "metadata_streams": 2380,
+      "rmsle": 1.0665299383817628,
+      "macro_stream_rmsle": 0.7534631479383533,
+      "sse": 3980775.963321184,
+      "float64_target_sensitivity_rmsle": 1.0665299385848295,
+      "strata": {
+        "zero": {
+          "n": 255169,
+          "sse": 1817839.5602625816,
+          "rmsle": 2.6690936949942334
+        },
+        "positive": {
+          "n": 3244457,
+          "sse": 2162936.4030586025,
+          "rmsle": 0.8164899880144045
+        },
+        "horizon_days1_7": {
+          "n": 396119,
+          "sse": 269085.4969608191,
+          "rmsle": 0.8241994274549662
+        },
+        "horizon_days8_28": {
+          "n": 1183381,
+          "sse": 1015600.9808021128,
+          "rmsle": 0.9264015217120429
+        },
+        "horizon_days29_62": {
+          "n": 1920126,
+          "sse": 2696089.485558252,
+          "rmsle": 1.1849561714591863
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.2976940724861984,
+      "macro_stream_rmsle": 0.2687734062806581,
+      "sse": 5708.65934326881,
+      "float64_target_sensitivity_rmsle": 0.2976940647080968,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 5708.65934326881,
+          "rmsle": 0.2976940724861984
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 644.6569538986665,
+          "rmsle": 0.2962770431794841
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 1974.0222721122982,
+          "rmsle": 0.3004769863476493
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3089.9801172578454,
+          "rmsle": 0.29624918529901034
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3031321352463677,
+      "macro_stream_rmsle": 0.28077644470503466,
+      "sse": 5919.1277128477295,
+      "float64_target_sensitivity_rmsle": 0.30313212710769744,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 5919.1277128477295,
+          "rmsle": 0.3031321352463677
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 670.0620726901486,
+          "rmsle": 0.3020585853487091
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2128.2555132943726,
+          "rmsle": 0.311994597771091
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3120.8101268632076,
+          "rmsle": 0.29772341749309467
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.2845690047964705,
+      "macro_stream_rmsle": 0.26147016921117233,
+      "sse": 5216.376663106828,
+      "float64_target_sensitivity_rmsle": 0.28456899719527057,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 5216.376663106828,
+          "rmsle": 0.2845690047964705
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 625.2898442780042,
+          "rmsle": 0.29179265352683864
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 1847.4735552039879,
+          "rmsle": 0.29068612727226395
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 2743.6132636248367,
+          "rmsle": 0.27915201630233455
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3251820288819104,
+      "macro_stream_rmsle": 0.27445986161204533,
+      "sse": 6811.563756489984,
+      "float64_target_sensitivity_rmsle": 0.32518202272474167,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 6811.563756489984,
+          "rmsle": 0.3251820288819104
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 755.4499027448225,
+          "rmsle": 0.32072772278093253
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2256.66401637982,
+          "rmsle": 0.3212688676869436
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3799.4498373653423,
+          "rmsle": 0.3285032569649083
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.33001299600038314,
+      "macro_stream_rmsle": 0.2817393344750859,
+      "sse": 7015.454930117656,
+      "float64_target_sensitivity_rmsle": 0.3300129894433777,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 7015.454930117656,
+          "rmsle": 0.33001299600038314
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 784.1836120751566,
+          "rmsle": 0.32677027753513055
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2340.542993054046,
+          "rmsle": 0.3271850883054177
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3890.7283249884526,
+          "rmsle": 0.33242584056245567
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 64416,
+      "missing_target_rows": 2544,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.32598421572596953,
+      "macro_stream_rmsle": 0.2998603233102208,
+      "sse": 6845.211904661859,
+      "float64_target_sensitivity_rmsle": 0.32598420678137213,
+      "strata": {
+        "zero": {
+          "n": 0,
+          "sse": 0.0,
+          "rmsle": null
+        },
+        "positive": {
+          "n": 64416,
+          "sse": 6845.211904661859,
+          "rmsle": 0.32598421572596953
+        },
+        "horizon_days1_7": {
+          "n": 7344,
+          "sse": 745.6906869679606,
+          "rmsle": 0.31864934161171693
+        },
+        "horizon_days8_28": {
+          "n": 21864,
+          "sse": 2377.8395421613504,
+          "rmsle": 0.329781632154912
+        },
+        "horizon_days29_62": {
+          "n": 35208,
+          "sse": 3721.681675532547,
+          "rmsle": 0.32512392877475704
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65424,
+      "missing_target_rows": 1536,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3121571150031076,
+      "macro_stream_rmsle": 0.2900649885784001,
+      "sse": 6375.049624384672,
+      "float64_target_sensitivity_rmsle": 0.3121571148455608,
+      "strata": {
+        "zero": {
+          "n": 6,
+          "sse": 6.9848293137576265,
+          "rmsle": 1.0789523710338675
+        },
+        "positive": {
+          "n": 65418,
+          "sse": 6368.064795070915,
+          "rmsle": 0.312000367534451
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1196.397326623186,
+          "rmsle": 0.40230621135216216
+        },
+        "horizon_days8_28": {
+          "n": 22128,
+          "sse": 1468.7205218732774,
+          "rmsle": 0.2576312259846844
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 3709.931775888209,
+          "rmsle": 0.321448603960219
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65424,
+      "missing_target_rows": 1536,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.33661439443506136,
+      "macro_stream_rmsle": 0.31681375017266805,
+      "sse": 7413.144407386733,
+      "float64_target_sensitivity_rmsle": 0.3366143981793208,
+      "strata": {
+        "zero": {
+          "n": 6,
+          "sse": 9.6210211677349,
+          "rmsle": 1.2662951977938701
+        },
+        "positive": {
+          "n": 65418,
+          "sse": 7403.523386218999,
+          "rmsle": 0.3364113153376509
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1228.2180138638544,
+          "rmsle": 0.40762118976208034
+        },
+        "horizon_days8_28": {
+          "n": 22128,
+          "sse": 1273.5814791348578,
+          "rmsle": 0.23990664978624926
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 4911.344914388022,
+          "rmsle": 0.3698527053910105
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65424,
+      "missing_target_rows": 1536,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3327389206295614,
+      "macro_stream_rmsle": 0.31289433528394445,
+      "sse": 7243.430544876092,
+      "float64_target_sensitivity_rmsle": 0.332738924092054,
+      "strata": {
+        "zero": {
+          "n": 6,
+          "sse": 8.550568045008527,
+          "rmsle": 1.193773292618028
+        },
+        "positive": {
+          "n": 65418,
+          "sse": 7234.879976831084,
+          "rmsle": 0.3325577201139076
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1294.528687325646,
+          "rmsle": 0.4184801478062091
+        },
+        "horizon_days8_28": {
+          "n": 22128,
+          "sse": 1349.1055007340751,
+          "rmsle": 0.24691750226631817
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 4599.796356816371,
+          "rmsle": 0.3579298223254153
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65424,
+      "missing_target_rows": 1536,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3685511869014842,
+      "macro_stream_rmsle": 0.3341000002111721,
+      "sse": 8886.540439225419,
+      "float64_target_sensitivity_rmsle": 0.36855118319799873,
+      "strata": {
+        "zero": {
+          "n": 6,
+          "sse": 4.517125008590304,
+          "rmsle": 0.8676716937289034
+        },
+        "positive": {
+          "n": 65418,
+          "sse": 8882.023314216827,
+          "rmsle": 0.3684744023923411
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1338.7441766113625,
+          "rmsle": 0.42556687694106626
+        },
+        "horizon_days8_28": {
+          "n": 22128,
+          "sse": 2405.0637216675373,
+          "rmsle": 0.32967970455465256
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 5142.732540946518,
+          "rmsle": 0.3784648509554294
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65424,
+      "missing_target_rows": 1536,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3680832610593883,
+      "macro_stream_rmsle": 0.3337914907877678,
+      "sse": 8863.989421405973,
+      "float64_target_sensitivity_rmsle": 0.3680832573680215,
+      "strata": {
+        "zero": {
+          "n": 6,
+          "sse": 4.817682256980752,
+          "rmsle": 0.8960731235954604
+        },
+        "positive": {
+          "n": 65418,
+          "sse": 8859.171739148993,
+          "rmsle": 0.368000093610978
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1335.71746676217,
+          "rmsle": 0.42508553168524693
+        },
+        "horizon_days8_28": {
+          "n": 22128,
+          "sse": 2398.611923926929,
+          "rmsle": 0.3292372100055358
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 5129.660030716875,
+          "rmsle": 0.3779835276851876
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65424,
+      "missing_target_rows": 1536,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3577844393451161,
+      "macro_stream_rmsle": 0.33619867076815224,
+      "sse": 8374.906942373338,
+      "float64_target_sensitivity_rmsle": 0.3577844431372281,
+      "strata": {
+        "zero": {
+          "n": 6,
+          "sse": 9.6919973611448,
+          "rmsle": 1.2709574711705083
+        },
+        "positive": {
+          "n": 65418,
+          "sse": 8365.21494501219,
+          "rmsle": 0.35759375122337095
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1399.864108374852,
+          "rmsle": 0.4351730182199274
+        },
+        "horizon_days8_28": {
+          "n": 22128,
+          "sse": 1561.1869184485909,
+          "rmsle": 0.2656173077188763
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 5413.855915549893,
+          "rmsle": 0.3883129989714136
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65448,
+      "missing_target_rows": 1512,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.33456790565787836,
+      "macro_stream_rmsle": 0.3111803674886723,
+      "sse": 7325.966613465776,
+      "float64_target_sensitivity_rmsle": 0.33456790767378836,
+      "strata": {
+        "zero": {
+          "n": 520,
+          "sse": 495.0440627489344,
+          "rmsle": 0.9757088771650692
+        },
+        "positive": {
+          "n": 64928,
+          "sse": 6830.922550716841,
+          "rmsle": 0.3243572935418299
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 738.095402458458,
+          "rmsle": 0.3159914057603494
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 3861.3777491240603,
+          "rmsle": 0.41728189152986267
+        },
+        "horizon_days29_62": {
+          "n": 35880,
+          "sse": 2726.493461883257,
+          "rmsle": 0.2756614353148137
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65448,
+      "missing_target_rows": 1512,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3465137943380168,
+      "macro_stream_rmsle": 0.32138603816595246,
+      "sse": 7858.459799055017,
+      "float64_target_sensitivity_rmsle": 0.3465137978871995,
+      "strata": {
+        "zero": {
+          "n": 520,
+          "sse": 558.5759560108188,
+          "rmsle": 1.0364287388865847
+        },
+        "positive": {
+          "n": 64928,
+          "sse": 7299.883843044198,
+          "rmsle": 0.3353064920563662
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 589.2134909614576,
+          "rmsle": 0.28232891683946754
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 5090.162575594659,
+          "rmsle": 0.4790978482293255
+        },
+        "horizon_days29_62": {
+          "n": 35880,
+          "sse": 2179.083732498901,
+          "rmsle": 0.24643974009654884
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65448,
+      "missing_target_rows": 1512,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3427242502258863,
+      "macro_stream_rmsle": 0.3185524841303626,
+      "sse": 7687.516300476652,
+      "float64_target_sensitivity_rmsle": 0.34272425347973295,
+      "strata": {
+        "zero": {
+          "n": 520,
+          "sse": 547.8691894617314,
+          "rmsle": 1.026447560822624
+        },
+        "positive": {
+          "n": 64928,
+          "sse": 7139.6471110149205,
+          "rmsle": 0.3316059852186508
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 620.7910273540988,
+          "rmsle": 0.2897955661336399
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 4771.117822998178,
+          "rmsle": 0.4638402844499748
+        },
+        "horizon_days29_62": {
+          "n": 35880,
+          "sse": 2295.6074501243747,
+          "rmsle": 0.2529429594798018
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65448,
+      "missing_target_rows": 1512,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3987157369206301,
+      "macro_stream_rmsle": 0.3540501338203761,
+      "sse": 10404.545985443408,
+      "float64_target_sensitivity_rmsle": 0.3987157366010217,
+      "strata": {
+        "zero": {
+          "n": 520,
+          "sse": 427.7564932103942,
+          "rmsle": 0.9069777509890855
+        },
+        "positive": {
+          "n": 64928,
+          "sse": 9976.789492233014,
+          "rmsle": 0.3919939748384545
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1421.170137288019,
+          "rmsle": 0.43847219397911624
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 4668.749893505839,
+          "rmsle": 0.45883728166086285
+        },
+        "horizon_days29_62": {
+          "n": 35880,
+          "sse": 4314.625954649551,
+          "rmsle": 0.34677306627553217
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65448,
+      "missing_target_rows": 1512,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3924605071844997,
+      "macro_stream_rmsle": 0.351430525746291,
+      "sse": 10080.64454233384,
+      "float64_target_sensitivity_rmsle": 0.3924605074879106,
+      "strata": {
+        "zero": {
+          "n": 520,
+          "sse": 454.1222605041122,
+          "rmsle": 0.9345116582638148
+        },
+        "positive": {
+          "n": 64928,
+          "sse": 9626.522281829726,
+          "rmsle": 0.3850513917983734
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 1364.9839833439687,
+          "rmsle": 0.429717260711826
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 4482.980890804854,
+          "rmsle": 0.4496160825630608
+        },
+        "horizon_days29_62": {
+          "n": 35880,
+          "sse": 4232.679668185016,
+          "rmsle": 0.3434642059418114
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65448,
+      "missing_target_rows": 1512,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3447653471211598,
+      "macro_stream_rmsle": 0.3216168898790885,
+      "sse": 7779.355086182155,
+      "float64_target_sensitivity_rmsle": 0.3447653501842718,
+      "strata": {
+        "zero": {
+          "n": 520,
+          "sse": 528.3290738031852,
+          "rmsle": 1.007976909270004
+        },
+        "positive": {
+          "n": 64928,
+          "sse": 7251.026012378969,
+          "rmsle": 0.3341825117383036
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 746.7137885191664,
+          "rmsle": 0.31783089170120676
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 4501.942980373417,
+          "rmsle": 0.45056597106406965
+        },
+        "horizon_days29_62": {
+          "n": 35880,
+          "sse": 2530.6983172895707,
+          "rmsle": 0.26557914656570414
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65472,
+      "missing_target_rows": 1488,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.2595159271531248,
+      "macro_stream_rmsle": 0.24257700396666063,
+      "sse": 4409.4420687620695,
+      "float64_target_sensitivity_rmsle": 0.2595159185198247,
+      "strata": {
+        "zero": {
+          "n": 3,
+          "sse": 2.1752448609301394,
+          "rmsle": 0.8515172460438171
+        },
+        "positive": {
+          "n": 65469,
+          "sse": 4407.266823901139,
+          "rmsle": 0.2594578520710951
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 578.7344133076309,
+          "rmsle": 0.279807064139321
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 1416.5325072545184,
+          "rmsle": 0.25273865281320756
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 2414.17514819992,
+          "rmsle": 0.25930624119225215
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_hurdle_equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65472,
+      "missing_target_rows": 1488,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3228323895210927,
+      "macro_stream_rmsle": 0.3007989353264254,
+      "sse": 6823.541056867085,
+      "float64_target_sensitivity_rmsle": 0.3228323771813412,
+      "strata": {
+        "zero": {
+          "n": 3,
+          "sse": 2.2048083281550954,
+          "rmsle": 0.8572841474009839
+        },
+        "positive": {
+          "n": 65469,
+          "sse": 6821.33624853893,
+          "rmsle": 0.3227876241727151
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 526.5913296347778,
+          "rmsle": 0.26690448581872755
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 1654.1140865886985,
+          "rmsle": 0.2731122144511131
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 4642.835640643609,
+          "rmsle": 0.35960045883061365
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal4"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65472,
+      "missing_target_rows": 1488,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.31905831782731187,
+      "macro_stream_rmsle": 0.30012910856210767,
+      "sse": 6664.93241656411,
+      "float64_target_sensitivity_rmsle": 0.3190583056205853,
+      "strata": {
+        "zero": {
+          "n": 3,
+          "sse": 2.110769621483385,
+          "rmsle": 0.8388026429547031
+        },
+        "positive": {
+          "n": 65469,
+          "sse": 6662.821646942627,
+          "rmsle": 0.31901510018584195
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 558.4491994474722,
+          "rmsle": 0.27485956652540705
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 1756.2643257081804,
+          "rmsle": 0.28141894682843743
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 4350.218891408458,
+          "rmsle": 0.34808406123626645
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "equal3_chronos"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65472,
+      "missing_target_rows": 1488,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.2882542518076312,
+      "macro_stream_rmsle": 0.2559200615578972,
+      "sse": 5440.102111995926,
+      "float64_target_sensitivity_rmsle": 0.2882542498896305,
+      "strata": {
+        "zero": {
+          "n": 3,
+          "sse": 1.9800011303070626,
+          "rmsle": 0.8124040723488656
+        },
+        "positive": {
+          "n": 65469,
+          "sse": 5438.122110865619,
+          "rmsle": 0.28820839304405976
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 803.1035811011435,
+          "rmsle": 0.3296133567921726
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 2033.8936969957722,
+          "rmsle": 0.30284647201988124
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 2603.10483389901,
+          "rmsle": 0.26926159354239726
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "direct_lgb127"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65472,
+      "missing_target_rows": 1488,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.26843975119508967,
+      "macro_stream_rmsle": 0.244533532407133,
+      "sse": 4717.90577421954,
+      "float64_target_sensitivity_rmsle": 0.26843974934258336,
+      "strata": {
+        "zero": {
+          "n": 3,
+          "sse": 2.149979979585267,
+          "rmsle": 0.8465577317555425
+        },
+        "positive": {
+          "n": 65469,
+          "sse": 4715.755794239955,
+          "rmsle": 0.26838472827946414
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 724.271916149384,
+          "rmsle": 0.31301838306574264
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 1769.0520463199991,
+          "rmsle": 0.28244162314894905
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 2224.581811750157,
+          "rmsle": 0.24891597709204333
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "ordinary_hurdle"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "target_unit": "kWh_per_hour_interval",
+      "metadata_rows": 66960,
+      "observed_rows": 65472,
+      "missing_target_rows": 1488,
+      "scored_streams": 44,
+      "metadata_streams": 45,
+      "rmsle": 0.3931601155548614,
+      "macro_stream_rmsle": 0.37265623879560866,
+      "sse": 10120.32631179287,
+      "float64_target_sensitivity_rmsle": 0.39316010255351036,
+      "strata": {
+        "zero": {
+          "n": 3,
+          "sse": 2.0676629471525065,
+          "rmsle": 0.8301933403636582
+        },
+        "positive": {
+          "n": 65469,
+          "sse": 10118.258648845716,
+          "rmsle": 0.3931289575446772
+        },
+        "horizon_days1_7": {
+          "n": 7392,
+          "sse": 667.0915864891697,
+          "rmsle": 0.30040817886637494
+        },
+        "horizon_days8_28": {
+          "n": 22176,
+          "sse": 2664.2931359050017,
+          "rmsle": 0.3466166307901352
+        },
+        "horizon_days29_62": {
+          "n": 35904,
+          "sse": 6788.941589398699,
+          "rmsle": 0.4348401315310456
+        }
+      },
+      "scope": "Scoring arithmetic only; caller is responsible for frozen source/unit provenance and release barriers.",
+      "model": "half_lgb_weekly"
+    }
+  ],
+  "source_access": [
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "decoded_target_rows": 3541440,
+      "missing_target_tokens": 67715,
+      "source_sha256": "67e6d3e82cc737d28389845fc5e526711705fc264fd178a7a0b6f8f3d8d3c82e"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "decoded_target_rows": 3541440,
+      "missing_target_tokens": 30490,
+      "source_sha256": "67e6d3e82cc737d28389845fc5e526711705fc264fd178a7a0b6f8f3d8d3c82e"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "decoded_target_rows": 3541440,
+      "missing_target_tokens": 67331,
+      "source_sha256": "67e6d3e82cc737d28389845fc5e526711705fc264fd178a7a0b6f8f3d8d3c82e"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "decoded_target_rows": 3541440,
+      "missing_target_tokens": 41814,
+      "source_sha256": "67e6d3e82cc737d28389845fc5e526711705fc264fd178a7a0b6f8f3d8d3c82e"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "decoded_target_rows": 66960,
+      "missing_target_tokens": 2544,
+      "source_sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "decoded_target_rows": 66960,
+      "missing_target_tokens": 1536,
+      "source_sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "decoded_target_rows": 66960,
+      "missing_target_tokens": 1512,
+      "source_sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "decoded_target_rows": 66960,
+      "missing_target_tokens": 1488,
+      "source_sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11"
+    }
+  ],
+  "barrier": {
+    "status": "PASS_COMPLETE_FORECAST_ARTIFACT_BARRIER",
+    "release_sha256": "5985c58da202192e3bc2a6cefe4046793000505c1d12d0135fb2eab85a0f8e97",
+    "inventory_sha256": "26719952ec37b2b2e974ebd9f7fc364a01e421edb9266710c170ea8d679c1ef0",
+    "windows": 8,
+    "models": 6,
+    "forecasts": [
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-01-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "bbdaff2f44aaf830feac8b0dc414b92b10c29b87e3ef901682f5e7f6cb72f8ba"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-01-01",
+        "model": "equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "fd034e8c968c9f8ce4cf0f38c3972d536856edc31708d20f6346adff1831bcb9"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-01-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "2c08958f04e42932c47f2d9d124fa9eedbac998641162635b32b9f3eecb96ebe"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-01-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "606e4ba0d4f65340ebdbc28b77947d599acf5a2c45c087c97b4bb0851393c3f9"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-01-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "e6f87f4e4955d41dedd6a9419a5a81f65d11dd7d4973e538d1a91c4573f67ab7"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-01-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "696232776edb3ea117e20880f4f50f4e3a798dc22df494ea15e95713f846a1f4"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-04-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "e935011915b2cb8e6be18a23f222244ad1273a91c384f37794abe6333a4db937"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-04-01",
+        "model": "equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "505beaee97b0c1ab064e86ea2155b98b10fced43627813848c821fee8c2474c7"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-04-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "a960f083af12994b3768ad60b8ea8225499727276bf971807236361a46c86f2f"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-04-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "c65f7114d933e8890c1ea4611f2e0b01b2bc66a22550179f115a75a21cb82fe0"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-04-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "717deaeee9c270dba367ba9f2f17d845892e21d9b01d9ec43044a6dbdc2d5018"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-04-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "7cb9770f66c0a01cae3a11e565d3395888b7f8017cb979f14888579bf67f4bc6"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-07-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "a070d17225f27f9b79c8874d698d7e6d1fbcb266f2badcbafb2191cacd5d1042"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-07-01",
+        "model": "equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "6819eefe91af9ffa42a3da4becec720518ba124d6744ca730e00a5647b8c7ec1"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-07-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "fb8092560081ed5257745d3cffc4622bb069e2d138cee92114d699bdebb034b4"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-07-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "9a383ee90bc4f9bb641030279bb13a1297a38e6cfe194a247a84a909d90a0e52"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-07-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "df07f4f11c1d7ebd7cba26967d4a493a80026931121d131424939f350032c9ca"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-07-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "1d389833e8358e6d886a5374337e2fa0bd9ce3331d9da39c1afc530062ca7014"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-10-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "413abdaf7abfe12a34848e0bf8d066a81caf7557f9be55be5f2df03eb47c1a84"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-10-01",
+        "model": "equal4",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "9aa0559bba26c4f18bf70181f69431edb9f7e90134489a01e51013d0f5a2564a"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-10-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "6a5a869a7598d736ad90abed38b99ff336c774182cf53912530ad71814eb7c6a"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-10-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "2b136db0e24ac7d2846c9c15b85430cee5dbca1442cdd589b9475f4396206464"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-10-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "60eb9e33ecaca971512e5b8b7055b235c731b58c81e6f8c74baa93d75540e3db"
+      },
+      {
+        "dataset": "bdg2017",
+        "origin": "2017-10-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 3541440,
+        "prediction_sha256": "2ab2268b9805d48927ba9e5e16985eee0ffbb7eb24c778f265c15b1a6186b58f"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-01-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "d0bc4390e418bbaa86e2065f6bb0ac55e97af16f8fe3a02351904413e7e462dc"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-01-01",
+        "model": "equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "b60eaccc0365cd6ef8946a506f9839bf638d03edb58c752a67ec1a3a6a142a6f"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-01-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 66960,
+        "prediction_sha256": "dc12b8f42a5a67ce31c68a6053f2746261a2e4dded9754f1b3599d2d4050efa3"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-01-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 66960,
+        "prediction_sha256": "fc9d6752e42f315657cfe092972d16da0c00169f9732507934180737e405441f"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-01-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 66960,
+        "prediction_sha256": "74c2a161259a75f83bb5a796568f0436866da31800242cd8dda4133bf4265a9a"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-01-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 66960,
+        "prediction_sha256": "130f14b206c4fd9fabf6abce3b7a01d79722786ce8eea0f22cf87a3359480d0d"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-04-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "27dd8a7f6fb6c563bc7fafd31a001fffaeec1c7d4d59fc53b55b62140665cddb"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-04-01",
+        "model": "equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "6d796dc72c38c11478ab3ddc49f8d6fd80cffc50b1abaf87887952bb43dc9f53"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-04-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 66960,
+        "prediction_sha256": "991ef70b9d54f2cf2138cf049cc27bfcc8e8533ad057087e5b37cf32f95f40c1"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-04-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 66960,
+        "prediction_sha256": "7c3cd4fc2b2ec7dec7518595d3af00ebd622e96bf51109ae6749eb1d4991163b"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-04-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 66960,
+        "prediction_sha256": "116ec4ea0b4d532438c9c3b09450d71822b19b148c7d9d74a1bdb18ad826c7c8"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-04-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 66960,
+        "prediction_sha256": "1bbf8cda54cb9ec0ee18238571d2d3455f3c4fafd8b66eeba6beeaacebea160f"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-07-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "793b8db6d2934c30d2e90af8d1f794b2bff84334edcb0d797d8cd897aa897b15"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-07-01",
+        "model": "equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "17092520f32258d4affce3434907b077f352abd870c006260875b1411db649cb"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-07-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 66960,
+        "prediction_sha256": "e1fee8dfd4e0096ab79f870f51b54c84d10f82af07bf35c30fa83378053a2902"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-07-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 66960,
+        "prediction_sha256": "b95323d181fbbfa239722e6cbd3f94876ecd6e2dd568afbb114d6ef0f239d525"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-07-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 66960,
+        "prediction_sha256": "96022369685dd7eb7b8c2bf05fba26f963e137806c1a7b8122fddc52cca71a41"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-07-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 66960,
+        "prediction_sha256": "6fb7d27b7f55ba5e9e3e555218c16812c6f57b3bc831980a306682c99353eb00"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-10-01",
+        "model": "half_hurdle_equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "2542d0154d8d8f3638115967b5ce1fb00df072da5fd72549f49038cdab5fad75"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-10-01",
+        "model": "equal4",
+        "metadata_rows": 66960,
+        "prediction_sha256": "6c6a3c5ed1644a20618fa454ab62bac00eb1c196799491810a06147fbda9b08a"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-10-01",
+        "model": "equal3_chronos",
+        "metadata_rows": 66960,
+        "prediction_sha256": "25b11c7f688cc3f031c7675eb2e49bf809a966ccd47373b780b279cb706aa642"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-10-01",
+        "model": "direct_lgb127",
+        "metadata_rows": 66960,
+        "prediction_sha256": "142011e81eae97a750b010584c6c695dbf1067e50e926934337350ca53c15936"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-10-01",
+        "model": "ordinary_hurdle",
+        "metadata_rows": 66960,
+        "prediction_sha256": "992dbd2c7b50e55208e803c6ed599979465c4fcc7e29923c88175d81b7cd6389"
+      },
+      {
+        "dataset": "cofactor2021",
+        "origin": "2021-10-01",
+        "model": "half_lgb_weekly",
+        "metadata_rows": 66960,
+        "prediction_sha256": "78b77a3e50722a2e3974046d15d8e21db7c2a8f9b31600decd616bf850c04f38"
+      }
+    ],
+    "targets_read": false,
+    "history_cleaning_implementation_sha256": "c8f3b24b66af2b0eb5c33caf36f841bba97004e217dde8ab5a5ee8e9687cb21f",
+    "limitation": "The scoring orchestrator must enforce this gate and preserve the independent pre-fit commitment. Artifact consistency alone does not prove absence of earlier outcome inspection."
+  },
+  "event_order": [
+    {
+      "event": "ALL_PREDICTIONS_VERIFIED",
+      "release_sha256": "5985c58da202192e3bc2a6cefe4046793000505c1d12d0135fb2eab85a0f8e97",
+      "inventory_sha256": "26719952ec37b2b2e974ebd9f7fc364a01e421edb9266710c170ea8d679c1ef0",
+      "forecasts": 48
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_sealed\\bdg2_kaggle_2017.csv"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_sealed\\bdg2_kaggle_2017.csv"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_sealed\\bdg2_kaggle_2017.csv"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_sealed\\bdg2_kaggle_2017.csv"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cofactor_drammen\\Cofactor_Drammen_Buildings_45_v3.zip"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cofactor_drammen\\Cofactor_Drammen_Buildings_45_v3.zip"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cofactor_drammen\\Cofactor_Drammen_Buildings_45_v3.zip"
+    },
+    {
+      "event": "SOURCE_OPENED_AFTER_BARRIER",
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cofactor_drammen\\Cofactor_Drammen_Buildings_45_v3.zip"
+    }
+  ],
+  "checked_at": "2026-10-11T01:40:56.742447+08:00",
+  "model_fits": 0,
+  "uncertainty_intervals_computed": true,
+  "statistical_analysis": {
+    "status": "COMPLETE_ALL_FROZEN_CLUSTER_CONTRASTS",
+    "contrasts": [
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal4",
+        "origins": [
+          "2017-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.9579781484335396,
+          "candidate_rmsle": 1.0173768429333578,
+          "rmsle_reduction": -0.05939869449981827,
+          "gain_pct": -6.200422691994123
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.1411199271038441,
+            0.0029775530364763397
+          ],
+          "gain_pct": [
+            -19.171386658442845,
+            0.2962072841778684
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal3_chronos",
+        "origins": [
+          "2017-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.9733758219207217,
+          "candidate_rmsle": 1.0173768429333578,
+          "rmsle_reduction": -0.04400102101263614,
+          "gain_pct": -4.520455513864197
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.11677768837046422,
+            0.008121567725807176
+          ],
+          "gain_pct": [
+            -15.520713524293377,
+            0.8668625762419581
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "direct_lgb127",
+        "origins": [
+          "2017-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 1.2047912707335686,
+          "candidate_rmsle": 1.0173768429333578,
+          "rmsle_reduction": 0.18741442780021078,
+          "gain_pct": 15.55575910556678
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.08422971572123836,
+            0.279502503019889
+          ],
+          "gain_pct": [
+            7.977080633919749,
+            23.808307403677208
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "ordinary_hurdle",
+        "origins": [
+          "2017-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 1.200356802221733,
+          "candidate_rmsle": 1.0173768429333578,
+          "rmsle_reduction": 0.18297995928837518,
+          "gain_pct": 15.243797423374339
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.07730448882490588,
+            0.2799028973322514
+          ],
+          "gain_pct": [
+            7.420993726301983,
+            23.77464061496696
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "half_lgb_weekly",
+        "origins": [
+          "2017-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.9933452124850751,
+          "candidate_rmsle": 1.0173768429333578,
+          "rmsle_reduction": -0.024031630448282715,
+          "gain_pct": -2.4192627242006104
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.06369475825159109,
+            0.008432131670205397
+          ],
+          "gain_pct": [
+            -7.73120892713345,
+            0.9137314148195138
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal4",
+        "origins": [
+          "2021-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.3031321352463676,
+          "candidate_rmsle": 0.29769407248619845,
+          "rmsle_reduction": 0.005438062760169171,
+          "gain_pct": 1.7939578579319715
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.04231783637922769,
+            0.040106934937047936
+          ],
+          "gain_pct": [
+            -14.432149718492205,
+            12.910832745233964
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal3_chronos",
+        "origins": [
+          "2021-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.2845690047964705,
+          "candidate_rmsle": 0.29769407248619845,
+          "rmsle_reduction": -0.013125067689727932,
+          "gain_pct": -4.612261865664258
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.05066142091850486,
+            0.015967442991448793
+          ],
+          "gain_pct": [
+            -17.81101814674327,
+            5.4794603776184205
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "direct_lgb127",
+        "origins": [
+          "2021-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.3251820288819104,
+          "candidate_rmsle": 0.29769407248619845,
+          "rmsle_reduction": 0.027487956395711943,
+          "gain_pct": 8.453098250916625
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.022243296151309443,
+            0.09174770742645205
+          ],
+          "gain_pct": [
+            -8.695450913548445,
+            22.095269240726928
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "ordinary_hurdle",
+        "origins": [
+          "2021-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.33001299600038314,
+          "candidate_rmsle": 0.29769407248619845,
+          "rmsle_reduction": 0.032318923514184694,
+          "gain_pct": 9.793227510999959
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.013151342477860687,
+            0.0911526432331109
+          ],
+          "gain_pct": [
+            -5.058737755533151,
+            21.926225828906077
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "half_lgb_weekly",
+        "origins": [
+          "2021-01-01"
+        ],
+        "scope": "year_entry_primary",
+        "point": {
+          "control_rmsle": 0.32598421572596953,
+          "candidate_rmsle": 0.29769407248619845,
+          "rmsle_reduction": 0.02829014323977108,
+          "gain_pct": 8.67837823888764
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.013963461067711574,
+            0.041061842313472034
+          ],
+          "gain_pct": [
+            4.25285374606542,
+            13.212939138812818
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "year_entry_confirmatory",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal4",
+        "origins": [
+          "2017-01-01",
+          "2017-04-01",
+          "2017-07-01",
+          "2017-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.9665730201361613,
+          "candidate_rmsle": 0.969762881074048,
+          "rmsle_reduction": -0.003189860937886646,
+          "gain_pct": -0.33001758495569966
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.050168680701680235,
+            0.056908084788236446
+          ],
+          "gain_pct": [
+            -5.5321868976407265,
+            5.8871985930897495
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          },
+          {
+            "origin": "2017-04-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3510950
+          },
+          {
+            "origin": "2017-07-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3474109
+          },
+          {
+            "origin": "2017-10-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3499626
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal3_chronos",
+        "origins": [
+          "2017-01-01",
+          "2017-04-01",
+          "2017-07-01",
+          "2017-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.9761530256907257,
+          "candidate_rmsle": 0.969762881074048,
+          "rmsle_reduction": 0.006390144616677751,
+          "gain_pct": 0.6546252942417619
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.03457190506198495,
+            0.05735640267090819
+          ],
+          "gain_pct": [
+            -3.654747653530153,
+            6.0654817269827195
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          },
+          {
+            "origin": "2017-04-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3510950
+          },
+          {
+            "origin": "2017-07-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3474109
+          },
+          {
+            "origin": "2017-10-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3499626
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "direct_lgb127",
+        "origins": [
+          "2017-01-01",
+          "2017-04-01",
+          "2017-07-01",
+          "2017-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 1.1187809520258876,
+          "candidate_rmsle": 0.969762881074048,
+          "rmsle_reduction": 0.1490180709518396,
+          "gain_pct": 13.319682524268739
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.09248045133636047,
+            0.20259722438757238
+          ],
+          "gain_pct": [
+            10.19889120495058,
+            16.63465068274317
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          },
+          {
+            "origin": "2017-04-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3510950
+          },
+          {
+            "origin": "2017-07-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3474109
+          },
+          {
+            "origin": "2017-10-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3499626
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "ordinary_hurdle",
+        "origins": [
+          "2017-01-01",
+          "2017-04-01",
+          "2017-07-01",
+          "2017-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 1.1285518275061754,
+          "candidate_rmsle": 0.969762881074048,
+          "rmsle_reduction": 0.1587889464321275,
+          "gain_pct": 14.070151016724896
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.0865017878648793,
+            0.22133154122049845
+          ],
+          "gain_pct": [
+            9.71125063116051,
+            16.951625997683365
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          },
+          {
+            "origin": "2017-04-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3510950
+          },
+          {
+            "origin": "2017-07-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3474109
+          },
+          {
+            "origin": "2017-10-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3499626
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "bdg2017",
+        "candidate": "half_hurdle_equal4",
+        "control": "half_lgb_weekly",
+        "origins": [
+          "2017-01-01",
+          "2017-04-01",
+          "2017-07-01",
+          "2017-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.9898575104756522,
+          "candidate_rmsle": 0.969762881074048,
+          "rmsle_reduction": 0.020094629401604225,
+          "gain_pct": 2.0300527286950865
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.010608129711767625,
+            0.05806869653594442
+          ],
+          "gain_pct": [
+            -1.047276534959619,
+            6.326451562342191
+          ]
+        },
+        "cluster_unit": "site",
+        "cluster_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "coverage": [
+          {
+            "origin": "2017-01-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3473725
+          },
+          {
+            "origin": "2017-04-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3510950
+          },
+          {
+            "origin": "2017-07-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3474109
+          },
+          {
+            "origin": "2017-10-01",
+            "metadata_clusters": 16,
+            "observed_clusters": 16,
+            "observed_rows": 3499626
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal4",
+        "origins": [
+          "2021-01-01",
+          "2021-04-01",
+          "2021-07-01",
+          "2021-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.32727317838513464,
+          "candidate_rmsle": 0.3009837550750773,
+          "rmsle_reduction": 0.026289423310057347,
+          "gain_pct": 8.032868272241966
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.010964499818558179,
+            0.050238671783151896
+          ],
+          "gain_pct": [
+            -3.460841249380568,
+            15.196364468148444
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          },
+          {
+            "origin": "2021-04-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65424
+          },
+          {
+            "origin": "2021-07-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65448
+          },
+          {
+            "origin": "2021-10-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65472
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "equal3_chronos",
+        "origins": [
+          "2021-01-01",
+          "2021-04-01",
+          "2021-07-01",
+          "2021-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.3197726233698075,
+          "candidate_rmsle": 0.3009837550750773,
+          "rmsle_reduction": 0.0187888682947302,
+          "gain_pct": 5.875696329701563
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            -0.01174526304517683,
+            0.038217798532821964
+          ],
+          "gain_pct": [
+            -3.7481234397385075,
+            12.079517888803915
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          },
+          {
+            "origin": "2021-04-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65424
+          },
+          {
+            "origin": "2021-07-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65448
+          },
+          {
+            "origin": "2021-10-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65472
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "direct_lgb127",
+        "origins": [
+          "2021-01-01",
+          "2021-04-01",
+          "2021-07-01",
+          "2021-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.34517580112791396,
+          "candidate_rmsle": 0.3009837550750773,
+          "rmsle_reduction": 0.044192046052836664,
+          "gain_pct": 12.802764825469371
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.006138423319145388,
+            0.09541512038166283
+          ],
+          "gain_pct": [
+            2.102554248130562,
+            22.864824083493993
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          },
+          {
+            "origin": "2021-04-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65424
+          },
+          {
+            "origin": "2021-07-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65448
+          },
+          {
+            "origin": "2021-10-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65472
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "ordinary_hurdle",
+        "origins": [
+          "2021-01-01",
+          "2021-04-01",
+          "2021-07-01",
+          "2021-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.3397491288598402,
+          "candidate_rmsle": 0.3009837550750773,
+          "rmsle_reduction": 0.03876537378476291,
+          "gain_pct": 11.409999464856657
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.005513723156813814,
+            0.08715146838657137
+          ],
+          "gain_pct": [
+            1.896497362325318,
+            21.178611790512143
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          },
+          {
+            "origin": "2021-04-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65424
+          },
+          {
+            "origin": "2021-07-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65448
+          },
+          {
+            "origin": "2021-10-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65472
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      },
+      {
+        "dataset": "cofactor2021",
+        "candidate": "half_hurdle_equal4",
+        "control": "half_lgb_weekly",
+        "origins": [
+          "2021-01-01",
+          "2021-04-01",
+          "2021-07-01",
+          "2021-10-01"
+        ],
+        "scope": "four_origin_prequential_secondary",
+        "point": {
+          "control_rmsle": 0.3554235294367767,
+          "candidate_rmsle": 0.3009837550750773,
+          "rmsle_reduction": 0.05443977436169939,
+          "gain_pct": 15.316874053883712
+        },
+        "intervals": {
+          "rmsle_reduction": [
+            0.0336545406398803,
+            0.07260152169250458
+          ],
+          "gain_pct": [
+            9.307029740664122,
+            20.51472045023517
+          ]
+        },
+        "cluster_unit": "building",
+        "cluster_ids": [
+          6396,
+          6397,
+          6398,
+          6399,
+          6400,
+          6402,
+          6404,
+          6405,
+          6406,
+          6407,
+          6408,
+          6409,
+          6410,
+          6411,
+          6412,
+          6413,
+          6414,
+          6415,
+          6416,
+          6417,
+          6418,
+          6419,
+          6420,
+          6421,
+          6422,
+          6423,
+          6424,
+          6425,
+          6426,
+          6428,
+          6429,
+          6431,
+          6432,
+          6433,
+          6434,
+          6436,
+          6437,
+          6438,
+          6439,
+          6440,
+          6441,
+          6442,
+          6443,
+          6444,
+          6445
+        ],
+        "coverage": [
+          {
+            "origin": "2021-01-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 64416
+          },
+          {
+            "origin": "2021-04-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65424
+          },
+          {
+            "origin": "2021-07-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65448
+          },
+          {
+            "origin": "2021-10-01",
+            "metadata_clusters": 45,
+            "observed_clusters": 44,
+            "observed_rows": 65472
+          }
+        ],
+        "replicates_requested": 10000,
+        "replicates_nonempty": 10000,
+        "empty_resamples": 0,
+        "zero_control_resamples": 0,
+        "seed": 20261010,
+        "family_size": 10,
+        "family_alpha": 0.05,
+        "quantile_tails": [
+          0.0025,
+          0.9975
+        ],
+        "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+        "same_cluster_weights_across_origins": true,
+        "limitations": [
+          "Family size alone does not freeze or verify the complete contrast family.",
+          "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+          "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+          "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+        ],
+        "family_name": "seasonal_prequential_secondary",
+        "family_size_derived_from_full_declaration": true,
+        "interval_status": "COMPUTED"
+      }
+    ],
+    "count": 20,
+    "model_selection_performed": false,
+    "limitation": "Approximate conditional bootstrap intervals. Separate primary and secondary families; no joint all-family error-rate claim. Does not establish untouched data, uncontaminated pretraining, or superiority over published literature."
+  },
+  "limitation": "Scoring does not establish preregistration, pretraining non-overlap or superiority. Intervals follow the frozen contrast families and remain approximate and conditional on these models and origins."
+}

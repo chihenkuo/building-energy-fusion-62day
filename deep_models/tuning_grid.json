@@ -1,0 +1,234 @@
+{
+ "status": "FROZEN_BEFORE_ANY_GRID_RUN",
+ "design": "2x2x2 factorial around the original configuration c0 (= --config default; lr 1e-3, width 64, 200-step cap, patience 3 checks of 25 steps). bit0 = learning rate 1e-3 -> 3e-4, bit1 = hidden width 64 -> 128, bit2 = selector budget 200 steps/patience 3 -> 1000 steps/patience 10. See TUNING_PROPOSAL.md.",
+ "keys": {
+  "model_kwargs": "keywords of the model constructor that the original make_model() already passes; replaced by value",
+  "tslib_config": "fields of the TSLib SimpleNamespace built in tslib_expansion_v1/models.py; replaced by value",
+  "cap": "selector step cap; 1000 switches training to convergence_extension_v1/backend.train_predict",
+  "patience": "early_stop_patience_steps of the SELECTION fit only (validation checks of 25 steps); refit has none",
+  "label": "human-readable description; ignored by run_deep.py"
+ },
+ "grids": {
+  "LSTM": {
+   "c1": {
+    "label": "lr=3e-4, width=64, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    }
+   },
+   "c2": {
+    "label": "lr=1e-3, width=128, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    }
+   },
+   "c3": {
+    "label": "lr=3e-4, width=128, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003,
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    }
+   },
+   "c4": {
+    "label": "lr=1e-3, width=64, budget=1000 steps / patience 10",
+    "cap": 1000,
+    "patience": 10
+   },
+   "c5": {
+    "label": "lr=3e-4, width=64, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c6": {
+    "label": "lr=1e-3, width=128, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c7": {
+    "label": "lr=3e-4, width=128, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003,
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    },
+    "cap": 1000,
+    "patience": 10
+   }
+  },
+  "PatchTST": {
+   "c1": {
+    "label": "lr=3e-4, width=64, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    }
+   },
+   "c2": {
+    "label": "lr=1e-3, width=128, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "hidden_size": 128,
+     "linear_hidden_size": 256
+    }
+   },
+   "c3": {
+    "label": "lr=3e-4, width=128, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003,
+     "hidden_size": 128,
+     "linear_hidden_size": 256
+    }
+   },
+   "c4": {
+    "label": "lr=1e-3, width=64, budget=1000 steps / patience 10",
+    "cap": 1000,
+    "patience": 10
+   },
+   "c5": {
+    "label": "lr=3e-4, width=64, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c6": {
+    "label": "lr=1e-3, width=128, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "hidden_size": 128,
+     "linear_hidden_size": 256
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c7": {
+    "label": "lr=3e-4, width=128, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003,
+     "hidden_size": 128,
+     "linear_hidden_size": 256
+    },
+    "cap": 1000,
+    "patience": 10
+   }
+  },
+  "TSMixer": {
+   "c1": {
+    "label": "lr=3e-4, width=64, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    }
+   },
+   "c2": {
+    "label": "lr=1e-3, width=128, budget=200 steps / patience 3",
+    "tslib_config": {
+     "d_model": 128
+    }
+   },
+   "c3": {
+    "label": "lr=3e-4, width=128, budget=200 steps / patience 3",
+    "tslib_config": {
+     "d_model": 128
+    },
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    }
+   },
+   "c4": {
+    "label": "lr=1e-3, width=64, budget=1000 steps / patience 10",
+    "cap": 1000,
+    "patience": 10
+   },
+   "c5": {
+    "label": "lr=3e-4, width=64, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c6": {
+    "label": "lr=1e-3, width=128, budget=1000 steps / patience 10",
+    "tslib_config": {
+     "d_model": 128
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c7": {
+    "label": "lr=3e-4, width=128, budget=1000 steps / patience 10",
+    "tslib_config": {
+     "d_model": 128
+    },
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    },
+    "cap": 1000,
+    "patience": 10
+   }
+  },
+  "xLSTM_mLSTM": {
+   "c1": {
+    "label": "lr=3e-4, width=64, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    }
+   },
+   "c2": {
+    "label": "lr=1e-3, width=128, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    }
+   },
+   "c3": {
+    "label": "lr=3e-4, width=128, budget=200 steps / patience 3",
+    "model_kwargs": {
+     "learning_rate": 0.0003,
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    }
+   },
+   "c4": {
+    "label": "lr=1e-3, width=64, budget=1000 steps / patience 10",
+    "cap": 1000,
+    "patience": 10
+   },
+   "c5": {
+    "label": "lr=3e-4, width=64, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c6": {
+    "label": "lr=1e-3, width=128, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    },
+    "cap": 1000,
+    "patience": 10
+   },
+   "c7": {
+    "label": "lr=3e-4, width=128, budget=1000 steps / patience 10",
+    "model_kwargs": {
+     "learning_rate": 0.0003,
+     "encoder_hidden_size": 128,
+     "decoder_hidden_size": 128
+    },
+    "cap": 1000,
+    "patience": 10
+   }
+  }
+ },
+ "frozen_note": "Author decision 2026-12-20: option C (LSTM, TSMixer, xLSTM_mLSTM by development score; PatchTST as the standard Transformer reference, not as a top family). Long-budget level = cap 1000 with patience 10. Both development data sets. Grids below are exactly those of the proposal."
+}

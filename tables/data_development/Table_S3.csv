@@ -1,0 +1,6 @@
+﻿Architecture and scaling,ASHRAE RMSLE,CU-BEMS RMSLE
+Prototype with native scaling,1.106079,0.645924
+CNN with native scaling,1.106280,0.645707
+Prototype with target-scale floor 0.1,1.102648,0.642035
+CNN with target-scale floor 0.1,1.103042,0.641481
+Fixed LightGBM reference,1.086473,0.364223

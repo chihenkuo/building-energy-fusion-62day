@@ -1,0 +1,61 @@
+{
+ "plan": "queue_plan_repro.csv",
+ "stage": "repro",
+ "jobs": 112,
+ "seeds": [
+  20261009
+ ],
+ "families": 16,
+ "family_order": [
+  "DLinear",
+  "PatchTST",
+  "LSTM",
+  "TCN",
+  "NHITS",
+  "TSMixer",
+  "TiDE",
+  "iTransformer",
+  "TimeXer",
+  "TimeMixer",
+  "TFT",
+  "ConvTimeNet",
+  "xLSTM_mLSTM",
+  "TimeMAE_scratch400",
+  "AutoTimes_GPT2",
+  "TimesNet"
+ ],
+ "estimated_seconds_total": 8228.9,
+ "estimated_gpu_hours_total": 2.29,
+ "estimated_seconds_by_seed": {
+  "20261009": 8228.7
+ },
+ "estimated_seconds_by_dataset": {
+  "main": 5356.8,
+  "external": 2871.9
+ },
+ "estimated_seconds_by_family": {
+  "DLinear": 143.5,
+  "PatchTST": 178.3,
+  "LSTM": 165.3,
+  "TCN": 163.4,
+  "NHITS": 176.8,
+  "TSMixer": 216.4,
+  "TiDE": 249.8,
+  "iTransformer": 223.4,
+  "TimeXer": 251.7,
+  "TimeMixer": 266.8,
+  "TFT": 365.4,
+  "ConvTimeNet": 454.3,
+  "xLSTM_mLSTM": 575.8,
+  "TimeMAE_scratch400": 789.4,
+  "AutoTimes_GPT2": 1873.3,
+  "TimesNet": 2135.1
+ },
+ "basis": "controller-level seconds of the original job (interpreter start, imports, selection, refit, prediction, checkpoint reload where the batch has one); shared RTX 3090, single serial worker; not a benchmark",
+ "sources": [
+  "family_facts_jobs.csv",
+  "R/stage4_time_series/summary_v2.json",
+  "R/stage4_time_series/external_v1/summary_v1.json",
+  "R/stage4_time_series/<batch>/predictions_summary_v1.json"
+ ]
+}

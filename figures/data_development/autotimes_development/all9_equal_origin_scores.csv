@@ -1,0 +1,10 @@
+﻿dataset,model,equal_origin_rmsle,origin_count
+ASHRAE development,AutoTimes_GPT2,1.1409696889602436,3
+ASHRAE development,AutoTimes_RandomFrozen,1.1270627130105102,3
+ASHRAE development,AutoTimes_NoLM,1.1233756075320305,3
+ASHRAE development,reference,1.086472817069093,3
+CU-BEMS development,AutoTimes_GPT2,0.4983810895526901,4
+CU-BEMS development,AutoTimes_RandomFrozen,0.5157032457028307,4
+CU-BEMS development,AutoTimes_NoLM,0.5623356430998709,4
+CU-BEMS development,reference,0.36422297824411637,4
+CU-BEMS development,seasonal,0.3687090266515896,4

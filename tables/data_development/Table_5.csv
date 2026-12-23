@@ -1,0 +1,7 @@
+﻿Configuration,RMSLE,Energy MAE kWh,Peak MAE kW,Energy bias %,Peak bias %
+E3,0.3410,15.761,1.869,-11.371,-19.474
+E4,0.3442,15.279,1.862,-10.093,-19.486
+Half H + half E4,0.3450,16.368,1.963,-11.996,-21.505
+Equal five LSTM,0.3449,16.654,2.096,-14.639,-24.592
+Generic three,0.3439,16.396,1.915,-13.449,-20.121
+Conditioned three,0.3441,15.989,1.852,-12.365,-18.477

@@ -1,0 +1,5 @@
+﻿Contrast,Sites improved,Cells improved,Primary gain %,Site omission gain %,Stream gain %,Site gain %
+Half H + half E4 vs E4,13/16,38/48,2.225,1.745 to 2.592,0.644,3.020
+Equal five LSTM vs E4,12/16,27/48,0.403,0.146 to 0.689,0.477,0.761
+Half LSTM + half E4 vs E4,9/16,17/48,-1.146,-1.713 to -0.414,-1.351,-0.105
+Conditioned vs generic three,11/16,25/48,0.414,0.116 to 0.545,0.440,0.447

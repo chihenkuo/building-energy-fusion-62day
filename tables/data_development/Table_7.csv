@@ -1,0 +1,11 @@
+﻿Transferred rule or comparator,Observed weather,Past-weather proxy
+Local LightGBM,0.344574,0.416997
+Equal three experts E3,0.348306,0.433438
+Equal four experts E4,0.351849,0.435764
+ASHRAE global three,0.319885,0.419798
+ASHRAE generic three,0.323524,0.412408
+ASHRAE conditioned three,0.341086,0.428010
+ASHRAE conditioned four,0.337212,0.422449
+CU-BEMS generic three,0.351919,0.432306
+CU-BEMS conditioned three,0.329383,0.416250
+CU-BEMS conditioned four,0.321006,0.407104

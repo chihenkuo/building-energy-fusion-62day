@@ -1,0 +1,5 @@
+﻿Dataset,Expert,Mean min per origin,Origin range min
+ASHRAE,Chronos2,30.02,27.94–31.84
+ASHRAE,TimesFM3,4.97,4.43–5.77
+CU-BEMS,Chronos2,1.12,1.02–1.23
+CU-BEMS,TimesFM3,0.38,0.36–0.41

@@ -1,0 +1,63 @@
+{
+ "plan": "queue_plan.csv",
+ "stage": "extra_seeds",
+ "jobs": 768,
+ "seeds": [
+  20261010,
+  20261011
+ ],
+ "families": 16,
+ "family_order": [
+  "DLinear",
+  "PatchTST",
+  "LSTM",
+  "TCN",
+  "NHITS",
+  "TSMixer",
+  "TiDE",
+  "iTransformer",
+  "TimeXer",
+  "TimeMixer",
+  "TFT",
+  "ConvTimeNet",
+  "xLSTM_mLSTM",
+  "TimeMAE_scratch400",
+  "AutoTimes_GPT2",
+  "TimesNet"
+ ],
+ "estimated_seconds_total": 51148.0,
+ "estimated_gpu_hours_total": 14.21,
+ "estimated_seconds_by_seed": {
+  "20261010": 25573.2,
+  "20261011": 25573.2
+ },
+ "estimated_seconds_by_dataset": {
+  "main": 28547.7,
+  "external": 22598.8
+ },
+ "estimated_seconds_by_family": {
+  "DLinear": 1045.9,
+  "PatchTST": 1143.4,
+  "LSTM": 1168.7,
+  "TCN": 1172.5,
+  "NHITS": 1197.8,
+  "TSMixer": 1468.5,
+  "TiDE": 1550.6,
+  "iTransformer": 1621.1,
+  "TimeXer": 1767.7,
+  "TimeMixer": 1993.8,
+  "TFT": 2219.0,
+  "ConvTimeNet": 3169.8,
+  "xLSTM_mLSTM": 3488.4,
+  "TimeMAE_scratch400": 4882.3,
+  "AutoTimes_GPT2": 9739.8,
+  "TimesNet": 13517.2
+ },
+ "basis": "controller-level seconds of the original job (interpreter start, imports, selection, refit, prediction, checkpoint reload where the batch has one); shared RTX 3090, single serial worker; not a benchmark",
+ "sources": [
+  "family_facts_jobs.csv",
+  "R/stage4_time_series/summary_v2.json",
+  "R/stage4_time_series/external_v1/summary_v1.json",
+  "R/stage4_time_series/<batch>/predictions_summary_v1.json"
+ ]
+}

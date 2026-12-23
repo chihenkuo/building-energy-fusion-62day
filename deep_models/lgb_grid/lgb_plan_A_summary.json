@@ -1,0 +1,16 @@
+{
+ "plan": "lgb_plan_A.csv",
+ "phase": "A",
+ "root": "runs",
+ "batches": 24,
+ "jobs": 192,
+ "jobs_by_dataset": {
+  "main": 96,
+  "external": 96
+ },
+ "real_plan": true,
+ "grid_sha256": "77e1c7867de21684c5cd331c81ee509590e37058188c6348a2c9e44d3c35beaa",
+ "selection_file": null,
+ "plan_sha256": "9c4e6b1024981e7c7942067b5c58df1abacb8460496bf7e792957007972a6645",
+ "created_at": "2026-12-20T08:51:45.965004+08:00"
+}

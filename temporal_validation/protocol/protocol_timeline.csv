@@ -1,0 +1,7 @@
+date,event,sha256
+2026-10-10 16:31 (UTC+8),"Evaluation release frozen: six methods, fusion weights, eight origins, scorer, 20 contrasts",5985c58da202192e3bc2a6cefe4046793000505c1d12d0135fb2eab85a0f8e97
+2026-10-11 01:26-01:27,"All 96 forecasts (48 observed-weather, 48 proxy-weather) written and hashed; inventory sealed",
+2026-10-11 01:40,48 observed-weather forecasts scored against the targets; 20 pre-specified contrasts computed,
+2026-10-11 01:58,Native-unit energy diagnostics computed,
+2026-10-12,"Post hoc analyses (simple-average contrasts, proxy scores, strata, Guideline 14)",
+2026-12-20,"Post hoc revision analyses (proxy-weather intervals, hurdle ablation, prequential bias correction)",

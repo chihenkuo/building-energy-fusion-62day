@@ -1,0 +1,11 @@
+﻿Configuration,ASHRAE,CU-BEMS
+Equal three experts E3,0.994398,0.341000
+Equal four experts E4,0.982876,0.344183
+Half hurdle plus half E4,0.961003,0.344975
+Linear generic three,0.997992,0.341745
+Linear conditioned three,0.995320,0.342655
+Linear conditioned four,1.003504,0.342916
+MLP generic three MSE,0.995325,0.348551
+MLP conditioned three MSE,0.995260,0.353509
+MLP generic three classification,0.984324,0.347413
+MLP conditioned four MSE,1.002134,0.350254

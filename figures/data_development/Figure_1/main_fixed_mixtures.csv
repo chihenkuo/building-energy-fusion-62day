@@ -1,0 +1,17 @@
+dataset,arm,rmsle
+main,reference,1.086472817069093
+main,hurdle,0.9860393581433512
+main,equal3_chronos,0.9943977706807507
+main,equal4,0.9828759563780466
+main,half_hurdle_equal4,0.9610027832605904
+main,equal5_lstm,0.9789119239072832
+main,half_lstm_equal4,0.9941362923648144
+main,lstm_native,1.072449464884487
+external,reference,0.3642229782441163
+external,hurdle,0.3704093577865367
+external,equal3_chronos,0.3410002394697743
+external,equal4,0.3441830141246422
+external,half_hurdle_equal4,0.3449749527329202
+external,equal5_lstm,0.3449489404090436
+external,half_lstm_equal4,0.3630046939299359
+external,lstm_native,0.4287921922890552

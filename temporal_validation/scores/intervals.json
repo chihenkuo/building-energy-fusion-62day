@@ -1,0 +1,1988 @@
+{
+  "status": "COMPLETE_ALL_FROZEN_CLUSTER_CONTRASTS",
+  "contrasts": [
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal4",
+      "origins": [
+        "2017-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.9579781484335396,
+        "candidate_rmsle": 1.0173768429333578,
+        "rmsle_reduction": -0.05939869449981827,
+        "gain_pct": -6.200422691994123
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.1411199271038441,
+          0.0029775530364763397
+        ],
+        "gain_pct": [
+          -19.171386658442845,
+          0.2962072841778684
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal3_chronos",
+      "origins": [
+        "2017-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.9733758219207217,
+        "candidate_rmsle": 1.0173768429333578,
+        "rmsle_reduction": -0.04400102101263614,
+        "gain_pct": -4.520455513864197
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.11677768837046422,
+          0.008121567725807176
+        ],
+        "gain_pct": [
+          -15.520713524293377,
+          0.8668625762419581
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "direct_lgb127",
+      "origins": [
+        "2017-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 1.2047912707335686,
+        "candidate_rmsle": 1.0173768429333578,
+        "rmsle_reduction": 0.18741442780021078,
+        "gain_pct": 15.55575910556678
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.08422971572123836,
+          0.279502503019889
+        ],
+        "gain_pct": [
+          7.977080633919749,
+          23.808307403677208
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "ordinary_hurdle",
+      "origins": [
+        "2017-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 1.200356802221733,
+        "candidate_rmsle": 1.0173768429333578,
+        "rmsle_reduction": 0.18297995928837518,
+        "gain_pct": 15.243797423374339
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.07730448882490588,
+          0.2799028973322514
+        ],
+        "gain_pct": [
+          7.420993726301983,
+          23.77464061496696
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "half_lgb_weekly",
+      "origins": [
+        "2017-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.9933452124850751,
+        "candidate_rmsle": 1.0173768429333578,
+        "rmsle_reduction": -0.024031630448282715,
+        "gain_pct": -2.4192627242006104
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.06369475825159109,
+          0.008432131670205397
+        ],
+        "gain_pct": [
+          -7.73120892713345,
+          0.9137314148195138
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal4",
+      "origins": [
+        "2021-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.3031321352463676,
+        "candidate_rmsle": 0.29769407248619845,
+        "rmsle_reduction": 0.005438062760169171,
+        "gain_pct": 1.7939578579319715
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.04231783637922769,
+          0.040106934937047936
+        ],
+        "gain_pct": [
+          -14.432149718492205,
+          12.910832745233964
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal3_chronos",
+      "origins": [
+        "2021-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.2845690047964705,
+        "candidate_rmsle": 0.29769407248619845,
+        "rmsle_reduction": -0.013125067689727932,
+        "gain_pct": -4.612261865664258
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.05066142091850486,
+          0.015967442991448793
+        ],
+        "gain_pct": [
+          -17.81101814674327,
+          5.4794603776184205
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "direct_lgb127",
+      "origins": [
+        "2021-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.3251820288819104,
+        "candidate_rmsle": 0.29769407248619845,
+        "rmsle_reduction": 0.027487956395711943,
+        "gain_pct": 8.453098250916625
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.022243296151309443,
+          0.09174770742645205
+        ],
+        "gain_pct": [
+          -8.695450913548445,
+          22.095269240726928
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "ordinary_hurdle",
+      "origins": [
+        "2021-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.33001299600038314,
+        "candidate_rmsle": 0.29769407248619845,
+        "rmsle_reduction": 0.032318923514184694,
+        "gain_pct": 9.793227510999959
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.013151342477860687,
+          0.0911526432331109
+        ],
+        "gain_pct": [
+          -5.058737755533151,
+          21.926225828906077
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "half_lgb_weekly",
+      "origins": [
+        "2021-01-01"
+      ],
+      "scope": "year_entry_primary",
+      "point": {
+        "control_rmsle": 0.32598421572596953,
+        "candidate_rmsle": 0.29769407248619845,
+        "rmsle_reduction": 0.02829014323977108,
+        "gain_pct": 8.67837823888764
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.013963461067711574,
+          0.041061842313472034
+        ],
+        "gain_pct": [
+          4.25285374606542,
+          13.212939138812818
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "year_entry_confirmatory",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal4",
+      "origins": [
+        "2017-01-01",
+        "2017-04-01",
+        "2017-07-01",
+        "2017-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.9665730201361613,
+        "candidate_rmsle": 0.969762881074048,
+        "rmsle_reduction": -0.003189860937886646,
+        "gain_pct": -0.33001758495569966
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.050168680701680235,
+          0.056908084788236446
+        ],
+        "gain_pct": [
+          -5.5321868976407265,
+          5.8871985930897495
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        },
+        {
+          "origin": "2017-04-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3510950
+        },
+        {
+          "origin": "2017-07-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3474109
+        },
+        {
+          "origin": "2017-10-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3499626
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal3_chronos",
+      "origins": [
+        "2017-01-01",
+        "2017-04-01",
+        "2017-07-01",
+        "2017-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.9761530256907257,
+        "candidate_rmsle": 0.969762881074048,
+        "rmsle_reduction": 0.006390144616677751,
+        "gain_pct": 0.6546252942417619
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.03457190506198495,
+          0.05735640267090819
+        ],
+        "gain_pct": [
+          -3.654747653530153,
+          6.0654817269827195
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        },
+        {
+          "origin": "2017-04-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3510950
+        },
+        {
+          "origin": "2017-07-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3474109
+        },
+        {
+          "origin": "2017-10-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3499626
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "direct_lgb127",
+      "origins": [
+        "2017-01-01",
+        "2017-04-01",
+        "2017-07-01",
+        "2017-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 1.1187809520258876,
+        "candidate_rmsle": 0.969762881074048,
+        "rmsle_reduction": 0.1490180709518396,
+        "gain_pct": 13.319682524268739
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.09248045133636047,
+          0.20259722438757238
+        ],
+        "gain_pct": [
+          10.19889120495058,
+          16.63465068274317
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        },
+        {
+          "origin": "2017-04-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3510950
+        },
+        {
+          "origin": "2017-07-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3474109
+        },
+        {
+          "origin": "2017-10-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3499626
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "ordinary_hurdle",
+      "origins": [
+        "2017-01-01",
+        "2017-04-01",
+        "2017-07-01",
+        "2017-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 1.1285518275061754,
+        "candidate_rmsle": 0.969762881074048,
+        "rmsle_reduction": 0.1587889464321275,
+        "gain_pct": 14.070151016724896
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.0865017878648793,
+          0.22133154122049845
+        ],
+        "gain_pct": [
+          9.71125063116051,
+          16.951625997683365
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        },
+        {
+          "origin": "2017-04-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3510950
+        },
+        {
+          "origin": "2017-07-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3474109
+        },
+        {
+          "origin": "2017-10-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3499626
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "bdg2017",
+      "candidate": "half_hurdle_equal4",
+      "control": "half_lgb_weekly",
+      "origins": [
+        "2017-01-01",
+        "2017-04-01",
+        "2017-07-01",
+        "2017-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.9898575104756522,
+        "candidate_rmsle": 0.969762881074048,
+        "rmsle_reduction": 0.020094629401604225,
+        "gain_pct": 2.0300527286950865
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.010608129711767625,
+          0.05806869653594442
+        ],
+        "gain_pct": [
+          -1.047276534959619,
+          6.326451562342191
+        ]
+      },
+      "cluster_unit": "site",
+      "cluster_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        {
+          "origin": "2017-01-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3473725
+        },
+        {
+          "origin": "2017-04-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3510950
+        },
+        {
+          "origin": "2017-07-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3474109
+        },
+        {
+          "origin": "2017-10-01",
+          "metadata_clusters": 16,
+          "observed_clusters": 16,
+          "observed_rows": 3499626
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal4",
+      "origins": [
+        "2021-01-01",
+        "2021-04-01",
+        "2021-07-01",
+        "2021-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.32727317838513464,
+        "candidate_rmsle": 0.3009837550750773,
+        "rmsle_reduction": 0.026289423310057347,
+        "gain_pct": 8.032868272241966
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.010964499818558179,
+          0.050238671783151896
+        ],
+        "gain_pct": [
+          -3.460841249380568,
+          15.196364468148444
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        },
+        {
+          "origin": "2021-04-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65424
+        },
+        {
+          "origin": "2021-07-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65448
+        },
+        {
+          "origin": "2021-10-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65472
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "equal3_chronos",
+      "origins": [
+        "2021-01-01",
+        "2021-04-01",
+        "2021-07-01",
+        "2021-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.3197726233698075,
+        "candidate_rmsle": 0.3009837550750773,
+        "rmsle_reduction": 0.0187888682947302,
+        "gain_pct": 5.875696329701563
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          -0.01174526304517683,
+          0.038217798532821964
+        ],
+        "gain_pct": [
+          -3.7481234397385075,
+          12.079517888803915
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        },
+        {
+          "origin": "2021-04-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65424
+        },
+        {
+          "origin": "2021-07-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65448
+        },
+        {
+          "origin": "2021-10-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65472
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "direct_lgb127",
+      "origins": [
+        "2021-01-01",
+        "2021-04-01",
+        "2021-07-01",
+        "2021-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.34517580112791396,
+        "candidate_rmsle": 0.3009837550750773,
+        "rmsle_reduction": 0.044192046052836664,
+        "gain_pct": 12.802764825469371
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.006138423319145388,
+          0.09541512038166283
+        ],
+        "gain_pct": [
+          2.102554248130562,
+          22.864824083493993
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        },
+        {
+          "origin": "2021-04-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65424
+        },
+        {
+          "origin": "2021-07-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65448
+        },
+        {
+          "origin": "2021-10-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65472
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "ordinary_hurdle",
+      "origins": [
+        "2021-01-01",
+        "2021-04-01",
+        "2021-07-01",
+        "2021-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.3397491288598402,
+        "candidate_rmsle": 0.3009837550750773,
+        "rmsle_reduction": 0.03876537378476291,
+        "gain_pct": 11.409999464856657
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.005513723156813814,
+          0.08715146838657137
+        ],
+        "gain_pct": [
+          1.896497362325318,
+          21.178611790512143
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        },
+        {
+          "origin": "2021-04-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65424
+        },
+        {
+          "origin": "2021-07-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65448
+        },
+        {
+          "origin": "2021-10-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65472
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    },
+    {
+      "dataset": "cofactor2021",
+      "candidate": "half_hurdle_equal4",
+      "control": "half_lgb_weekly",
+      "origins": [
+        "2021-01-01",
+        "2021-04-01",
+        "2021-07-01",
+        "2021-10-01"
+      ],
+      "scope": "four_origin_prequential_secondary",
+      "point": {
+        "control_rmsle": 0.3554235294367767,
+        "candidate_rmsle": 0.3009837550750773,
+        "rmsle_reduction": 0.05443977436169939,
+        "gain_pct": 15.316874053883712
+      },
+      "intervals": {
+        "rmsle_reduction": [
+          0.0336545406398803,
+          0.07260152169250458
+        ],
+        "gain_pct": [
+          9.307029740664122,
+          20.51472045023517
+        ]
+      },
+      "cluster_unit": "building",
+      "cluster_ids": [
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6402,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6428,
+        6429,
+        6431,
+        6432,
+        6433,
+        6434,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445
+      ],
+      "coverage": [
+        {
+          "origin": "2021-01-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 64416
+        },
+        {
+          "origin": "2021-04-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65424
+        },
+        {
+          "origin": "2021-07-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65448
+        },
+        {
+          "origin": "2021-10-01",
+          "metadata_clusters": 45,
+          "observed_clusters": 44,
+          "observed_rows": 65472
+        }
+      ],
+      "replicates_requested": 10000,
+      "replicates_nonempty": 10000,
+      "empty_resamples": 0,
+      "zero_control_resamples": 0,
+      "seed": 20261010,
+      "family_size": 10,
+      "family_alpha": 0.05,
+      "quantile_tails": [
+        0.0025,
+        0.9975
+      ],
+      "method": "Paired nonparametric cluster percentile bootstrap with Bonferroni tail allocation",
+      "same_cluster_weights_across_origins": true,
+      "limitations": [
+        "Family size alone does not freeze or verify the complete contrast family.",
+        "Bootstrap coverage is approximate; tail adjustment is not an exact significance test.",
+        "Intervals condition on observed origins, weather and fitted models; no city/season or training-seed uncertainty.",
+        "All-missing clusters are retained; any empty resample suppresses intervals instead of being silently removed."
+      ],
+      "family_name": "seasonal_prequential_secondary",
+      "family_size_derived_from_full_declaration": true,
+      "interval_status": "COMPUTED"
+    }
+  ],
+  "count": 20,
+  "model_selection_performed": false,
+  "limitation": "Approximate conditional bootstrap intervals. Separate primary and secondary families; no joint all-family error-rate claim. Does not establish untouched data, uncontaminated pretraining, or superiority over published literature."
+}

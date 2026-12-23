@@ -1,0 +1,147 @@
+{
+ "note": "low = every new job takes the seconds recorded for the original job of the same family, data set, origin and meter; high = the four long-budget configurations execute all 1,000 steps in selection and refit at the recorded per-step speed. Neither bound accounts for the slower steps of the width-128 configurations (not measurable without a GPU).",
+ "LGB127_reference_rmsle": {
+  "main": 1.0864728170690932,
+  "external": 0.36422297824411637
+ },
+ "LGB127_reference_source": "R/stage4_time_series/two_dataset_comparisons_v1/20261009_225342/comparison.csv",
+ "deep_families": {
+  "LSTM": {
+   "jobs_per_config": 24,
+   "recorded_seconds_one_config_cap200": 584.4,
+   "upper_bound_seconds_one_config_cap1000": 1724.0,
+   "grid_7_new_configs_seconds": [
+    4090.5,
+    8648.9
+   ],
+   "two_extra_seeds_selected_config_seconds": [
+    1168.7,
+    3447.9
+   ]
+  },
+  "PatchTST": {
+   "jobs_per_config": 24,
+   "recorded_seconds_one_config_cap200": 571.7,
+   "upper_bound_seconds_one_config_cap1000": 1921.5,
+   "grid_7_new_configs_seconds": [
+    4001.8,
+    9400.9
+   ],
+   "two_extra_seeds_selected_config_seconds": [
+    1143.4,
+    3842.9
+   ]
+  },
+  "TSMixer": {
+   "jobs_per_config": 24,
+   "recorded_seconds_one_config_cap200": 734.2,
+   "upper_bound_seconds_one_config_cap1000": 2086.1,
+   "grid_7_new_configs_seconds": [
+    5139.7,
+    10547.3
+   ],
+   "two_extra_seeds_selected_config_seconds": [
+    1468.5,
+    4172.3
+   ]
+  },
+  "xLSTM_mLSTM": {
+   "jobs_per_config": 24,
+   "recorded_seconds_one_config_cap200": 1744.2,
+   "upper_bound_seconds_one_config_cap1000": 8116.3,
+   "grid_7_new_configs_seconds": [
+    12209.6,
+    37697.8
+   ],
+   "two_extra_seeds_selected_config_seconds": [
+    3488.4,
+    16232.6
+   ]
+  }
+ },
+ "scenario_expected_by_revision_plan": {
+  "families": [
+   "LSTM",
+   "TSMixer",
+   "PatchTST"
+  ],
+  "grid_gpu_hours_low_high": [
+   3.68,
+   7.94
+  ],
+  "extra_seed_gpu_hours_low_high": [
+   1.05,
+   3.18
+  ],
+  "total_gpu_hours_low_high": [
+   4.73,
+   11.13
+  ]
+ },
+ "scenario_score_based_top3": {
+  "families": [
+   "LSTM",
+   "TSMixer",
+   "xLSTM_mLSTM"
+  ],
+  "grid_gpu_hours_low_high": [
+   5.96,
+   15.8
+  ],
+  "extra_seed_gpu_hours_low_high": [
+   1.7,
+   6.63
+  ],
+  "total_gpu_hours_low_high": [
+   7.66,
+   22.43
+  ]
+ },
+ "scenario_four_families": {
+  "families": [
+   "LSTM",
+   "TSMixer",
+   "xLSTM_mLSTM",
+   "PatchTST"
+  ],
+  "grid_gpu_hours_low_high": [
+   7.07,
+   18.42
+  ],
+  "extra_seed_gpu_hours_low_high": [
+   2.02,
+   7.69
+  ],
+  "total_gpu_hours_low_high": [
+   9.09,
+   26.11
+  ]
+ },
+ "lightgbm_cpu_reference": {
+  "ASHRAE_LGB127_seconds_by_origin": {
+   "2016-06-01": {
+    "round_selector": 589.9,
+    "full_refit": 734.2
+   },
+   "2016-07-01": {
+    "round_selector": 582.0,
+    "full_refit": 761.9
+   },
+   "2016-08-01": {
+    "round_selector": 289.7,
+    "full_refit": 198.0
+   }
+  },
+  "ASHRAE_basis": "receipt.json mtime minus fit_spec.json mtime of each stored fit, 4 meter types summed, 2 CPU threads; file-system timestamps, not a recorded timer: R/stage3/forward_validation_runner/runs/run_v1/<stage>/<origin>/fits/full_meter_lgb_standard_clock_context_cap9999",
+  "ASHRAE_selector_seconds_three_origins": 1461.6,
+  "ASHRAE_refit_seconds_three_origins": 1694.1,
+  "CU_BEMS_elapsed_seconds_by_origin": {
+   "2019-01-01": 355.7916985999909,
+   "2019-04-01": 677.8446843999845,
+   "2019-07-01": 611.1893388000026,
+   "2019-10-01": 670.291409700003
+  },
+  "CU_BEMS_fits_per_origin": 60,
+  "CU_BEMS_basis": "elapsed_seconds of R/external_candidates/cu_bems/external_runs/run_v1/<origin>/manifest.json; covers 60 fits per origin (5 LightGBM/XGBoost configurations x 3 load types x (1 selector + 3 seeds))"
+ }
+}

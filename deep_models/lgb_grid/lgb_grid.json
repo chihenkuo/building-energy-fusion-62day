@@ -1,0 +1,28 @@
+{
+ "status": "FROZEN_BEFORE_ANY_GRID_RUN",
+ "frozen_by": "Author's decision recorded in ../CHANGES.md, Section 11, item 3: the half-fraction design L0..L7 of ../TUNING_PROPOSAL.md, Section 4, on both development data sets, selection per job as in Section 5.",
+ "design": "Two-level half-fraction 2^(4-1) with generator D = ABC around the frozen LGB127 parameters. Level index 0 = frozen value, 1 = alternative. Configuration L<i>: A = bit0 of i, B = bit1, C = bit2, D = A xor B xor C (= ABC in -1/+1 coding with the frozen level as -1). Everything that is not listed under 'levels' is the frozen recipe: objective, reg_lambda, reg_alpha, subsample_freq, round cap 9999, early-stopping patience 60, 67 features (ASHRAE) / context features (CU-BEMS), per-meter models, selector seed 20261009, 2 threads, deterministic.",
+ "factors": {
+  "A": ["num_leaves"],
+  "B": ["learning_rate"],
+  "C": ["min_child_samples"],
+  "D": ["colsample_bytree", "subsample"]
+ },
+ "levels": {
+  "num_leaves": [127, 255],
+  "learning_rate": [0.05, 0.02],
+  "min_child_samples": [80, 20],
+  "colsample_bytree": [0.9, 0.7],
+  "subsample": [0.8, 0.7]
+ },
+ "configs": {
+  "L0": {"num_leaves": 127, "learning_rate": 0.05, "min_child_samples": 80, "colsample_bytree": 0.9, "subsample": 0.8},
+  "L1": {"num_leaves": 255, "learning_rate": 0.05, "min_child_samples": 80, "colsample_bytree": 0.7, "subsample": 0.7},
+  "L2": {"num_leaves": 127, "learning_rate": 0.02, "min_child_samples": 80, "colsample_bytree": 0.7, "subsample": 0.7},
+  "L3": {"num_leaves": 255, "learning_rate": 0.02, "min_child_samples": 80, "colsample_bytree": 0.9, "subsample": 0.8},
+  "L4": {"num_leaves": 127, "learning_rate": 0.05, "min_child_samples": 20, "colsample_bytree": 0.7, "subsample": 0.7},
+  "L5": {"num_leaves": 255, "learning_rate": 0.05, "min_child_samples": 20, "colsample_bytree": 0.9, "subsample": 0.8},
+  "L6": {"num_leaves": 127, "learning_rate": 0.02, "min_child_samples": 20, "colsample_bytree": 0.9, "subsample": 0.8},
+  "L7": {"num_leaves": 255, "learning_rate": 0.02, "min_child_samples": 20, "colsample_bytree": 0.7, "subsample": 0.7}
+ }
+}

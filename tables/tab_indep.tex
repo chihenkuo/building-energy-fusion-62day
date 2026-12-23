@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lccccc@{\hspace{0.25cm}}ccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{BDG2 2017 (2,380 meters)} & \multicolumn{5}{c}{COFACTOR 2021 (45 buildings)}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+Method & Jan & 4-origin & \rev{Ex-ante} & Proxy & G14 & Jan & 4-origin & \rev{Ex-ante} & Proxy & G14\\
+\midrule
+H4 & 1.017 & 0.970 & \rev{1.010} & 1.127 & 37.7 & 0.298 & 0.301 & \rev{0.324} & \textbf{0.421} & 30.1\\
+E4 & \textbf{0.958} & 0.967 & \rev{\textbf{0.996}} & \textbf{1.101} & \textbf{38.8} & 0.303 & 0.327 & \rev{0.343} & 0.444 & 21.6\\
+E3 & 0.973 & 0.976 & \rev{1.004} & 1.103 & 36.5 & \textbf{0.285} & 0.320 & \rev{0.342} & 0.444 & 22.7\\
+LightGBM (L) & 1.205 & 1.119 & \rev{1.158} & 1.253 & 28.5 & 0.325 & 0.345 & \rev{0.368} & 0.441 & \textbf{33.5}\\
+Hurdle (H) & 1.200 & 1.129 & \rev{1.167} & 1.257 & 33.3 & 0.330 & 0.340 & \rev{0.363} & 0.432 & 33.0\\
+$\tfrac12$L $+\tfrac12$S & 0.993 & 0.990 & \rev{1.017} & 1.111 & 33.3 & 0.326 & 0.355 & \rev{0.367} & 0.442 & 15.3\\
+\midrule
+\rev{L4} & \rev{1.023} & \rev{0.971} & \rev{1.011} & \rev{1.129} & \rev{34.7} & \rev{0.294} & \rev{0.301} & \rev{0.324} & \rev{0.424} & \rev{31.8}\\
+\rev{HA14} & \rev{1.008} & \rev{\textbf{0.956}} & \rev{\textbf{0.996}} & \rev{1.117} & \rev{35.6} & \rev{0.294} & \rev{\textbf{0.299}} & \rev{\textbf{0.322}} & \rev{0.422} & \rev{31.2}\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,29 @@
+﻿Source and weather,Reference,Gain % [95% interval],Origins improved
+ASHRAE / Observed,Equal four experts,"+4.160 [-6.183, +12.460]",3/4
+ASHRAE / Observed,Global simplex four,"-2.417 [-12.723, +5.190]",1/4
+ASHRAE / Observed,Generic gate four,"-4.732 [-6.593, -2.798]",0/4
+ASHRAE / Observed,Without support,"-2.245 [-3.415, -1.119]",1/4
+ASHRAE / Observed,Without stability,"-4.735 [-6.262, -3.652]",0/4
+ASHRAE / Observed,Without horizon,"+1.039 [+0.752, +1.472]",2/4
+ASHRAE / Observed,Without zero fraction,"-2.064 [-2.585, -1.576]",0/4
+CU-BEMS / Observed,Equal four experts,"+8.766 [+5.745, +12.258]",3/4
+CU-BEMS / Observed,Global simplex four,"+2.237 [+0.063, +4.597]",2/4
+CU-BEMS / Observed,Generic gate four,"+7.664 [+5.044, +10.595]",3/4
+CU-BEMS / Observed,Without support,"+0.359 [+0.230, +0.506]",3/4
+CU-BEMS / Observed,Without stability,"+8.584 [+6.031, +11.516]",3/4
+CU-BEMS / Observed,Without horizon,"+0.553 [+0.341, +0.834]",3/4
+CU-BEMS / Observed,Without zero fraction,"-0.697 [-1.323, -0.126]",1/4
+ASHRAE / Proxy,Equal four experts,"+3.056 [-0.927, +5.770]",3/4
+ASHRAE / Proxy,Global simplex four,"+0.081 [-3.994, +2.633]",1/4
+ASHRAE / Proxy,Generic gate four,"-2.638 [-3.855, -1.586]",1/4
+ASHRAE / Proxy,Without support,"-1.400 [-2.288, -0.591]",1/4
+ASHRAE / Proxy,Without stability,"-2.916 [-3.593, -2.297]",0/4
+ASHRAE / Proxy,Without horizon,"+0.845 [+0.651, +1.063]",2/4
+ASHRAE / Proxy,Without zero fraction,"-1.433 [-1.763, -1.125]",0/4
+CU-BEMS / Proxy,Equal four experts,"+6.577 [+4.777, +8.405]",4/4
+CU-BEMS / Proxy,Global simplex four,"+2.778 [+1.429, +4.142]",3/4
+CU-BEMS / Proxy,Generic gate four,"+3.649 [+2.393, +4.914]",3/4
+CU-BEMS / Proxy,Without support,"+0.155 [+0.076, +0.241]",2/4
+CU-BEMS / Proxy,Without stability,"+4.181 [+2.992, +5.425]",3/4
+CU-BEMS / Proxy,Without horizon,"+0.385 [+0.270, +0.533]",4/4
+CU-BEMS / Proxy,Without zero fraction,"-0.563 [-0.830, -0.298]",1/4

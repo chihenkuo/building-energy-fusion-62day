@@ -1,0 +1,4 @@
+﻿Dataset,Origins,Forecast,Interpretation
+ASHRAE,"Jun, Jul, Aug 2016","1,488 h each",Three development origins; 16 sites
+CU-BEMS,"Jan, Apr, Jul, Oct 2019","1,488 h each",Four development origins; one external building
+COFACTOR Drammen,"Jan, Apr, Jul, Oct 2020","1,488 h each",45 buildings; development fusion-rule transfer

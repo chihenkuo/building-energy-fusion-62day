@@ -1,0 +1,9 @@
+﻿Component,Workspace source below stage4_time_series
+Hourly representation,panel.py
+History features and gate optimization,learned_hybrid_v3/gate.py and run_gate.py
+Completed three-expert routing,hurdle_three_expert_v1/gate_scoring_v1
+Fixed LSTM addition,lstm_fusion_v1/gate_scoring_v1
+Hurdle and LSTM interaction,hurdle_lstm_interaction_v1/gate_scoring_v1
+Error decomposition and figures,complementarity_analysis_v1
+Component timing,foundation_cost_review_v1
+Numerical prototype scale-floor comparison,timexl_floor_review_v2/results

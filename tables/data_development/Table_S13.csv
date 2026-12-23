@@ -1,0 +1,19 @@
+﻿Source and rule,Observed weather,Past-weather proxy
+ASHRAE global three,0.319885,0.419798
+ASHRAE generic three,0.323524,0.412408
+ASHRAE conditioned three,0.341086,0.428010
+ASHRAE without support,0.332296,0.420389
+ASHRAE without stability,0.324280,0.412572
+ASHRAE without horizon,0.345369,0.432878
+ASHRAE without zero fraction,0.332704,0.420179
+ASHRAE global four,0.329255,0.422792
+ASHRAE conditioned four,0.337212,0.422449
+CU-BEMS global three,0.334576,0.426094
+CU-BEMS generic three,0.351919,0.432306
+CU-BEMS conditioned three,0.329383,0.416250
+CU-BEMS without support,0.328850,0.416369
+CU-BEMS without stability,0.357796,0.435703
+CU-BEMS without horizon,0.331190,0.417109
+CU-BEMS without zero fraction,0.327407,0.414413
+CU-BEMS global four,0.328353,0.418735
+CU-BEMS conditioned four,0.321006,0.407104

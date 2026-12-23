@@ -1,0 +1,11 @@
+﻿Family,"Original
+200 maximum","Gated
+1000 maximum","Decrease
+%","Extended
+meter jobs"
+DLinear,1.161025,1.164039,-0.260,6
+LSTM,1.072449,1.069944,0.234,5
+TCN,1.088686,1.085667,0.277,1
+NHITS,1.455616,1.456512,-0.062,3
+PatchTST,1.326260,1.326260,0.000,2
+TFT,1.143133,1.131700,1.000,3

@@ -1,0 +1,49 @@
+dataset,origin,family,meter,selected_steps,cap_hit,implementation,checkpoint_reload_max_abs_difference
+main,2016-07-01,xLSTM_mLSTM,0,200,True,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-07-01,xLSTM_mLSTM,1,150,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-07-01,xLSTM_mLSTM,2,50,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-07-01,xLSTM_mLSTM,3,50,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-07-01,TimesNet,0,125,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-07-01,TimesNet,1,200,True,NeuralForecast3.3 TimesNet,0.0
+main,2016-07-01,TimesNet,2,75,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-07-01,TimesNet,3,125,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-06-01,xLSTM_mLSTM,0,50,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-06-01,xLSTM_mLSTM,1,125,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-06-01,xLSTM_mLSTM,2,100,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-06-01,xLSTM_mLSTM,3,25,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-06-01,TimesNet,0,150,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-06-01,TimesNet,1,125,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-06-01,TimesNet,2,25,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-06-01,TimesNet,3,50,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-08-01,xLSTM_mLSTM,0,200,True,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-08-01,xLSTM_mLSTM,1,75,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-08-01,xLSTM_mLSTM,2,125,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-08-01,xLSTM_mLSTM,3,75,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+main,2016-08-01,TimesNet,0,50,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-08-01,TimesNet,1,50,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-08-01,TimesNet,2,125,False,NeuralForecast3.3 TimesNet,0.0
+main,2016-08-01,TimesNet,3,25,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-01-01,xLSTM_mLSTM,0,200,True,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-01-01,xLSTM_mLSTM,1,25,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-01-01,xLSTM_mLSTM,2,75,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-01-01,TimesNet,0,200,True,NeuralForecast3.3 TimesNet,0.0
+external,2019-01-01,TimesNet,1,100,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-01-01,TimesNet,2,125,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-04-01,xLSTM_mLSTM,0,125,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-04-01,xLSTM_mLSTM,1,100,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-04-01,xLSTM_mLSTM,2,125,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-04-01,TimesNet,0,200,True,NeuralForecast3.3 TimesNet,0.0
+external,2019-04-01,TimesNet,1,200,True,NeuralForecast3.3 TimesNet,0.0
+external,2019-04-01,TimesNet,2,175,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-07-01,xLSTM_mLSTM,0,50,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-07-01,xLSTM_mLSTM,1,75,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-07-01,xLSTM_mLSTM,2,200,True,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-07-01,TimesNet,0,200,True,NeuralForecast3.3 TimesNet,0.0
+external,2019-07-01,TimesNet,1,75,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-07-01,TimesNet,2,125,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-10-01,xLSTM_mLSTM,0,175,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-10-01,xLSTM_mLSTM,1,150,False,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-10-01,xLSTM_mLSTM,2,200,True,NeuralForecast3.3 xLSTM with NX-AI official mLSTM2.0.6,0.0
+external,2019-10-01,TimesNet,0,175,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-10-01,TimesNet,1,75,False,NeuralForecast3.3 TimesNet,0.0
+external,2019-10-01,TimesNet,2,50,False,NeuralForecast3.3 TimesNet,0.0

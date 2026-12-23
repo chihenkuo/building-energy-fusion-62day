@@ -1,0 +1,9 @@
+﻿Configuration,ASHRAE RMSLE,CU-BEMS RMSLE
+Direct LightGBM,1.086473,0.364223
+Hurdle alone,0.986039,0.370409
+E3  L + S + Chronos2,0.994398,0.341000
+E4  E3 + TimesFM3,0.982876,0.344183
+Half H plus half E4,0.961003,0.344975
+Equal five including LSTM,0.978912,0.344949
+Half LSTM plus half E4,0.994136,0.363005
+LSTM alone,1.072449,0.428792

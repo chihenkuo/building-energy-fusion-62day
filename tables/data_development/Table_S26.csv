@@ -1,0 +1,7 @@
+﻿Configuration,ASHRAE RMSLE,CU-BEMS RMSLE
+ConvTimeNet,1.275785,0.485898
+TimeMAE scratch 200,1.204973,0.477328
+TimeMAE SSL,1.208544,0.493286
+TimeMAE scratch 400,1.158502,0.424416
+LightGBM reference,1.086473,0.364223
+Weekly reference,Not included,0.368709

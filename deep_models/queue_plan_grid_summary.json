@@ -1,0 +1,37 @@
+{
+ "plan": "queue_plan_grid.csv",
+ "stage": "grid",
+ "jobs": 672,
+ "seeds": [
+  20261009
+ ],
+ "families": 4,
+ "family_order": [
+  "PatchTST",
+  "LSTM",
+  "TSMixer",
+  "xLSTM_mLSTM"
+ ],
+ "estimated_seconds_total": 25442.9,
+ "estimated_gpu_hours_total": 7.07,
+ "estimated_seconds_by_seed": {
+  "20261009": 25441.6
+ },
+ "estimated_seconds_by_dataset": {
+  "main": 13198.6,
+  "external": 12243.0
+ },
+ "estimated_seconds_by_family": {
+  "PatchTST": 4001.8,
+  "LSTM": 4090.5,
+  "TSMixer": 5139.7,
+  "xLSTM_mLSTM": 12209.6
+ },
+ "basis": "controller-level seconds of the original job (interpreter start, imports, selection, refit, prediction, checkpoint reload where the batch has one); shared RTX 3090, single serial worker; not a benchmark; LOWER reference only for non-default configurations",
+ "sources": [
+  "family_facts_jobs.csv",
+  "R/stage4_time_series/summary_v2.json",
+  "R/stage4_time_series/external_v1/summary_v1.json",
+  "R/stage4_time_series/<batch>/predictions_summary_v1.json"
+ ]
+}

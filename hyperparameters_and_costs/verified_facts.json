@@ -1,0 +1,269 @@
+{
+ "lgb_parameters": {
+  "objective": "regression",
+  "metric": "None",
+  "n_estimators": 9999,
+  "num_leaves": 127,
+  "learning_rate": 0.05,
+  "min_child_samples": 80,
+  "colsample_bytree": 0.9,
+  "subsample": 0.8,
+  "subsample_freq": 1,
+  "reg_lambda": 2,
+  "reg_alpha": 0.1,
+  "n_jobs": 2,
+  "verbosity": -1,
+  "random_state": 20261009,
+  "deterministic": true,
+  "force_col_wise": true
+ },
+ "capacity_scores_raw": [
+  {
+   "model": "full_meter_lgb_standard_clock_context_cap9999",
+   "backend": "lgb",
+   "capacity": 127,
+   "scores": {
+    "full": {
+     "n": 3460272,
+     "rmsle": 0.9797600625949221,
+     "mae_log": 0.4294665789161234,
+     "by_meter": {
+      "0": 0.6662864044968992,
+      "1": 1.2422944175792838,
+      "2": 1.3796667245817573,
+      "3": 1.361641726234467
+     },
+     "zero_rmsle": 2.6406867846955775,
+     "positive_rmsle": 0.6819637038822525,
+     "macro_building_meter_rmsle": 0.6774295231245171
+    },
+    "non_es": {
+     "n": 3160272,
+     "rmsle": 0.9803901102115589
+    },
+    "es": {
+     "n": 300000,
+     "rmsle": 0.9730982071970942
+    }
+   }
+  },
+  {
+   "model": "full_clock_xgb8",
+   "backend": "xgb",
+   "capacity": 8,
+   "scores": {
+    "full": {
+     "n": 3460272,
+     "rmsle": 0.9789504698555516,
+     "mae_log": 0.43679990675361946,
+     "by_meter": {
+      "0": 0.6683135959032789,
+      "1": 1.2455156168902886,
+      "2": 1.3680756868490578,
+      "3": 1.3586636005186163
+     },
+     "zero_rmsle": 2.6845646328187955,
+     "positive_rmsle": 0.6664304091298756,
+     "macro_building_meter_rmsle": 0.6844567086783021
+    },
+    "non_es": {
+     "n": 3160272,
+     "rmsle": 0.9795591072779779
+    },
+    "es": {
+     "n": 300000,
+     "rmsle": 0.9725157964120229
+    }
+   }
+  },
+  {
+   "model": "full_clock_lgb63",
+   "backend": "lgb",
+   "capacity": 63,
+   "scores": {
+    "full": {
+     "n": 3460272,
+     "rmsle": 0.9857484742609578,
+     "mae_log": 0.4416541874910102,
+     "by_meter": {
+      "0": 0.6742506290810261,
+      "1": 1.248114793224157,
+      "2": 1.384823666378979,
+      "3": 1.3644337603017527
+     },
+     "zero_rmsle": 2.6475170038612585,
+     "positive_rmsle": 0.6890870605569076,
+     "macro_building_meter_rmsle": 0.6887164698483689
+    },
+    "non_es": {
+     "n": 3160272,
+     "rmsle": 0.9864411641555378
+    },
+    "es": {
+     "n": 300000,
+     "rmsle": 0.9784217201483554
+    }
+   }
+  },
+  {
+   "model": "full_clock_xgb6",
+   "backend": "xgb",
+   "capacity": 6,
+   "scores": {
+    "full": {
+     "n": 3460272,
+     "rmsle": 0.983798291026754,
+     "mae_log": 0.4317447071543542,
+     "by_meter": {
+      "0": 0.6663023587522418,
+      "1": 1.2571038758230277,
+      "2": 1.3825191528885648,
+      "3": 1.356519567918731
+     },
+     "zero_rmsle": 2.6833805577631615,
+     "positive_rmsle": 0.6745002847197477,
+     "macro_building_meter_rmsle": 0.6828693961611663
+    },
+    "non_es": {
+     "n": 3160272,
+     "rmsle": 0.984429627524794
+    },
+    "es": {
+     "n": 300000,
+     "rmsle": 0.9771228592375126
+    }
+   }
+  },
+  {
+   "model": "full_clock_lgb255",
+   "backend": "lgb",
+   "capacity": 255,
+   "scores": {
+    "full": {
+     "n": 3460272,
+     "rmsle": 0.9786755963526435,
+     "mae_log": 0.4259162157381893,
+     "by_meter": {
+      "0": 0.6659375755095406,
+      "1": 1.2396109566377984,
+      "2": 1.3784464456072405,
+      "3": 1.36163087222222
+     },
+     "zero_rmsle": 2.645130907470928,
+     "positive_rmsle": 0.6788539711995895,
+     "macro_building_meter_rmsle": 0.6741115986118387
+    },
+    "non_es": {
+     "n": 3160272,
+     "rmsle": 0.9792327710727471
+    },
+    "es": {
+     "n": 300000,
+     "rmsle": 0.9727867965756605
+    }
+   }
+  },
+  {
+   "model": "full_clock_xgb10",
+   "backend": "xgb",
+   "capacity": 10,
+   "scores": {
+    "full": {
+     "n": 3460272,
+     "rmsle": 0.9781471346356614,
+     "mae_log": 0.4331169441114831,
+     "by_meter": {
+      "0": 0.6694717548003309,
+      "1": 1.2399225709911201,
+      "2": 1.3776426610045958,
+      "3": 1.339637679660627
+     },
+     "zero_rmsle": 2.6490788132792873,
+     "positive_rmsle": 0.6767595497226377,
+     "macro_building_meter_rmsle": 0.6789707335652151
+    },
+    "non_es": {
+     "n": 3160272,
+     "rmsle": 0.9788346370317699
+    },
+    "es": {
+     "n": 300000,
+     "rmsle": 0.9708752433162009
+    }
+   }
+  }
+ ],
+ "decision_raw": {
+  "status": "FIXED_CAPACITY_BLEND_REJECTED_AS_PAPER_PRIMARY_AFTER_COMPLETED_REPLICATION",
+  "source_sha256": {
+   "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\stage3\\forward_validation_runner\\runs\\run_v1\\continuation_supervisor_v1\\scoring_first_seed\\scoring_receipt.json": "65f3ceebdc7e29e5d33030214a5d7edda72e150401b5262e929ac96441d5e35d",
+   "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cu_bems\\external_runs\\run_v1\\independent_scoring_v1\\summary.json": "e9b95ccdec1fa2d68301cbb3f52ad3a9a892642a97619e2149aa3da9a6424328",
+   "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cu_bems\\completed_review_v1\\review.json": "1bf2dbf10f15a0138374c3e205c7c6305f5d8f2041c447bcc2be73726d251f68",
+   "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cu_bems\\completed_review_v1\\method_cost.csv": "44cac51e4e6e41f6949c5c156d704a495c81cc71e51cdd814aa9c2c39be6f3e0",
+   "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\stage3\\record_primary_replication_decision.py": "d65afd5d1e0cb7815f3fa0e96d5c9e871296154c6969bfb89e87a64b61c47cbf"
+  },
+  "candidate": "Preselected LGB255/XGB-depth10 equal clipped-log mixture",
+  "original_ASHRAE": {
+   "stage": "Three 62-day forward development origins, first seed only",
+   "reference_equal_origin_rmsle": 1.0864728170690932,
+   "candidate_equal_origin_rmsle": 1.0974766508222882,
+   "relative_improvement_pct": -1.0128034112145912,
+   "gate_passed": false,
+   "additional_seeds_started": false
+  },
+  "external_CU_BEMS": {
+   "stage": "Four 62-day origins, three seeds, 240 completed fits, one independent building",
+   "reference_equal_origin_rmsle_kw": 0.36422297824411637,
+   "candidate_equal_origin_rmsle_kw": 0.3654645117874375,
+   "relative_improvement_pct": -0.34087183332212057,
+   "improved_origins": 2,
+   "relative_improvement_ci95": [
+    -0.7845530247911022,
+    0.08313316281501806
+   ],
+   "gate_passed": false,
+   "load_type_gains_pct": {
+    "AC": -0.8394563905684826,
+    "Light": 0.5970799156017059,
+    "Plug": 2.274512888376534
+   },
+   "secondary_blend_native_MAE_gain_pct": 1.354234023589962,
+   "secondary_blend_native_RMSE_gain_pct": 0.7171484473600165,
+   "seasonal_native_MAE_gain_vs_reference_pct": 16.845269993739407,
+   "seasonal_native_RMSE_gain_vs_reference_pct": 3.088040528045999,
+   "cost": {
+    "reference": {
+     "fit_operation_seconds_all_origins": 349.1625376000302,
+     "serialized_deployed_bytes_all_origins": 42592322,
+     "deployed_boosters_per_origin": 9
+    },
+    "blend": {
+     "fit_operation_seconds_all_origins": 1005.0626523999963,
+     "serialized_deployed_bytes_all_origins": 272859330,
+     "deployed_boosters_per_origin": 18
+    }
+   },
+   "blend_to_reference_fit_operation_ratio": 2.878495096605431,
+   "blend_to_reference_serialized_bytes_ratio": 6.406303229957738
+  },
+  "decisions": [
+   "Do not advance this fixed capacity/blend recipe as the claimed improved primary or allocate more seeds to rescue its failed original gate.",
+   "Retain all original components, negative origins, external ablations, seasonal baseline and fixed primary identity. Do not replace the primary after seeing the results.",
+   "Continue the already frozen aligned-weather, matched-hurdle and validation-support controls as diagnostic experiments. Success of a later variant cannot reverse these recorded failures.",
+   "Further method development must address a demonstrated limitation and compare against the stronger LGB127 reference as well as a strict prior-history seasonal model.",
+   "Native-unit MAE/RMSE and log-error rankings disagree. Report this tradeoff; do not rename a secondary favorable metric as the completed study primary.",
+   "No final-test release, literature-superiority claim, Energy submission-ready claim, or new-algorithm claim is supported by these results."
+  ],
+  "boundaries": [
+   "Both studies condition on retrospective weather; neither proves operational performance with forecasts of future weather.",
+   "The external bootstrap describes temporal uncertainty conditional on a single building and observed coverage, not generalization across buildings.",
+   "Model operation times include serialization/prediction and do not measure electricity, carbon, or energy savings.",
+   "The 2016 November-December final assessment and sealed 2017 data remain unaccessed for model scoring."
+  ],
+  "new_model_fits": 0,
+  "new_raw_target_or_prediction_rows_read": 0,
+  "goal_achieved": false,
+  "original_documents_and_all_prior_reports_preserved": true,
+  "report_v5_status": "Historical 14:28 snapshot; it predates these completed failures and must not be presented as the current scientific conclusion."
+ }
+}

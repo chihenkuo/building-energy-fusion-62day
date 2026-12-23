@@ -1,0 +1,5 @@
+﻿dataset,candidate,control,candidate_rmsle,control_rmsle,gain_percent,uncertainty
+ASHRAE development,AutoTimes_GPT2,AutoTimes_RandomFrozen,1.1409696889602436,1.1270627130105102,-1.2339132320850508,No paired interval for this direct pretrained-backbone contrast
+ASHRAE development,AutoTimes_GPT2,AutoTimes_NoLM,1.1409696889602436,1.1233756075320305,-1.5661797630505803,No paired interval for this direct pretrained-backbone contrast
+CU-BEMS development,AutoTimes_GPT2,AutoTimes_RandomFrozen,0.4983810895526901,0.5157032457028307,3.358938749073199,No paired interval for this direct pretrained-backbone contrast
+CU-BEMS development,AutoTimes_GPT2,AutoTimes_NoLM,0.4983810895526901,0.5623356430998709,11.37302149204554,No paired interval for this direct pretrained-backbone contrast

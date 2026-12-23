@@ -1,0 +1,5 @@
+﻿dataset,candidate,control,candidate_rmsle,control_rmsle,gain_percent,uncertainty
+ASHRAE development,TimeMAE_SSL,TimeMAE_scratch,1.2085443551194475,1.2049726601420956,-0.29641294740502167,No interval computed for this direct contrast
+ASHRAE development,TimeMAE_scratch400,TimeMAE_scratch,1.1585024029740367,1.2049726601420956,3.856540376823063,No interval computed for this direct contrast
+CU-BEMS development,TimeMAE_SSL,TimeMAE_scratch,0.49328641652223715,0.47732792573294647,-3.343297119016471,No interval computed for this direct contrast
+CU-BEMS development,TimeMAE_scratch400,TimeMAE_scratch,0.42441591467638634,0.47732792573294647,11.085044097370313,No interval computed for this direct contrast

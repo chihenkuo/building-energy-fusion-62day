@@ -1,0 +1,40 @@
+﻿dataset,origin,model,rmsle,observed_rows,target_scale
+ASHRAE development,2016-06-01,ConvTimeNet,1.3384393025096175,3484119,original mixed meter units
+ASHRAE development,2016-06-01,TimeMAE_scratch,1.1846032488083804,3484119,original mixed meter units
+ASHRAE development,2016-06-01,TimeMAE_SSL,1.1655355872680577,3484119,original mixed meter units
+ASHRAE development,2016-06-01,TimeMAE_scratch400,1.1522417895318282,3484119,original mixed meter units
+ASHRAE development,2016-07-01,ConvTimeNet,1.1984065493847365,3460272,original mixed meter units
+ASHRAE development,2016-07-01,TimeMAE_scratch,1.2283609024924589,3460272,original mixed meter units
+ASHRAE development,2016-07-01,TimeMAE_SSL,1.2386092165774454,3460272,original mixed meter units
+ASHRAE development,2016-07-01,TimeMAE_scratch400,1.1213115655490835,3460272,original mixed meter units
+ASHRAE development,2016-08-01,ConvTimeNet,1.290509047070949,3472265,original mixed meter units
+ASHRAE development,2016-08-01,TimeMAE_scratch,1.2019538291254475,3472265,original mixed meter units
+ASHRAE development,2016-08-01,TimeMAE_SSL,1.2214882615128393,3472265,original mixed meter units
+ASHRAE development,2016-08-01,TimeMAE_scratch400,1.2019538538411987,3472265,original mixed meter units
+ASHRAE development,2016-06-01,reference,1.213628199755628,3484119,original mixed meter units
+ASHRAE development,2016-07-01,reference,0.9998343119792453,3460272,original mixed meter units
+ASHRAE development,2016-08-01,reference,1.0459559394724058,3472265,original mixed meter units
+CU-BEMS development,2019-01-01,reference,0.3586146260004894,154617,kW
+CU-BEMS development,2019-04-01,reference,0.4298968275548586,168089,kW
+CU-BEMS development,2019-07-01,reference,0.37598085562770706,176041,kW
+CU-BEMS development,2019-10-01,reference,0.2923996037934104,160817,kW
+CU-BEMS development,2019-01-01,seasonal,0.34483201110612827,154617,kW
+CU-BEMS development,2019-04-01,seasonal,0.44423389997837337,168089,kW
+CU-BEMS development,2019-07-01,seasonal,0.3831526899782263,176041,kW
+CU-BEMS development,2019-10-01,seasonal,0.3026175055436305,160817,kW
+CU-BEMS development,2019-01-01,ConvTimeNet,0.4557370935090499,154617,kW
+CU-BEMS development,2019-04-01,ConvTimeNet,0.5247727716128556,168089,kW
+CU-BEMS development,2019-07-01,ConvTimeNet,0.5052601950062469,176041,kW
+CU-BEMS development,2019-10-01,ConvTimeNet,0.4578200142868712,160817,kW
+CU-BEMS development,2019-01-01,TimeMAE_scratch,0.4369363859751024,154617,kW
+CU-BEMS development,2019-04-01,TimeMAE_scratch,0.5303189164749088,168089,kW
+CU-BEMS development,2019-07-01,TimeMAE_scratch,0.4982996912840204,176041,kW
+CU-BEMS development,2019-10-01,TimeMAE_scratch,0.4437567091977543,160817,kW
+CU-BEMS development,2019-01-01,TimeMAE_SSL,0.47894484975886037,154617,kW
+CU-BEMS development,2019-04-01,TimeMAE_SSL,0.5434032285105052,168089,kW
+CU-BEMS development,2019-07-01,TimeMAE_SSL,0.4899442605983403,176041,kW
+CU-BEMS development,2019-10-01,TimeMAE_SSL,0.4608533272212429,160817,kW
+CU-BEMS development,2019-01-01,TimeMAE_scratch400,0.42397700492790946,154617,kW
+CU-BEMS development,2019-04-01,TimeMAE_scratch400,0.44669970041538787,168089,kW
+CU-BEMS development,2019-07-01,TimeMAE_scratch400,0.454194260061799,176041,kW
+CU-BEMS development,2019-10-01,TimeMAE_scratch400,0.37279269330044895,160817,kW

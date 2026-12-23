@@ -1,0 +1,171 @@
+=== RMSLE, equal-origin mean ===
+model                      E4     E4g     E5n     E5g
+scenario dataset                                     
+observed bdg2017       0.9666  0.9628  1.0533  1.0032
+         cofactor2021  0.3273  0.3273  0.3128  0.3126
+proxy    bdg2017       1.1013  1.0989  1.1512  1.1204
+         cofactor2021  0.4443  0.4443  0.4559  0.4559
+
+=== RMSLE, January origin ===
+model                      E4     E4g     E5n     E5g
+scenario dataset                                     
+observed bdg2017       0.9580  0.9533  1.0441  1.0025
+         cofactor2021  0.3031  0.3031  0.2784  0.2784
+proxy    bdg2017       1.0084  1.0051  1.0696  1.0438
+         cofactor2021  0.3908  0.3908  0.3804  0.3804
+
+=== Portfolio energy bias % (mean of four origins; negative = under-forecast) ===
+model                           E4    E4g       E5n    E5g
+scenario group                                            
+observed BDG2 chilled water  -38.3  -38.3     100.5  -24.8
+         BDG2 electricity     -9.1   -9.2  1.32e+07   -4.6
+         BDG2 hot water      -41.4  -41.6  2.77e+06  -18.0
+         BDG2 steam          -18.3  -18.6  7.68e+08   -8.4
+         COFACTOR             -9.1   -9.1      -5.0   -5.0
+proxy    BDG2 chilled water  -38.0  -38.0     -30.1  -30.1
+         BDG2 electricity      1.6   -8.1  3.45e+18   -3.8
+         BDG2 hot water      -27.9  -28.0    9852.8   -7.6
+         BDG2 steam           -6.7   -6.8  7.59e+07    0.5
+         COFACTOR            -11.5  -11.5      -9.0   -9.0
+
+=== Mean over origins of the absolute portfolio bias % ===
+model                          E4   E4g       E5n   E5g
+scenario group                                         
+observed BDG2 chilled water  38.3  38.3     144.8  24.8
+         BDG2 electricity     9.1   9.2  1.32e+07   4.6
+         BDG2 hot water      41.4  41.6  2.77e+06  25.8
+         BDG2 steam          18.3  18.6  7.68e+08   8.4
+         COFACTOR            11.4  11.5      11.0  11.1
+proxy    BDG2 chilled water  38.0  38.0      30.1  30.1
+         BDG2 electricity    17.0   8.1  3.45e+18   4.5
+         BDG2 hot water      41.7  41.8    9903.1  42.6
+         BDG2 steam          23.9  24.1  7.59e+07  23.7
+         COFACTOR            21.1  21.1      23.4  23.4
+
+=== Share of streams with |NMBE| <= 10 % (mean of four origins) ===
+model                          E4   E4g   E5n   E5g
+scenario group                                     
+observed BDG2 chilled water  27.0  27.0  30.2  30.2
+         BDG2 electricity    58.8  58.8  64.0  64.0
+         BDG2 hot water      20.0  20.0  25.2  25.2
+         BDG2 steam          30.6  30.6  36.1  36.2
+         COFACTOR            42.0  42.0  43.2  43.2
+proxy    BDG2 chilled water  12.0  12.0  13.7  13.7
+         BDG2 electricity    54.5  54.6  57.6  57.7
+         BDG2 hot water      16.7  16.7  18.3  18.3
+         BDG2 steam          22.9  22.9  25.4  25.4
+         COFACTOR            26.1  26.1  17.6  17.6
+
+=== Share of streams inside the Guideline 14 hourly limits % (mean of four origins) ===
+model                          E4   E4g   E5n   E5g
+scenario group                                     
+observed BDG2 chilled water  17.1  17.1  20.8  20.8
+         BDG2 electricity    53.1  53.1  57.5  57.5
+         BDG2 hot water      10.9  10.9  13.0  13.0
+         BDG2 steam          19.7  19.7  22.3  22.3
+         COFACTOR            21.6  21.6  30.1  30.1
+proxy    BDG2 chilled water   7.0   7.1   8.1   8.1
+         BDG2 electricity    48.8  48.9  51.3  51.4
+         BDG2 hot water       8.5   8.5   9.7   9.7
+         BDG2 steam           9.2   9.2  10.2  10.2
+         COFACTOR            10.2  10.2   8.0   8.0
+
+=== Median stream NMBE % (mean of four origins) ===
+model                          E4   E4g   E5n   E5g
+scenario group                                     
+observed BDG2 chilled water  15.5  15.5   5.2   5.2
+         BDG2 electricity     3.9   3.9   2.4   2.4
+         BDG2 hot water      26.5  26.5  11.9  11.9
+         BDG2 steam          13.3  13.3   5.1   5.1
+         COFACTOR             7.1   7.1   2.5   2.5
+proxy    BDG2 chilled water  10.0  10.0   2.7   2.7
+         BDG2 electricity     3.2   3.2   2.0   2.0
+         BDG2 hot water      21.5  21.5   9.8   9.8
+         BDG2 steam           3.1   3.3  -2.8  -2.8
+         COFACTOR             9.0   9.0   6.4   6.4
+
+=== Streams with at least one forecast hour above the cap (twice the largest hourly value of the last 8,760 h) ===
+                                         streams    hours  median_first_day  median_ratio     max_ratio  ratio_over_10  ratio_over_1000
+scenario dataset      origin     expert                                                                                                
+observed bdg2017      2017-01-01 C             6   1985.0              19.0  1.018219e+01  3.453165e+10              3                2
+                                 L             6   1957.0               9.0  6.786919e+00  3.576416e+02              2                0
+                                 W             4      5.0              28.0  2.827885e+00  3.459911e+00              0                0
+                      2017-04-01 C             9   6341.0               2.0  4.411353e+03  3.583286e+10              7                6
+                                 L            10   8355.0               1.0  3.284960e+02  2.102104e+09              6                4
+                                 T             9   1519.0              33.5  2.752527e+00  8.442972e+01              3                0
+                      2017-07-01 C            14   7664.0              13.0  1.965436e+01  4.043514e+13              9                4
+                                 L             9  10992.0               1.0  1.415948e+01  4.627775e+08              6                3
+                                 T             5    888.0              47.0  2.634573e+00  4.259237e+00              0                0
+                      2017-10-01 C            22   9064.0              26.0  1.291510e+01  4.010091e+12             14                7
+                                 L             5   4734.0               1.0  4.734136e+08  7.656850e+08              5                3
+                                 T             9   1710.0              29.5  2.181324e+00  5.196010e+00              0                0
+         cofactor2021 2021-10-01 C             8    210.0              60.0  3.113881e+00  4.859050e+00              0                0
+proxy    bdg2017      2017-01-01 C             4   1959.0              16.0  4.475121e+07  8.950240e+07              3                2
+                                 L             3   1274.0               1.0  2.030070e+02  2.030070e+02              2                0
+                      2017-04-01 C             8   5769.0               1.0  5.040612e+03  2.098880e+06              7                5
+                                 L             7   6898.0               1.0  2.644677e+08  1.553701e+09              5                4
+                                 T             8   2405.0              24.0  1.022381e+01  8.964339e+01              4                0
+                      2017-07-01 C            14   8118.0              13.0  1.895339e+01  2.342915e+07              9                4
+                                 L             9  11012.0               1.0  1.190458e+01  3.993910e+08              5                3
+                                 T             6    948.0              50.0  2.873322e+00  3.759268e+00              0                0
+                      2017-10-01 C            11   6657.0              13.0  2.602624e+03  3.170198e+24              8                7
+                                 L             5   5305.0               1.0  4.355535e+08  4.517592e+08              4                3
+                                 T             7    802.0              50.0  2.041540e+00  3.974440e+00              0                0
+
+=== Observed weather, by expert and meter type (stream-origins) ===
+                                   stream_origins  median_first_day  ratio_over_10
+dataset      expert meter_type                                                    
+bdg2017      C      chilled water               4              23.0              2
+                    electricity                27              19.0             16
+                    hot water                   7               6.0              6
+                    steam                       9              31.0              5
+             L      chilled water              10               1.5              5
+                    electricity                 9               1.0              5
+                    hot water                   5               1.0              5
+                    steam                       2               6.0              0
+             T      chilled water               2              31.0              0
+                    electricity                13              46.0              2
+                    hot water                   4               7.0              0
+                    steam                       1              53.0              0
+             W      electricity                 2              27.5              0
+                    hot water                   1              28.0              0
+cofactor2021 C      COFACTOR                    8              60.0              0
+
+=== Forecasts above the cap by expert: streams without positive history against streams with positive history (stream-origins) ===
+                              stream_origins  zero_history  positive_history  ratio_2_to_10  ratio_10_to_1000  ratio_over_1000  largest_ratio  largest_forecast_log
+scenario dataset      expert                                                                                                                                       
+observed bdg2017      C                   51             7                44             18                13                9   4.043514e+13             36.561707
+                      L                   30             7                23             11                 8                0   8.662184e+02              5.079831
+                      T                   23             6                17             12                 2                0   8.442972e+01              9.294272
+                      W                    4             0                 4              3                 0                0   3.459911e+00              5.855264
+         cofactor2021 C                    8             0                 8              7                 0                0   4.859050e+00              6.947780
+proxy    bdg2017      C                   37             7                30             10                 8                8   3.170198e+24             60.708694
+                      L                   24             7                17              8                 5                0   8.662184e+02              4.671683
+                      T                   21             6                15              9                 3                0   8.964339e+01              9.354187
+
+=== Streams with positive history and a forecast above 1,000 times the historical maximum ===
+     scenario  dataset      origin expert  building_id  meter  site_id  hours_above  first_hour     hist_max  max_forecast_log    true_ratio
+159     proxy  bdg2017  2017-10-01      C        862.0    0.0      8.0       1090.0        48.0    73.175310         60.708694  3.170198e+24
+77   observed  bdg2017  2017-07-01      C        822.0    0.0      8.0       1368.0       120.0     3.000000         32.429333  4.043514e+13
+120  observed  bdg2017  2017-10-01      C        769.0    2.0      6.0       1337.0       113.0  1885.355200         36.561707  4.010091e+12
+153     proxy  bdg2017  2017-10-01      C        769.0    2.0      6.0       1316.0       143.0  1885.355200         33.676407  2.239157e+11
+30   observed  bdg2017  2017-04-01      C        865.0    0.0      8.0       1113.0        38.0    25.166697         27.527653  3.583286e+10
+6    observed  bdg2017  2017-01-01      C        216.0    3.0      2.0       1363.0       125.0   187.565000         29.499268  3.453165e+10
+128  observed  bdg2017  2017-10-01      C        862.0    0.0      8.0        805.0        48.0    73.175310         23.140022  1.531861e+08
+15      proxy  bdg2017  2017-01-01      C        216.0    3.0      2.0       1355.0       127.0   187.565000         23.543901  8.950240e+07
+29   observed  bdg2017  2017-04-01      C        825.0    0.0      8.0        813.0         0.0     8.833299         19.970442  5.332486e+07
+102     proxy  bdg2017  2017-07-01      C        822.0    0.0      8.0       1344.0       144.0     3.000000         18.068104  2.342915e+07
+51      proxy  bdg2017  2017-04-01      C        825.0    0.0      8.0        740.0         0.0     8.833299         16.735443  2.098880e+06
+31   observed  bdg2017  2017-04-01      C       1207.0    1.0     13.0       1281.0       202.0   305.335940         20.213026  1.966200e+06
+52      proxy  bdg2017  2017-04-01      C        865.0    0.0      8.0        900.0        99.0    25.166697         15.232650  1.639191e+05
+126  observed  bdg2017  2017-10-01      C        850.0    0.0      8.0        957.0        29.0   137.333310         15.939651  6.091529e+04
+123  observed  bdg2017  2017-10-01      C        818.0    0.0      8.0        207.0        80.0    11.333300         10.779716  4.238435e+03
+158     proxy  bdg2017  2017-10-01      C        858.0    0.0      8.0        752.0       289.0    25.666698         11.109485  2.602624e+03
+157     proxy  bdg2017  2017-10-01      C        850.0    0.0      8.0        886.0       309.0   137.333310         11.930333  1.105348e+03
+
+=== Streams without positive history (observed weather): size of the forecasts ===
+                stream_origins  median_max_forecast  largest_max_forecast
+dataset expert                                                           
+bdg2017 C                    7         4.411353e-06          4.476208e-06
+        L                    7         4.734136e-01          2.102104e+00
+        T                    6         5.551115e-17          1.110223e-16

@@ -1,0 +1,12 @@
+﻿Configuration,ASHRAE RMSLE,CU-BEMS RMSLE
+Equal three experts E3,0.994398,0.341000
+Equal four experts E4,0.982876,0.344183
+Conditioned three experts,0.995320,0.342655
+Conditioned four experts,1.003504,0.342916
+Equal five experts,0.968547,0.341376
+Generic five-expert gate,0.965184,0.341755
+Conditioned five-expert gate,0.962837,0.343286
+Half hurdle plus half E4,0.961003,0.344975
+Ridge residual four experts,1.000417,0.344827
+Direct tree stacking,1.028797,0.351484
+Residual tree stacking,1.018779,0.350618

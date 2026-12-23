@@ -1,0 +1,9 @@
+﻿Configuration,ASHRAE,CU-BEMS
+Equal four experts,0.982876,0.344183
+Global simplex four,1.000889,0.342247
+Generic gate four,0.997054,0.341914
+Conditioned gate four,1.003504,0.342916
+Without support,0.997205,0.342783
+Without stability,1.004778,0.342176
+Without horizon,1.003497,0.342506
+Without zero fraction,1.002603,0.342865

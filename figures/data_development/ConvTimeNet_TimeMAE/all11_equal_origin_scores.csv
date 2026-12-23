@@ -1,0 +1,12 @@
+﻿dataset,model,equal_origin_rmsle,origin_count
+ASHRAE development,ConvTimeNet,1.2757849663217677,3
+ASHRAE development,TimeMAE_scratch,1.2049726601420956,3
+ASHRAE development,TimeMAE_SSL,1.2085443551194475,3
+ASHRAE development,TimeMAE_scratch400,1.1585024029740367,3
+ASHRAE development,reference,1.086472817069093,3
+CU-BEMS development,ConvTimeNet,0.4858975186037559,4
+CU-BEMS development,TimeMAE_scratch,0.47732792573294647,4
+CU-BEMS development,TimeMAE_SSL,0.49328641652223715,4
+CU-BEMS development,TimeMAE_scratch400,0.42441591467638634,4
+CU-BEMS development,reference,0.36422297824411637,4
+CU-BEMS development,seasonal,0.3687090266515896,4

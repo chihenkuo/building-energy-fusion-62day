@@ -1,0 +1,8 @@
+﻿Reference,Relevant question,Comparability boundary
+"[13, 14]",Adaptive mixtures for building or multi-energy loads,Relevant prior art; full common-protocol reproduction is not established.
+[15],Decomposition with LightGBM and BiGRU,"Publisher abstract and previews only; dataset version, split and 62-day horizon not verified."
+[27],Short-term multi-load forecasting in a smart building,"Different horizon and task; not a directly ranked 1,488-hour result."
+[28],Robust forecasting with missing or anomalous data,Reported building selection and 24–336-hour horizons differ from this protocol.
+[12],Covariates in Chronos-2 building forecasts,Publisher-indexed abstract and methods only; not a complete reproduction.
+"[24, 25, 26]",Temporal normalization and distribution shift,General time-series protocols and metrics differ; these methods were not implemented here.
+[32],Prototype-based and LLM-assisted prediction,Only a limited numerical component adaptation completed; full TimeXL not reproduced.

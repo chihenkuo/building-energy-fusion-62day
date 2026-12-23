@@ -1,0 +1,954 @@
+{
+  "schema": "independent_prediction_barrier_v2",
+  "status": "frozen",
+  "created_at": "2026-10-10T16:31:20.257362+08:00",
+  "binding_timing": "Evaluation interface bound after partial model fits and permitted prequential historical-label reads, before independent accuracy scoring. Original immutable recipes and primary-method commitment establish the earlier chronology; not preregistration.",
+  "target_units": {
+    "bdg2017": "competition_native_mixed_meter_units",
+    "cofactor2021": "kWh_per_hour_interval"
+  },
+  "primary_contrast": "Fixed H4 versus all five controls, both datasets, January entry primary; four-origin mean secondary.",
+  "weather_policy": "Observed contemporaneous weather conditional primary. Past-weather proxy separately sealed and descriptive sensitivity. No operational future-weather availability claim.",
+  "adaptation_policy": "January uses only preceding years; later origins refit on permitted preceding history with fixed method and weights. No per-dataset method switch.",
+  "missing_target_policy": "Blank/NaN readings excluded only after complete forecast grid; observed zero retained. Negative/infinite native targets fail, never silently dropped.",
+  "uncertainty_and_multiplicity_policy": "Existing20contrasts across two separately Bonferroni-adjusted10contrast families;10000paired site/building cluster replicates. No joint primary-secondary family guarantee or proxy significance claims.",
+  "history_cleaning_policy": {
+    "schema": "common_historical_cleaning_v1",
+    "datasets": [
+      "bdg2017",
+      "cofactor2021"
+    ],
+    "roles": [
+      "selection_fit",
+      "selection_validation",
+      "refit",
+      "gate_calibration"
+    ],
+    "observed_values": "NaN is missing; observed values must be finite and nonnegative; observed zero is retained",
+    "bdg2017": {
+      "excluded_building_ids": [
+        1099
+      ],
+      "early_electricity": {
+        "max_building_id": 104,
+        "meter": 0,
+        "before": "2016-05-20T00:00:00",
+        "required_site": 0
+      }
+    },
+    "cofactor2021": {
+      "metadata_exclusions": []
+    },
+    "timing": "All supplied history timestamps must precede the role cutoff; cleaning precedes sampling",
+    "evaluation": "Forecast metadata population unchanged; score every valid observed target under the separate score policy",
+    "state": "PROPOSED_RULE_NOT_A_FINAL_EXPERIMENT_RELEASE"
+  },
+  "history_cleaning_implementation": {
+    "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\history_cleaning_v1.py",
+    "sha256": "c8f3b24b66af2b0eb5c33caf36f841bba97004e217dde8ab5a5ee8e9687cb21f"
+  },
+  "scoring_implementation": {
+    "final_score_runner_v2.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\final_score_runner_v2.py",
+      "sha256": "58b706bb5ae4e75241ef8ae7dc0f69cc8e11474c5eb34cdedae3d6e930dd7b17"
+    },
+    "frozen_analysis_v1.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\frozen_analysis_v1.py",
+      "sha256": "d1117e5d12e70c756199ea3f53b436f3a2964fb6a1ceb6509fae17053fc0b004"
+    },
+    "paired_cluster_intervals_v1.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\paired_cluster_intervals_v1.py",
+      "sha256": "80dd0cff9b14eb3fdd77a0899516bd1044d7d9badfcc29cdfa1424c2c225bf8c"
+    },
+    "prediction_barrier_v2.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\prediction_barrier_v2.py",
+      "sha256": "0e4fb643847566cf9fbb580eaacd382ba4ea37cf0956e157be075944680a453c"
+    },
+    "history_cleaning_v1.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\history_cleaning_v1.py",
+      "sha256": "c8f3b24b66af2b0eb5c33caf36f841bba97004e217dde8ab5a5ee8e9687cb21f"
+    },
+    "target_row_parser.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\target_row_parser.py",
+      "sha256": "37f525043d805b8d4e94ae4a319bd91ae8952428ff9fe42336d50e8cde4b6893"
+    },
+    "score_kernel_v2.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\score_kernel_v2.py",
+      "sha256": "91917ce97167f8338acdf7d38b18490c85868be6db95c7a1b372ba0f7bace59d"
+    },
+    "score_kernel.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\score_kernel.py",
+      "sha256": "d4da5da75f0eaa7e94ccf7bd24968ca5297aea8e61cc94d0aed96baeedc7675f"
+    },
+    "calendar_policy.py": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\calendar_policy.py",
+      "sha256": "bc7895f335db0d601157ea132c4ee41d01d1dc7bcced247eefb3137cd7cf22f2"
+    }
+  },
+  "statistical_analysis": {
+    "schema": "frozen_cluster_analysis_v1",
+    "method": "paired_cluster_percentile_bonferroni",
+    "replicates": 10000,
+    "seed": 20261010,
+    "families": [
+      {
+        "name": "year_entry_confirmatory",
+        "scope": "year_entry_primary",
+        "family_alpha": 0.05,
+        "contrasts": [
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal4"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal3_chronos"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "direct_lgb127"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "ordinary_hurdle"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "half_lgb_weekly"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal4"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal3_chronos"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "direct_lgb127"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "ordinary_hurdle"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "half_lgb_weekly"
+          }
+        ]
+      },
+      {
+        "name": "seasonal_prequential_secondary",
+        "scope": "four_origin_prequential_secondary",
+        "family_alpha": 0.05,
+        "contrasts": [
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal4"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal3_chronos"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "direct_lgb127"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "ordinary_hurdle"
+          },
+          {
+            "dataset": "bdg2017",
+            "candidate": "half_hurdle_equal4",
+            "control": "half_lgb_weekly"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal4"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "equal3_chronos"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "direct_lgb127"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "ordinary_hurdle"
+          },
+          {
+            "dataset": "cofactor2021",
+            "candidate": "half_hurdle_equal4",
+            "control": "half_lgb_weekly"
+          }
+        ]
+      }
+    ]
+  },
+  "models": [
+    {
+      "name": "half_hurdle_equal4",
+      "role": "candidate",
+      "artifacts": [
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\primary_method_commitment_v1.json",
+          "sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+          "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+          "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+          "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+          "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_v1.py",
+          "sha256": "79ccfa5567dd76870a67737d0483c3349c31cbd46c9e96cdb6c101231d469f26"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\build_evaluation_binding_v1.py",
+          "sha256": "e66c2f40daca817472fe65b96bf83c1caad11c260e4b40e5be65ad69009bf6b4"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\check_evaluation_inventory_bridge_v1.py",
+          "sha256": "fedc3598b37619fad375c860f233ca5d56b7fc7c77e793bf9b2b2037def69c64"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_checks_v2.json",
+          "sha256": "17fb1800a78c7ce9f05c09308414b3add70af865b8c61288cd31ef8db23d086a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+          "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+          "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+        }
+      ]
+    },
+    {
+      "name": "equal4",
+      "role": "control",
+      "artifacts": [
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\primary_method_commitment_v1.json",
+          "sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+          "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+          "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+          "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+          "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_v1.py",
+          "sha256": "79ccfa5567dd76870a67737d0483c3349c31cbd46c9e96cdb6c101231d469f26"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\build_evaluation_binding_v1.py",
+          "sha256": "e66c2f40daca817472fe65b96bf83c1caad11c260e4b40e5be65ad69009bf6b4"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\check_evaluation_inventory_bridge_v1.py",
+          "sha256": "fedc3598b37619fad375c860f233ca5d56b7fc7c77e793bf9b2b2037def69c64"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_checks_v2.json",
+          "sha256": "17fb1800a78c7ce9f05c09308414b3add70af865b8c61288cd31ef8db23d086a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+          "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+          "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+        }
+      ]
+    },
+    {
+      "name": "equal3_chronos",
+      "role": "control",
+      "artifacts": [
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\primary_method_commitment_v1.json",
+          "sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+          "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+          "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+          "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+          "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_v1.py",
+          "sha256": "79ccfa5567dd76870a67737d0483c3349c31cbd46c9e96cdb6c101231d469f26"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\build_evaluation_binding_v1.py",
+          "sha256": "e66c2f40daca817472fe65b96bf83c1caad11c260e4b40e5be65ad69009bf6b4"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\check_evaluation_inventory_bridge_v1.py",
+          "sha256": "fedc3598b37619fad375c860f233ca5d56b7fc7c77e793bf9b2b2037def69c64"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_checks_v2.json",
+          "sha256": "17fb1800a78c7ce9f05c09308414b3add70af865b8c61288cd31ef8db23d086a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+          "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+          "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+        }
+      ]
+    },
+    {
+      "name": "direct_lgb127",
+      "role": "control",
+      "artifacts": [
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\primary_method_commitment_v1.json",
+          "sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+          "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+          "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+          "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+          "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_v1.py",
+          "sha256": "79ccfa5567dd76870a67737d0483c3349c31cbd46c9e96cdb6c101231d469f26"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\build_evaluation_binding_v1.py",
+          "sha256": "e66c2f40daca817472fe65b96bf83c1caad11c260e4b40e5be65ad69009bf6b4"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\check_evaluation_inventory_bridge_v1.py",
+          "sha256": "fedc3598b37619fad375c860f233ca5d56b7fc7c77e793bf9b2b2037def69c64"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_checks_v2.json",
+          "sha256": "17fb1800a78c7ce9f05c09308414b3add70af865b8c61288cd31ef8db23d086a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+          "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+          "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+        }
+      ]
+    },
+    {
+      "name": "ordinary_hurdle",
+      "role": "control",
+      "artifacts": [
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\primary_method_commitment_v1.json",
+          "sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+          "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+          "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+          "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+          "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_v1.py",
+          "sha256": "79ccfa5567dd76870a67737d0483c3349c31cbd46c9e96cdb6c101231d469f26"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\build_evaluation_binding_v1.py",
+          "sha256": "e66c2f40daca817472fe65b96bf83c1caad11c260e4b40e5be65ad69009bf6b4"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\check_evaluation_inventory_bridge_v1.py",
+          "sha256": "fedc3598b37619fad375c860f233ca5d56b7fc7c77e793bf9b2b2037def69c64"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_checks_v2.json",
+          "sha256": "17fb1800a78c7ce9f05c09308414b3add70af865b8c61288cd31ef8db23d086a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+          "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+          "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+        }
+      ]
+    },
+    {
+      "name": "half_lgb_weekly",
+      "role": "control",
+      "artifacts": [
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\primary_method_commitment_v1.json",
+          "sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+          "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+          "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+          "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+          "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_v1.py",
+          "sha256": "79ccfa5567dd76870a67737d0483c3349c31cbd46c9e96cdb6c101231d469f26"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\build_evaluation_binding_v1.py",
+          "sha256": "e66c2f40daca817472fe65b96bf83c1caad11c260e4b40e5be65ad69009bf6b4"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\check_evaluation_inventory_bridge_v1.py",
+          "sha256": "fedc3598b37619fad375c860f233ca5d56b7fc7c77e793bf9b2b2037def69c64"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_inventory_bridge_checks_v2.json",
+          "sha256": "17fb1800a78c7ce9f05c09308414b3add70af865b8c61288cd31ef8db23d086a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+          "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+        },
+        {
+          "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+          "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+        }
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-01-01\\forecast_ledger.parquet",
+        "sha256": "a81049c23ace537384fb56195486620b4fb457db5a9d9bdd8ae96af615a55ff4"
+      },
+      "expected_metadata_rows": 3541440
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-04-01\\forecast_ledger.parquet",
+        "sha256": "f66191c9d4f06a8481ad2a1d0085d109a0187f2d3abaf1e0f9e514c957befda9"
+      },
+      "expected_metadata_rows": 3541440
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-07-01\\forecast_ledger.parquet",
+        "sha256": "590eae94c9064d955f6e1dcdb9e69b0e0c9d8a9cdba540faa98e03c511e33736"
+      },
+      "expected_metadata_rows": 3541440
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-10-01\\forecast_ledger.parquet",
+        "sha256": "57c46ec5e0d43277ea91b6fdcf53dcfd083137b36e1f9cdd66fc8afff478a99a"
+      },
+      "expected_metadata_rows": 3541440
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-01-01\\forecast_ledger.parquet",
+        "sha256": "a6aa7866ce61e5462bf5aa6131302545a12c7472858a22a7710dba756c6943d2"
+      },
+      "expected_metadata_rows": 66960
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-04-01\\forecast_ledger.parquet",
+        "sha256": "f63b49ebdf53799fe7721c8eeb616680fc4a755de4043d0cc29a14c91c42b2da"
+      },
+      "expected_metadata_rows": 66960
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-07-01\\forecast_ledger.parquet",
+        "sha256": "23c28b91c271555863b20588badf549e4ce911cb3926a8d2659e560d2296f3b1"
+      },
+      "expected_metadata_rows": 66960
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "ledger": {
+        "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-10-01\\forecast_ledger.parquet",
+        "sha256": "19e4340c3d60cf3fec6c72c7841e2958c2557e70df2aac0bb3168e5e406e0b5f"
+      },
+      "expected_metadata_rows": 66960
+    }
+  ],
+  "primary_weather_scenario": "observed_weather",
+  "required_weather_scenarios": [
+    "observed_weather",
+    "past_weather_proxy"
+  ],
+  "native_roster_bindings": [
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-01-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_01_pipeline_v2\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_01_pipeline_v2\\fixed_weight_verification_v1.json",
+      "completion_status": "COMPLETE_TWELVE_FIXED_JANUARY_BDG_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg_january_pipeline_release_v2.json",
+      "recipe_sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-04-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_prequential_pipeline_v2\\2017-04-01\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_prequential_pipeline_v2\\gpu_queue\\2017-04-01_fixed_weight_verification.json",
+      "completion_status": "COMPLETE_TWELVE_FIXED_PREQUENTIAL_BDG_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg_prequential_pipeline_release_v2.json",
+      "recipe_sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-07-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_prequential_pipeline_v2\\2017-07-01\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_prequential_pipeline_v2\\gpu_queue\\2017-07-01_fixed_weight_verification.json",
+      "completion_status": "COMPLETE_TWELVE_FIXED_PREQUENTIAL_BDG_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg_prequential_pipeline_release_v2.json",
+      "recipe_sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+    },
+    {
+      "dataset": "bdg2017",
+      "origin": "2017-10-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_prequential_pipeline_v2\\2017-10-01\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg2017_prequential_pipeline_v2\\gpu_queue\\2017-10-01_fixed_weight_verification.json",
+      "completion_status": "COMPLETE_TWELVE_FIXED_PREQUENTIAL_BDG_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg_prequential_pipeline_release_v2.json",
+      "recipe_sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-01-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_01_primary_roster_v1\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_january_primary_roster_verification_v1.json",
+      "completion_status": "COMPLETE_TWELVE_JANUARY_PRIMARY_AND_CONTROL_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_january_primary_assembly_release_v1.json",
+      "recipe_sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632",
+      "receipt_binding_key": "primary_method_commitment_sha256",
+      "receipt_binding_value": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-04-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_prequential_v1\\2021-04-01\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_prequential_v1\\gpu_queue\\2021-04-01_fixed_weight_verification.json",
+      "completion_status": "COMPLETE12_FIXED_COFACTOR_PREQUENTIAL_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_prequential_pipeline_release_v1.json",
+      "recipe_sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-07-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_prequential_v1\\2021-07-01\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_prequential_v1\\gpu_queue\\2021-07-01_fixed_weight_verification.json",
+      "completion_status": "COMPLETE12_FIXED_COFACTOR_PREQUENTIAL_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_prequential_pipeline_release_v1.json",
+      "recipe_sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+    },
+    {
+      "dataset": "cofactor2021",
+      "origin": "2021-10-01",
+      "completion_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_prequential_v1\\2021-10-01\\primary_roster\\completion.json",
+      "verification_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor2021_prequential_v1\\gpu_queue\\2021-10-01_fixed_weight_verification.json",
+      "completion_status": "COMPLETE12_FIXED_COFACTOR_PREQUENTIAL_FORECASTS_UNSCORED",
+      "recipe_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_prequential_pipeline_release_v1.json",
+      "recipe_sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2",
+      "receipt_binding_key": "release_sha256",
+      "receipt_binding_value": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+    }
+  ],
+  "primary_commitment_sha256": "a594f65b2c9f915fab13932e209c84abecc29cf8b4ff8904769c53e9cde58399",
+  "metadata_recipe_snapshot_provenance": [
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\bdg2017\\2017-01-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-01-01\\forecast_ledger.parquet",
+      "sha256": "a81049c23ace537384fb56195486620b4fb457db5a9d9bdd8ae96af615a55ff4"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\bdg2017\\2017-04-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-04-01\\forecast_ledger.parquet",
+      "sha256": "f66191c9d4f06a8481ad2a1d0085d109a0187f2d3abaf1e0f9e514c957befda9"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\bdg2017\\2017-07-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-07-01\\forecast_ledger.parquet",
+      "sha256": "590eae94c9064d955f6e1dcdb9e69b0e0c9d8a9cdba540faa98e03c511e33736"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\bdg2017\\2017-10-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\bdg2017\\2017-10-01\\forecast_ledger.parquet",
+      "sha256": "57c46ec5e0d43277ea91b6fdcf53dcfd083137b36e1f9cdd66fc8afff478a99a"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\cofactor2021\\2021-01-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-01-01\\forecast_ledger.parquet",
+      "sha256": "a6aa7866ce61e5462bf5aa6131302545a12c7472858a22a7710dba756c6943d2"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\cofactor2021\\2021-04-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-04-01\\forecast_ledger.parquet",
+      "sha256": "f63b49ebdf53799fe7721c8eeb616680fc4a755de4043d0cc29a14c91c42b2da"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\cofactor2021\\2021-07-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-07-01\\forecast_ledger.parquet",
+      "sha256": "23c28b91c271555863b20588badf549e4ce911cb3926a8d2659e560d2296f3b1"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\cofactor2021\\2021-10-01\\forecast_ledger.parquet",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledgers\\cofactor2021\\2021-10-01\\forecast_ledger.parquet",
+      "sha256": "19e4340c3d60cf3fec6c72c7841e2958c2557e70df2aac0bb3168e5e406e0b5f"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg_january_pipeline_release_v2.json",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_january_pipeline_release_v2.json",
+      "sha256": "a9293f9324f32ec7f521787600d5a7981b8f3f55a9e6526c87828c97d22382e9"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\bdg_prequential_pipeline_release_v2.json",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\bdg_prequential_pipeline_release_v2.json",
+      "sha256": "2a3741d12c461812ed00f2ae916c393a3029a4179659ab69dbc0aaf97c647568"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_january_primary_assembly_release_v1.json",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_january_primary_assembly_release_v1.json",
+      "sha256": "04721dea5272c4c8f7d7fbf63bcf043e2d703b9c178f33db4c751e9c83ff3632"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\cofactor_prequential_pipeline_release_v1.json",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\recipes\\cofactor_prequential_pipeline_release_v1.json",
+      "sha256": "8cc040c09411bac164b53197e6ec72e9e057482c8836aa050518a4e88b26d0b2"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cofactor_drammen\\profile_v2\\buildings.csv",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\cofactor_buildings.csv",
+      "sha256": "d3bc854f04664b3437470fc8d960e7777933ef5e614bdde3d2630e00cfba054a"
+    },
+    {
+      "source_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_january_preparation_v1\\year_forecast_ledgers_v2\\completion.json",
+      "snapshot_path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\independent_validation_design_20261010\\evaluation_interface_snapshots_v1\\ledger_completion.json",
+      "sha256": "aa9a0800a089ffc43810d568cb80062934f9c1df09a97ae174a3939ee94c6761"
+    }
+  ],
+  "target_sources": {
+    "bdg2017": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_sealed\\bdg2_kaggle_2017.csv",
+      "sha256": "67e6d3e82cc737d28389845fc5e526711705fc264fd178a7a0b6f8f3d8d3c82e",
+      "target_unit": "competition_native_mixed_meter_units",
+      "format": "kaggle2017_csv",
+      "header": "row_id,building_id,meter,timestamp,meter_reading"
+    },
+    "cofactor2021": {
+      "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\external_candidates\\cofactor_drammen\\Cofactor_Drammen_Buildings_45_v3.zip",
+      "sha256": "20b6795f859ff62ccd39a2af12078423535223e5cfa285d960364b3f20952a11",
+      "target_unit": "kWh_per_hour_interval",
+      "format": "cofactor_semicolon_zip",
+      "source_unit": "Wh",
+      "buildings": [
+        {
+          "building_id": 6396,
+          "member": "building_6396.txt"
+        },
+        {
+          "building_id": 6397,
+          "member": "building_6397.txt"
+        },
+        {
+          "building_id": 6398,
+          "member": "building_6398.txt"
+        },
+        {
+          "building_id": 6399,
+          "member": "building_6399.txt"
+        },
+        {
+          "building_id": 6400,
+          "member": "building_6400.txt"
+        },
+        {
+          "building_id": 6402,
+          "member": "building_6402.txt"
+        },
+        {
+          "building_id": 6404,
+          "member": "building_6404.txt"
+        },
+        {
+          "building_id": 6405,
+          "member": "building_6405.txt"
+        },
+        {
+          "building_id": 6406,
+          "member": "building_6406.txt"
+        },
+        {
+          "building_id": 6407,
+          "member": "building_6407.txt"
+        },
+        {
+          "building_id": 6408,
+          "member": "building_6408.txt"
+        },
+        {
+          "building_id": 6409,
+          "member": "building_6409.txt"
+        },
+        {
+          "building_id": 6410,
+          "member": "building_6410.txt"
+        },
+        {
+          "building_id": 6411,
+          "member": "building_6411.txt"
+        },
+        {
+          "building_id": 6412,
+          "member": "building_6412.txt"
+        },
+        {
+          "building_id": 6413,
+          "member": "building_6413.txt"
+        },
+        {
+          "building_id": 6414,
+          "member": "building_6414.txt"
+        },
+        {
+          "building_id": 6415,
+          "member": "building_6415.txt"
+        },
+        {
+          "building_id": 6416,
+          "member": "building_6416.txt"
+        },
+        {
+          "building_id": 6417,
+          "member": "building_6417.txt"
+        },
+        {
+          "building_id": 6418,
+          "member": "building_6418.txt"
+        },
+        {
+          "building_id": 6419,
+          "member": "building_6419.txt"
+        },
+        {
+          "building_id": 6420,
+          "member": "building_6420.txt"
+        },
+        {
+          "building_id": 6421,
+          "member": "building_6421.txt"
+        },
+        {
+          "building_id": 6422,
+          "member": "building_6422.txt"
+        },
+        {
+          "building_id": 6423,
+          "member": "building_6423.txt"
+        },
+        {
+          "building_id": 6424,
+          "member": "building_6424.txt"
+        },
+        {
+          "building_id": 6425,
+          "member": "building_6425.txt"
+        },
+        {
+          "building_id": 6426,
+          "member": "building_6426.txt"
+        },
+        {
+          "building_id": 6428,
+          "member": "building_6428.txt"
+        },
+        {
+          "building_id": 6429,
+          "member": "building_6429.txt"
+        },
+        {
+          "building_id": 6431,
+          "member": "building_6431.txt"
+        },
+        {
+          "building_id": 6432,
+          "member": "building_6432.txt"
+        },
+        {
+          "building_id": 6433,
+          "member": "building_6433.txt"
+        },
+        {
+          "building_id": 6434,
+          "member": "building_6434.txt"
+        },
+        {
+          "building_id": 6436,
+          "member": "building_6436.txt"
+        },
+        {
+          "building_id": 6437,
+          "member": "building_6437.txt"
+        },
+        {
+          "building_id": 6438,
+          "member": "building_6438.txt"
+        },
+        {
+          "building_id": 6439,
+          "member": "building_6439.txt"
+        },
+        {
+          "building_id": 6440,
+          "member": "building_6440.txt"
+        },
+        {
+          "building_id": 6441,
+          "member": "building_6441.txt"
+        },
+        {
+          "building_id": 6442,
+          "member": "building_6442.txt"
+        },
+        {
+          "building_id": 6443,
+          "member": "building_6443.txt"
+        },
+        {
+          "building_id": 6444,
+          "member": "building_6444.txt"
+        },
+        {
+          "building_id": 6445,
+          "member": "building_6445.txt"
+        }
+      ]
+    }
+  },
+  "targets_decoded_by_builder": false,
+  "accuracy_scored": false
+}

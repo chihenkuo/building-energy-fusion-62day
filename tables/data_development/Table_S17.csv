@@ -1,0 +1,16 @@
+﻿Transferred rule,Observed weather,Past-weather proxy
+Equal four experts,0.351849,0.435764
+ASHRAE / Global simplex four,0.329255,0.422792
+ASHRAE / Generic gate four,0.321978,0.411592
+ASHRAE / Conditioned gate four,0.337212,0.422449
+ASHRAE / Without support,0.329807,0.416618
+ASHRAE / Without stability,0.321967,0.410480
+ASHRAE / Without horizon,0.340752,0.426048
+ASHRAE / Without zero fraction,0.330393,0.416481
+CU-BEMS / Global simplex four,0.328353,0.418735
+CU-BEMS / Generic gate four,0.347649,0.422523
+CU-BEMS / Conditioned gate four,0.321006,0.407104
+CU-BEMS / Without support,0.322162,0.407736
+CU-BEMS / Without stability,0.351147,0.424868
+CU-BEMS / Without horizon,0.322791,0.408676
+CU-BEMS / Without zero fraction,0.318785,0.404825

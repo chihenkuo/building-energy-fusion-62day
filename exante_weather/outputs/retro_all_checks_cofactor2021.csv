@@ -1,0 +1,17 @@
+origin,scenario,model,max_abs_diff_vs_sealed
+2021-01-01,observed,E4,0.0
+2021-01-01,observed,H4,0.0
+2021-01-01,proxy,E4,0.0
+2021-01-01,proxy,H4,0.0
+2021-04-01,observed,E4,2.220446049250313e-16
+2021-04-01,observed,H4,2.220446049250313e-16
+2021-04-01,proxy,E4,0.0
+2021-04-01,proxy,H4,0.0
+2021-07-01,observed,E4,0.0
+2021-07-01,observed,H4,0.0
+2021-07-01,proxy,E4,0.0
+2021-07-01,proxy,H4,0.0
+2021-10-01,observed,E4,0.0
+2021-10-01,observed,H4,0.0
+2021-10-01,proxy,E4,0.0
+2021-10-01,proxy,H4,0.0

@@ -1,0 +1,172 @@
+{
+ "created_at": "2026-12-20T09:22:54.056651+08:00",
+ "unit": "seconds",
+ "datasets": {
+  "main": {
+   "jobs": 12,
+   "stored_L0_seconds_sum": {
+    "selector": 1461.7,
+    "refit": 1694.1
+   },
+   "stored_255_leaf_seconds_sum": {
+    "selector": 1735.9,
+    "refit": 1850.5
+   },
+   "stored_ratio_255_over_127": {
+    "selector": 1.188,
+    "refit": 1.092
+   },
+   "smoke_pairs": [
+    {
+     "origin": "2016-07-01",
+     "meter": 3,
+     "phase": "refit",
+     "seed": 20261009,
+     "config": "L7",
+     "rounds_L0": 113,
+     "rounds_config": 310,
+     "wall_L0": 313.399,
+     "wall_config": 349.426,
+     "cpu_L0": 116.438,
+     "cpu_config": 266.5,
+     "stored_L0_wall": 22.6,
+     "ratio_wall": 1.115,
+     "ratio_cpu": 2.289
+    },
+    {
+     "origin": "2016-07-01",
+     "meter": 3,
+     "phase": "selector",
+     "seed": 20261009,
+     "config": "L7",
+     "rounds_L0": 113,
+     "rounds_config": 310,
+     "wall_L0": 238.921,
+     "wall_config": 480.379,
+     "cpu_L0": 109.5,
+     "cpu_config": 259.125,
+     "stored_L0_wall": 19.1,
+     "ratio_wall": 2.011,
+     "ratio_cpu": 2.366
+    }
+   ],
+   "ratio_used_high": {
+    "selector": 2.366,
+    "refit": 2.289
+   },
+   "smoke_L0_wall_over_stored_L0_wall": [
+    13.88,
+    12.49
+   ],
+   "smoke_load_seconds_per_process_mean": 85.8,
+   "smoke_peak_working_set_gb_max": 8.4,
+   "phase_A_fit_seconds": {
+    "low_all_as_L0": 11693.0,
+    "high_all_nonL0_as_timed_config": 25670.0,
+    "fits": 96
+   },
+   "phase_C_fit_seconds": {
+    "low_all_as_L0_selected_is_L0": 16941.0,
+    "high_all_nonL0_as_timed_config_selected_is_nonL0": 39982.0,
+    "fits_min": 120,
+    "fits_max": 144
+   },
+   "data_load_seconds_per_phase_at_smoke_speed": 1029.0
+  },
+  "external": {
+   "jobs": 12,
+   "stored_L0_seconds_sum": {
+    "selector": 108.6,
+    "refit": 80.2
+   },
+   "stored_255_leaf_seconds_sum": {
+    "selector": 127.6,
+    "refit": 85.0
+   },
+   "stored_ratio_255_over_127": {
+    "selector": 1.175,
+    "refit": 1.061
+   },
+   "smoke_pairs": [
+    {
+     "origin": "2019-01-01",
+     "meter": 2,
+     "phase": "refit",
+     "seed": 20261009,
+     "config": "L7",
+     "rounds_L0": 70,
+     "rounds_config": 244,
+     "wall_L0": 102.447,
+     "wall_config": 230.749,
+     "cpu_L0": 21.234,
+     "cpu_config": 75.375,
+     "stored_L0_wall": 2.9,
+     "ratio_wall": 2.252,
+     "ratio_cpu": 3.55
+    },
+    {
+     "origin": "2019-01-01",
+     "meter": 2,
+     "phase": "selector",
+     "seed": 20261009,
+     "config": "L7",
+     "rounds_L0": 70,
+     "rounds_config": 244,
+     "wall_L0": 179.731,
+     "wall_config": 338.967,
+     "cpu_L0": 27.328,
+     "cpu_config": 72.172,
+     "stored_L0_wall": 3.8,
+     "ratio_wall": 1.886,
+     "ratio_cpu": 2.641
+    }
+   ],
+   "ratio_used_high": {
+    "selector": 2.641,
+    "refit": 3.55
+   },
+   "smoke_L0_wall_over_stored_L0_wall": [
+    24.63,
+    7.07,
+    24.05,
+    27.01,
+    35.07,
+    47.78
+   ],
+   "smoke_load_seconds_per_process_mean": 30.5,
+   "smoke_peak_working_set_gb_max": 0.87,
+   "phase_A_fit_seconds": {
+    "low_all_as_L0": 869.0,
+    "high_all_nonL0_as_timed_config": 2117.0,
+    "fits": 96
+   },
+   "phase_C_fit_seconds": {
+    "low_all_as_L0_selected_is_L0": 802.0,
+    "high_all_nonL0_as_timed_config_selected_is_nonL0": 2802.0,
+    "fits_min": 120,
+    "fits_max": 144
+   },
+   "data_load_seconds_per_phase_at_smoke_speed": 366.0
+  }
+ },
+ "phase_A_total": {
+  "fit_wall_hours_one_process_low": 3.49,
+  "fit_wall_hours_one_process_high": 7.72,
+  "cpu_core_hours_low_2_threads": 6.98,
+  "cpu_core_hours_high_2_threads": 15.44,
+  "data_load_wall_hours_at_smoke_speed_24_processes": 0.39
+ },
+ "phase_C_total": {
+  "fit_wall_hours_one_process_low": 4.93,
+  "fit_wall_hours_one_process_high": 11.88,
+  "cpu_core_hours_low_2_threads": 9.86,
+  "cpu_core_hours_high_2_threads": 23.77,
+  "data_load_wall_hours_at_smoke_speed_24_processes": 0.39
+ },
+ "notes": [
+  "Fit seconds are at the speed of the stored runs (machine as free as on 2026-10-09).",
+  "The smoke test ran on a machine at full CPU load; see smoke_L0_wall_over_stored_L0_wall for the slowdown observed.",
+  "With PARALLEL=2 the wall clock is roughly half of the one-process figure if two cores are free per process.",
+  "High bound = every non-L0 configuration costs as much, relative to L0, as the one timed configuration on one small job."
+ ]
+}

@@ -1,0 +1,6 @@
+﻿Configuration,ASHRAE RMSLE,CU-BEMS RMSLE
+Pretrained GPT2,1.140970,0.498381
+Random frozen GPT2,1.127063,0.515703
+No LM,1.123376,0.562336
+LightGBM reference,1.086473,0.364223
+Weekly reference,Not included,0.368709

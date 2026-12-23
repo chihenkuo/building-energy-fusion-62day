@@ -1,0 +1,16 @@
+{
+ "status": "COMPLETE_T2_4_DEVELOPMENT_SCORING",
+ "parts": 32,
+ "groups_scored": 780,
+ "scorer_sha256": "5a48aae044c8d7f11581a0147be3fdf58a1756b2387ec6378823411cf84ac2ed",
+ "selection_file": {
+  "path": "F:\\chatgpt\\基於結合超參數搜尋方法與輕型梯度提升機的建築能耗預測\\research_20261009\\enb_revision_r1\\T2_4_deep_models\\tuning_selection.csv",
+  "sha256": "cf6948167976c9404efcadfcc71039b209972a7b96d0dd5a47b38094f3935b2e"
+ },
+ "incomplete_run_folders_ignored": [],
+ "created_at": "2026-12-23T13:12:23.644863+08:00",
+ "launcher": "score_all_parts.py",
+ "launcher_sha256": "152c8f4e08ee3e53e49f8cf423e9788b5c16326af13910e4564de997c2d87341",
+ "development_data_only": true,
+ "final_test_read": false
+}

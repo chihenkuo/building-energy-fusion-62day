@@ -1,0 +1,9 @@
+﻿Dataset,Configuration,Jobs,Min steps,Median steps,Max steps
+ASHRAE,ConvTimeNet,12,25,87.5,200
+ASHRAE,TimeMAE scratch 200,12,25,50,200
+ASHRAE,TimeMAE SSL,12,25,112.5,200
+ASHRAE,TimeMAE scratch 400,12,25,50,325
+CU-BEMS,ConvTimeNet,12,25,50,200
+CU-BEMS,TimeMAE scratch 200,12,25,175,200
+CU-BEMS,TimeMAE SSL,12,25,100,200
+CU-BEMS,TimeMAE scratch 400,12,25,337.5,400

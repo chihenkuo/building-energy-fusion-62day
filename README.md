@@ -5,26 +5,42 @@ Author: Chih-En Kuo, Institute of Data Science and Information Computing, Nation
 This repository accompanies the manuscript on 62-day hourly building energy forecasting with fixed-weight fusion of a
 gradient-boosted tree model, a weekly profile and two time-series foundation models.
 
-## Status (2026-12-20 08:11 +0800)
+## Status (2026-12-23)
 
-Registration commit. The files below were fixed **before** any target value of the forecast windows of the three new
-data sets was decoded. Forecasts of the CPU experts are already hashed; the foundation-model forecasts, the fused
-forecasts, their hash manifest and the scores will be added in later commits, in that order.
+The study has three stages: development (ASHRAE GEPIII 2016, CU-BEMS 2019, COFACTOR 2020), temporal validation (BDG2 2017,
+COFACTOR 2021) and prospective validation (the three data sets below). The history of this repository gives the order of the
+prospective stage: protocol (20 December 2026, 08:11 +0800), amendment on the second workstation (16:35), hash manifest of
+all 495 forecasts (21 December, 20:41), then the scores of the single scoring run (21:07).
 
-| data set | content | role |
+| code | content | role |
 |---|---|---|
 | C22 | COFACTOR Drammen, origin 2022-01-01 (third year, 26 buildings) | later period |
 | OSL | COFACTOR-SBHUB Oslo, four origins in 2022 (38 school buildings) | new building portfolio |
-| BNC | Building Data Genome 2 buildings outside the GEPIII competition, four origins in 2017 (199 meters, 154 buildings, 13 sites) | unseen buildings and sites |
+| BNC | Building Data Genome 2 buildings outside the GEPIII competition, four origins in 2017 (199 meters, 154 buildings, 13 sites) | new buildings and sites |
+
+The registered files listed at the end were fixed before any target value of the forecast windows of these three data sets
+was decoded. The history of a later origin contains the readings of the earlier windows, and no forecast uses a reading at
+or after its own origin.
 
 ## Files
 
-| folder | content |
-|---|---|
-| `prospective_validation/` | `PROTOCOL.md` with dated amendments, seal and hash logs, the two runners, the sealing and scoring script, the summary script, hashes of the CPU expert forecasts |
-| `horizon_rule/` | registration and development-data selection of the horizon-aware fixed rule (HA14) |
-| `exante_weather/` | registration and builder of the ex-ante weather setting (archived GEFS forecast, then climatology) |
-| `towt/` | registration and implementation of the time-of-week-and-temperature baseline and the native-unit fusions |
+| folder | content | in the manuscript |
+|---|---|---|
+| `development/` | scripts of the development stage: tree, hurdle, neural and pretrained models, learned weighting rules | Sections 4.1 to 4.4 |
+| `deep_models/` | three seeds of all trainable models, equal tuning budget for four deep models and LightGBM, scores | Fig. 2, Tables 3, A.1, A.4 |
+| `temporal_validation/` | frozen release of 10 October 2026, dated timeline, hash manifest of the 96 forecasts, scorer, scores, energy diagnostics | Tables 5, 6, A.2, Figs. 5, 6 |
+| `prospective_validation/` | `PROTOCOL.md` with dated amendments, seals and hash manifests, runners, scoring script, `results/` | Table 8, Fig. 7 |
+| `scores_by_origin/` | RMSLE of every method at each of the 17 validation origins under the three weather settings | Section 4.7, Fig. 7 |
+| `horizon_rule/` | selection of the horizon-aware rule HA14 on development data | Section 3.3 |
+| `exante_weather/` | ex-ante weather setting (archived GEFS forecast, then ERA5 climatology), scores of both validation years in all settings | Sections 3.4, 4.9, Fig. 8 |
+| `towt/` | time-of-week-and-temperature baseline, native-unit and guarded fusions | Table 10, Appendix A.8 |
+| `revision_analyses/`, `sign_flip_test/`, `seeds_bdg2_2017/`, `rule_choice/` | hurdle ablation, exposure strata, exact test, seeds of the tree experts, comparison of the two weightings by origin | Tables 6, 7, 9, Section 4.7 |
+| `hyperparameters_and_costs/` | settings and run times read from the run records | Tables 11, A.3 |
+| `figures/`, `tables/` | figure scripts, plotted data, table scripts and the tables as printed; `data_development/` holds the scores of the development stage | all |
+| `second_workstation/` | runner used for the foundation-model forecasts and the deep models | Appendix A.9 |
+
+The scripts keep the paths of the workstation on which they ran and document the computations; they need the original data
+and are not a packaged library. Results per stream that exceed 3 MB are not stored here.
 
 No data are stored here. The data sets are public and are cited in the manuscript.
 

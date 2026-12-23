@@ -1,0 +1,111 @@
+SCORED main 2016-06-01 3484119
+SCORED main 2016-07-01 3460272
+SCORED main 2016-08-01 3472265
+SCORED external 2019-01-01 154617
+SCORED external 2019-04-01 168089
+SCORED external 2019-07-01 176041
+SCORED external 2019-10-01 160817
+READ_SCORE_TARGETS 6396 5952
+READ_SCORE_TARGETS 6397 5952
+READ_SCORE_TARGETS 6398 5952
+READ_SCORE_TARGETS 6399 5952
+READ_SCORE_TARGETS 6400 5952
+READ_SCORE_TARGETS 6402 5952
+READ_SCORE_TARGETS 6404 5952
+READ_SCORE_TARGETS 6405 5952
+READ_SCORE_TARGETS 6406 5952
+READ_SCORE_TARGETS 6407 5952
+READ_SCORE_TARGETS 6408 5952
+READ_SCORE_TARGETS 6409 5952
+READ_SCORE_TARGETS 6410 5952
+READ_SCORE_TARGETS 6411 5952
+READ_SCORE_TARGETS 6412 5952
+READ_SCORE_TARGETS 6413 5952
+READ_SCORE_TARGETS 6414 5952
+READ_SCORE_TARGETS 6415 5952
+READ_SCORE_TARGETS 6416 5952
+READ_SCORE_TARGETS 6417 5952
+READ_SCORE_TARGETS 6418 5952
+READ_SCORE_TARGETS 6419 5952
+READ_SCORE_TARGETS 6420 5952
+READ_SCORE_TARGETS 6421 5952
+READ_SCORE_TARGETS 6422 5952
+READ_SCORE_TARGETS 6423 5952
+READ_SCORE_TARGETS 6424 5952
+READ_SCORE_TARGETS 6425 5952
+READ_SCORE_TARGETS 6426 5952
+READ_SCORE_TARGETS 6428 5952
+READ_SCORE_TARGETS 6429 5952
+READ_SCORE_TARGETS 6431 5952
+READ_SCORE_TARGETS 6432 5952
+READ_SCORE_TARGETS 6433 5952
+READ_SCORE_TARGETS 6434 5952
+READ_SCORE_TARGETS 6436 5952
+READ_SCORE_TARGETS 6437 5952
+READ_SCORE_TARGETS 6438 5952
+READ_SCORE_TARGETS 6439 5952
+READ_SCORE_TARGETS 6440 5952
+READ_SCORE_TARGETS 6441 5952
+READ_SCORE_TARGETS 6442 5952
+READ_SCORE_TARGETS 6443 5952
+READ_SCORE_TARGETS 6444 5952
+READ_SCORE_TARGETS 6445 5952
+SCORED cofactor 2020-01-01 observed_weather 66144
+SCORED cofactor 2020-01-01 past_weather_proxy 66144
+SCORED cofactor 2020-04-01 observed_weather 65040
+SCORED cofactor 2020-04-01 past_weather_proxy 65040
+SCORED cofactor 2020-07-01 observed_weather 65424
+SCORED cofactor 2020-07-01 past_weather_proxy 65424
+SCORED cofactor 2020-10-01 observed_weather 65424
+SCORED cofactor 2020-10-01 past_weather_proxy 65424
+=== Equal-origin RMSLE, observed weather ===
+model              C      E3      E4    HA14    HA28     HA7       L     L+S      L4       S       T
+dataset                                                                                             
+ashrae2016    1.0705  0.9944  0.9829  1.0017  0.9968  1.0046  1.0865  1.0143  1.0076  1.0818  1.0276
+cofactor2020  0.4145  0.3483  0.3518  0.3104  0.3120  0.3110  0.3446  0.3543  0.3134  0.4881  0.3987
+cubems2019    0.3639  0.3410  0.3442  0.3430  0.3435  0.3432  0.3642  0.3456  0.3434  0.3688  0.4100
+
+=== Ratio to E4 ===
+model            HA7    HA14    HA28      L4
+dataset                                     
+ashrae2016    1.0221  1.0191  1.0141  1.0251
+cofactor2020  0.8838  0.8821  0.8868  0.8906
+cubems2019    0.9972  0.9967  0.9979  0.9976
+
+=== Criterion (mean ratio over datasets) ===
+       mean_ratio
+model            
+HA7        0.9677
+HA14       0.9660
+HA28       0.9663
+L4         0.9711
+
+=== Horizon bands, observed weather ===
+                    rmsle_d1_7  rmsle_d8_28  rmsle_d29_62
+dataset      model                                       
+ashrae2016   L          1.1261       0.9848        1.1256
+cofactor2020 L          0.3560       0.3555        0.3343
+cubems2019   L          0.3116       0.3854        0.3572
+ashrae2016   E4         0.9650       0.8583        1.0420
+cofactor2020 E4         0.2624       0.3578        0.3566
+cubems2019   E4         0.2916       0.3707        0.3308
+ashrae2016   L4         1.0203       0.8947        1.0561
+cofactor2020 L4         0.2893       0.3261        0.3087
+cubems2019   L4         0.2909       0.3689        0.3318
+ashrae2016   HA7        0.9878       0.8947        1.0561
+cofactor2020 HA7        0.2646       0.3261        0.3087
+cubems2019   HA7        0.2889       0.3689        0.3318
+ashrae2016   HA14       0.9735       0.8891        1.0561
+cofactor2020 HA14       0.2612       0.3249        0.3087
+cubems2019   HA14       0.2893       0.3683        0.3318
+ashrae2016   HA28       0.9685       0.8743        1.0561
+cofactor2020 HA28       0.2612       0.3287        0.3087
+cubems2019   HA28       0.2903       0.3685        0.3318
+
+=== COFACTOR 2020 proxy weather (sensitivity) ===
+model              C      E3      E4    HA14    HA28     HA7      L     L+S     L4       S       T
+dataset                                                                                           
+cofactor2020  0.5045  0.4334  0.4358  0.4037  0.4056  0.4042  0.417  0.4207  0.407  0.4881  0.4696
+
+SELECTED D = 14 days
+

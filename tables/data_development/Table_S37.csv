@@ -1,0 +1,21 @@
+﻿Dataset,Scope,H4 control,Gain (%),Adjusted interval (%),Clusters
+BDG2 2017,January,E4,-6.20,"[-19.17, +0.30]",16
+BDG2 2017,January,E3,-4.52,"[-15.52, +0.87]",16
+BDG2 2017,January,LightGBM,+15.56,"[+7.98, +23.81]",16
+BDG2 2017,January,Hurdle,+15.24,"[+7.42, +23.77]",16
+BDG2 2017,January,Half tree + weekly,-2.42,"[-7.73, +0.91]",16
+COFACTOR 2021,January,E4,+1.79,"[-14.43, +12.91]",45
+COFACTOR 2021,January,E3,-4.61,"[-17.81, +5.48]",45
+COFACTOR 2021,January,LightGBM,+8.45,"[-8.70, +22.10]",45
+COFACTOR 2021,January,Hurdle,+9.79,"[-5.06, +21.93]",45
+COFACTOR 2021,January,Half tree + weekly,+8.68,"[+4.25, +13.21]",45
+BDG2 2017,Four origins,E4,-0.33,"[-5.53, +5.89]",16
+BDG2 2017,Four origins,E3,+0.65,"[-3.65, +6.07]",16
+BDG2 2017,Four origins,LightGBM,+13.32,"[+10.20, +16.63]",16
+BDG2 2017,Four origins,Hurdle,+14.07,"[+9.71, +16.95]",16
+BDG2 2017,Four origins,Half tree + weekly,+2.03,"[-1.05, +6.33]",16
+COFACTOR 2021,Four origins,E4,+8.03,"[-3.46, +15.20]",45
+COFACTOR 2021,Four origins,E3,+5.88,"[-3.75, +12.08]",45
+COFACTOR 2021,Four origins,LightGBM,+12.80,"[+2.10, +22.86]",45
+COFACTOR 2021,Four origins,Hurdle,+11.41,"[+1.90, +21.18]",45
+COFACTOR 2021,Four origins,Half tree + weekly,+15.32,"[+9.31, +20.51]",45
